@@ -5,5 +5,15 @@
   "linkedin": "",
   "linkedin_placeholder_note": "TODO: paste your LinkedIn URL into src/config.json -> linkedin, then run: python3 scripts/build_site.py",
   "site_url": "https://carter-alton-portfolio.vercel.app",
-  "globe_and_mind_url": "https://globe-and-mind.vercel.app"
+  "globe_and_mind_url": "https://globe-and-mind.vercel.app",
+  "email": "carter.alton@icloud.com",
+  "home_title": "I read contractors’ balance sheets for a living.",
+  "home_lede": "I’m a financial analyst in surety underwriting and an Honours Economics student at Wilfrid Laurier University. This site is my public work: credit memos and models on listed companies, with every number linked to the filing it came from.",
+  "about_lede": "I work in surety underwriting: I analyse whether a contractor can carry the bonds it is asking for.",
+  "about": [
+    "Day to day, I spread contractors’ financial statements, adjust them for assets that would not hold their value in a default, and weigh character, capacity and capital. The question underneath is always the same: if this contractor failed halfway through a project, what would be left?",
+    "I’m finishing an Honours BA in Economics at Wilfrid Laurier University (April 2027). Economics gives me the cycle and the rates picture; underwriting gives me the balance sheet.",
+    "Outside work, I build tools that make the analysis faster and harder to get wrong, and I publish credit work on listed companies here so anyone can check it. Everything comes from public filings. Nothing comes from clients or my employer.",
+    "I’m keeping three paths open: surety underwriting, bank credit and corporate finance. What they share is reading financial statements carefully and saying plainly what the numbers support."
+  ]
 }

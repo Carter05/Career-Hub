@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Carter Alton</title>
+<meta name="description" content="Contact Carter Alton about surety, credit and corporate finance roles.">
+<link rel="canonical" href="https://carter-alton-portfolio.vercel.app/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carter Alton">
+<meta property="og:title" content="Contact | Carter Alton">
+<meta property="og:description" content="Contact Carter Alton about surety, credit and corporate finance roles.">
+<meta property="og:url" content="https://carter-alton-portfolio.vercel.app/contact/">
+<meta property="og:image" content="https://carter-alton-portfolio.vercel.app/assets/og/home.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14284B">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/katex/katex.min.css">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/" aria-label="Carter Alton, home"><b>Carter Alton</b><i>Credit · Surety · Corporate Finance</i></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+<nav id="nav" class="nav" aria-label="Main"><a href="/memos/">Credit Memos</a><a href="/models/">Models</a><a href="/projects/">Projects</a><a href="/notes/">Market Notes</a><a href="/experience/">Experience</a><a href="/about/">About</a><a href="/resume/">Resume</a><a href="/contact/" aria-current=page>Contact</a></nav>
+</div></header>
+<main id="main"><div class="wrap section narrow"><span class="eyebrow">Contact</span><h1>Get in touch</h1>
+<p class="lede">I am happy to talk about surety, credit and corporate finance roles, or about anything in the memos.</p>
+<div class="entries" style="margin-top:2rem">
+<div class="entry"><div class="when">Email</div><div><p><a id="em" data-u="carter.alton" data-d="icloud.com" href="#">carter.alton [at] icloud.com</a></p></div></div>
+<div class="entry"><div class="when">LinkedIn</div><div><p>Profile link coming soon. Email is the fastest way to reach me.</p></div></div>
+<div class="entry"><div class="when">Resume</div><div><p><a href="/resume/">One-page resume</a> (printable)</p></div></div>
+</div>
+<div class="sec-head"><span class="no">i</span><h2>Write a message</h2><p>This opens your own email app with the message filled in. Nothing is stored on this site.</p></div>
+<form class="form" id="cf">
+<label>Your name<input name="n" autocomplete="name" required></label>
+<label>Organisation<input name="o" autocomplete="organization"></label>
+<label>Message<textarea name="m" rows="6" required></textarea></label>
+<p><button class="btn" type="submit">Open in my email app</button></p>
+</form></div>
+<script>
+(function(){var a=document.getElementById('em');var t=a.dataset.u+'@'+a.dataset.d;a.textContent=t;a.href='mailto:'+t;
+document.getElementById('cf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+var s='Hello from '+f.n.value+(f.o.value?' ('+f.o.value+')':'');
+location.href='mailto:'+t+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value);});})();
+</script></main>
+<footer class="site-foot"><div class="wrap">
+<span><b>Carter Alton</b> &nbsp;&copy; 2026. Independent analysis of public filings only. Not investment or credit advice, and not the view of any employer.</span>
+<span>Every figure links to its source filing. <a href="/about/#method">Method</a> · <a href="/contact/">Contact</a></span>
+</div></footer>
+</body></html>

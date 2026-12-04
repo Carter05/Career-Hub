@@ -1,0 +1,50 @@
+{
+ "_note": "Public resume. Only facts the owner has approved. Edit with /update-site; never add client or employer details.",
+ "summary": "Financial analyst in surety underwriting. I analyse contractors’ financial statements and recommend how much bonding credit they can support. Honours Economics, Wilfrid Laurier University, April 2027.",
+ "experience": [
+  {
+   "title": "Financial Analyst / Underwriter, Surety",
+   "org": "A Canadian surety company (name withheld: client work is confidential)",
+   "dates": "Present",
+   "bullets": [
+    "Analyse contractors’ financial statements to recommend how much surety credit (performance and payment bonds) they can support.",
+    "Spread statements into the underwriting template and apply standard surety adjustments (discounting receivables and inventory; removing goodwill, intangibles, deferred tax assets and related-party receivables) to reach adjusted tangible net worth.",
+    "Assess each account on the three Cs of surety: character, capacity and capital."
+   ]
+  }
+ ],
+ "education": [
+  {
+   "credential": "Honours BA, Economics",
+   "school": "Wilfrid Laurier University, Waterloo, Ontario",
+   "dates": "Expected April 2027",
+   "notes": []
+  }
+ ],
+ "selected_work": [
+  {
+   "kind": "Credit research",
+   "title": "Sourced credit memos",
+   "url": "/memos/",
+   "detail": "Surety-style memos on Aecon, Granite, Sterling, CN and NVIDIA: 105 ratios recalculated and cross-checked, 36 quoted passages verified against the original filings."
+  },
+  {
+   "kind": "Modelling",
+   "title": "Three-statement and DCF models",
+   "url": "/models/",
+   "detail": "Granite Construction and Sterling Infrastructure, built from 10-K filings; audit clean (balance sheet balances, cash ties, no hardcodes)."
+  },
+  {
+   "kind": "Tool",
+   "title": "FA template auto-filler",
+   "url": "/projects/",
+   "detail": "Python tool that maps audited statements into an FA template with live Excel formulas and flags every uncertain line for review; demoed on Aecon’s public 2025 statements (36 lines mapped, net income ties)."
+  }
+ ],
+ "skills": {
+  "Credit analysis": "statement spreading, adjusted tangible net worth, liquidity and leverage ratios, working capital and backlog",
+  "Accounting": "IFRS and US GAAP financial statements",
+  "Modelling": "three-statement and DCF models in Excel with live formulas and audit checks",
+  "Tools": "Excel, Python"
+ }
+}

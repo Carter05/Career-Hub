@@ -3,44 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Projects | Globe &amp; Mind and the FA auto-filler</title>
-<meta name="description" content="Projects: Globe &amp; Mind, and a demo of my financial-analysis template auto-filler on public data.">
+<title>Projects | FA auto-filler, credit pipeline, Globe &amp; Mind</title>
+<meta name="description" content="Projects: an FA template auto-filler demoed on public data, a sourced credit-memo pipeline, and Globe &amp; Mind.">
 <link rel="canonical" href="https://carter-alton-portfolio.vercel.app/projects/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Carter Alton, Credit &amp; Surety">
-<meta property="og:title" content="Projects | Globe &amp; Mind and the FA auto-filler">
-<meta property="og:description" content="Projects: Globe &amp; Mind, and a demo of my financial-analysis template auto-filler on public data.">
+<meta property="og:site_name" content="Carter Alton">
+<meta property="og:title" content="Projects | FA auto-filler, credit pipeline, Globe &amp; Mind">
+<meta property="og:description" content="Projects: an FA template auto-filler demoed on public data, a sourced credit-memo pipeline, and Globe &amp; Mind.">
 <meta property="og:url" content="https://carter-alton-portfolio.vercel.app/projects/">
 <meta property="og:image" content="https://carter-alton-portfolio.vercel.app/assets/og/home.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0E1A2B">
+<meta name="theme-color" content="#14284B">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/katex/katex.min.css">
 <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
-<a class="brand" href="/">Carter Alton<span>.</span></a>
+<a class="brand" href="/" aria-label="Carter Alton, home"><b>Carter Alton</b><i>Credit · Surety · Corporate Finance</i></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
-<nav id="nav" class="nav" aria-label="Main"><a href="/">Home</a><a href="/memos/">Credit Memos</a><a href="/models/">Models</a><a href="/projects/" aria-current=page>Projects</a><a href="/notes/">Market Notes</a><a href="/about/">About</a></nav>
+<nav id="nav" class="nav" aria-label="Main"><a href="/memos/">Credit Memos</a><a href="/models/">Models</a><a href="/projects/" aria-current=page>Projects</a><a href="/notes/">Market Notes</a><a href="/experience/">Experience</a><a href="/about/">About</a><a href="/resume/">Resume</a><a href="/contact/">Contact</a></nav>
 </div></header>
 <main id="main"><div class="wrap section"><span class="eyebrow">Projects</span><h1>Things I have built</h1>
-<div class="grid" style="margin-top:2rem">
-<div class="card"><img src="/assets/globe-and-mind.png" alt="Screenshot of the Globe &amp; Mind app home screen" width="1280" height="800" loading="lazy" style="border-radius:10px;border:1px solid var(--rule);margin-bottom:1rem"><span class="eyebrow">Web app</span><h3>Globe &amp; Mind</h3>
-<p class="small">My learning web app, live on Vercel. Opens in a new tab.</p>
-<p style="margin:1rem 0 0"><a class="btn" href="https://globe-and-mind.vercel.app" target="_blank" rel="noopener">Open Globe &amp; Mind ↗</a></p></div>
-<div class="card"><span class="eyebrow">Tool · Claude Code skill</span><h3>FA template auto-filler (demo on public data)</h3>
-<p class="small">Reads audited statements (any language, IFRS or US GAAP), maps every printed line into an FA template with SUMIFS formulas, applies standard surety haircuts, back-solves so net income ties exactly, and lists every uncertain line with its PDF page for the underwriter to decide. Demo uses public data only.</p>
-<div class="kv"><span>Company (public filing)</span><b>Aecon Group Inc. 2025 audited statements (IFRS, public)</b></div>
-<div class="kv"><span>Lines mapped</span><b>36</b></div>
-<div class="kv"><span>Lines flagged for review</span><b>4</b></div>
-<div class="kv"><span>Net income ties</span><b>Yes: back-solve = 0</b></div>
-<p style="margin:1rem 0 0"><a class="btn" href="/downloads/fa-demo-aecon-2025.xlsx" download>Download demo workbook</a></p></div></div></div></main>
+<p class="lede">Tools I made to do the analysis faster and more carefully, and one learning project.</p>
+<div class="entries" style="margin-top:2.4rem">
+<div class="entry"><div class="when">Tool · Python + Excel</div><div><h3>FA template auto-filler</h3>
+<p>Reads audited statements (any language, IFRS or US GAAP), maps every printed line into an FA template with SUMIFS formulas, applies standard surety haircuts, back-solves so net income ties exactly, and lists every uncertain line with its PDF page for the underwriter to decide. Demo uses public data only.</p>
+<dl class="facts-row"><div><dt>Demo company</dt><dd>Aecon Group Inc. 2025 audited statements (IFRS, public)</dd></div><div><dt>Lines mapped</dt><dd>36</dd></div>
+<div><dt>Flagged for review</dt><dd>4</dd></div><div><dt>Net income ties</dt><dd>Yes: back-solve = 0</dd></div></dl>
+<p><a class="btn ghost" href="/downloads/fa-demo-aecon-2025.xlsx" download>Download the demo workbook</a></p></div></div>
+<div class="entry"><div class="when">Credit research · Python</div><div><h3>Sourced credit memos</h3>
+<p>A pipeline that pulls figures from SEC EDGAR and company annual reports, recalculates every ratio, checks each one against a second, independent implementation, and verifies quoted text against the original filing before a page is built.</p>
+<p><a href="/memos/">Read the memos</a> · <a href="/about/#method">Method</a></p></div></div>
+<div class="entry"><div class="when">Web app</div><div><h3>Globe &amp; Mind</h3><img src="/assets/globe-and-mind.png" alt="Screenshot of the Globe &amp; Mind app home screen" width="1280" height="800" loading="lazy">
+<p>My learning web app, live on Vercel.</p>
+<p><a class="btn ghost" href="https://globe-and-mind.vercel.app" target="_blank" rel="noopener">Open Globe &amp; Mind (new tab)</a></p></div></div>
+</div></div></main>
 <footer class="site-foot"><div class="wrap">
-<span>&copy; 2026 Carter Alton. Independent analysis of public filings only; not investment or credit advice, and not the view of any employer.</span>
-<span>Every figure links to its source filing. <a href="/about/#method">Method</a></span>
+<span><b>Carter Alton</b> &nbsp;&copy; 2026. Independent analysis of public filings only. Not investment or credit advice, and not the view of any employer.</span>
+<span>Every figure links to its source filing. <a href="/about/#method">Method</a> · <a href="/contact/">Contact</a></span>
 </div></footer>
 </body></html>

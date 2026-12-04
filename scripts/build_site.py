@@ -60,8 +60,8 @@ def year_label(y, t):
 
 
 # ---------------------------------------------------------------- layout
-NAV = [("Home", "/"), ("Credit Memos", "/memos/"), ("Models", "/models/"), ("Projects", "/projects/"),
-       ("Market Notes", "/notes/"), ("About", "/about/")]
+NAV = [("Credit Memos", "/memos/"), ("Models", "/models/"), ("Projects", "/projects/"), ("Market Notes", "/notes/"),
+       ("Experience", "/experience/"), ("About", "/about/"), ("Resume", "/resume/"), ("Contact", "/contact/")]
 
 
 def page(path, title, desc, body, active="/", og_image="/assets/og/home.png"):
@@ -76,30 +76,30 @@ def page(path, title, desc, body, active="/", og_image="/assets/og/home.png"):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="{e(CFG['name'])}, Credit &amp; Surety">
+<meta property="og:site_name" content="{e(CFG['name'])}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{CFG['site_url'].rstrip('/')}{og_image}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0E1A2B">
+<meta name="theme-color" content="#14284B">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/katex/katex.min.css">
 <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
-<a class="brand" href="/">{e(CFG['name'])}<span>.</span></a>
+<a class="brand" href="/" aria-label="{e(CFG['name'])}, home"><b>{e(CFG['name'])}</b><i>Credit · Surety · Corporate Finance</i></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
 <nav id="nav" class="nav" aria-label="Main">{nav}</nav>
 </div></header>
 <main id="main">{body}</main>
 <footer class="site-foot"><div class="wrap">
-<span>&copy; {dt.date.today().year} {e(CFG['name'])}. Independent analysis of public filings only; not investment or credit advice, and not the view of any employer.</span>
-<span>Every figure links to its source filing. <a href="/about/#method">Method</a></span>
+<span><b>{e(CFG['name'])}</b> &nbsp;&copy; {dt.date.today().year}. Independent analysis of public filings only. Not investment or credit advice, and not the view of any employer.</span>
+<span>Every figure links to its source filing. <a href="/about/#method">Method</a> · <a href="/contact/">Contact</a></span>
 </div></footer>
 </body></html>"""
 
@@ -166,7 +166,7 @@ def memo_page(t):
     # ratios
     rr = []
     for g, items in RATIO_GROUPS:
-        rr.append(f'<tr><th scope=rowgroup colspan="{len(ys) + 2}" style="background:var(--paper-2);font:600 .72rem var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)">{g}</th></tr>')
+        rr.append(f'<tr><th scope=rowgroup colspan="{len(ys) + 2}" class="l" style="font:500 .68rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding-top:1rem">{g}</th></tr>')
         for label, k in items:
             vals = "".join(f'<td><a href="#figures" data-metric="{k}" data-year="{y}" data-raw="{res[y][k]!r}">{fmt_ratio(k, res[y][k])}</a></td>'
                            if res[y][k] is not None else f'<td>{fmt_ratio(k, None)}</td>' for y in ys)
@@ -229,7 +229,7 @@ def memo_page(t):
   {'<h3>Data notes</h3><ul class="small muted">' + note_html + '</ul>' if note_html else ''}
 </article>
 <aside class="aside">
-  <div class="verdict"><span class="pill {vclass}" style="color:#E8D4AE;border-color:#E8D4AE">Recommendation</span>
+  <div class="verdict"><span class="pill">Recommendation</span>
   <h3>{e(verdict)}</h3><p>{e(reason)}</p></div>
   <div class="card" style="margin-top:1rem">
     <span class="eyebrow">{year_label(last, t)} snapshot</span>
@@ -246,22 +246,38 @@ def memo_page(t):
     return page(f"/memos/{t}.html", f"{d['name']}: Credit Memo", desc, body, "/memos/", f"/assets/og/memo-{t}.png"), (d, res, m)
 
 
-def memos_index(summaries):
-    cards = []
+def sec(no, title, sub=""):
+    """Report-style section heading: italic numeral, title, hairline rule."""
+    return f'<div class="sec-head"><span class="no">{no}</span><h2>{title}</h2>{f"<p>{sub}</p>" if sub else ""}</div>'
+
+
+def memo_table(summaries, with_sector=True):
+    """Table 1: the five credit files at a glance, set like a figures table in an annual report."""
+    rows = []
     for t in ORDER:
         d, res, m = summaries[t]
         last = d["fiscal_year_ends"][-1]
-        verdict = m["recommendation"][0]
-        cards.append(f"""<a class="card" href="/memos/{t}.html"><span class="eyebrow">{e(m['exchange'])}</span><h3>{e(d['name'])}</h3>
-<p class="small muted" style="min-height:2.6em">{e(m['sector'])}</p>
-<div class="kv"><span>Current ratio</span><b>{fmt_ratio('current_ratio', res[last]['current_ratio'])}</b></div>
-<div class="kv"><span>Liabilities / equity</span><b>{fmt_ratio('liabilities_to_equity', res[last]['liabilities_to_equity'])}</b></div>
-<div class="kv"><span>ATNW ({d['currency']}m)</span><b>{money(res[last]['atnw'], d['currency'])}</b></div>
-<p style="margin:.9rem 0 0"><span class="pill {VERDICT_CLASS.get(verdict, 'good')}">{e(verdict)}</span></p></a>""")
-    body = f"""<div class="wrap section"><span class="eyebrow">Credit Memos</span><h1>How a surety underwriter reads a contractor</h1>
-<p class="lede">Five public companies, three contractors plus two "economy backbone" names, analysed the way I would underwrite a bond programme: liquidity, leverage, profitability, working capital, backlog and adjusted tangible net worth.</p>
-<div class="grid" style="margin-top:2rem">{''.join(cards)}</div>
-<hr class="rule"><h2>Formulas used</h2><div class="formula-list">{''.join(f'<div>{tex(f, True)}</div>' for f in R.FORMULAS.values())}</div></div>"""
+        r = res[last]
+        sector = f'<td class="l small muted">{e(m["sector"])}</td>' if with_sector else ""
+        rows.append(f'<tr><th scope=row><a href="/memos/{t}.html">{e(d["name"])}</a><br><span class="small muted">{e(m["exchange"])}</span></th>{sector}'
+                    f'<td>{year_label(last, t)}</td><td>{fmt_ratio("current_ratio", r["current_ratio"])}</td>'
+                    f'<td>{fmt_ratio("liabilities_to_equity", r["liabilities_to_equity"])}</td>'
+                    f'<td>{money(r["atnw"], d["currency"])} <span class="small muted">{d["currency"]}m</span></td>'
+                    f'<td class="l">{e(m["recommendation"][0])}</td></tr>')
+    sh = '<th scope=col class="l">Sector</th>' if with_sector else ""
+    return (f'<div class="tbl-title"><b>Table 1. Credit files at a glance</b><span>Latest fiscal year</span></div>'
+            f'<div class="table-wrap"><table><thead><tr><th scope=col>Company</th>{sh}<th scope=col>Year</th><th scope=col>Current ratio</th>'
+            f'<th scope=col>Liabilities / equity</th><th scope=col>Adj. tangible net worth</th><th scope=col class="l">My recommendation</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody><caption>Source: company 10-K / annual report filings, linked figure by figure inside each memo. '
+            f'Ratios recalculated in scripts/ratios.py and cross-checked by scripts/verify.py.</caption></table></div>')
+
+
+def memos_index(summaries):
+    body = f"""<div class="wrap section"><span class="eyebrow">Credit Memos</span><h1>How I read a contractor</h1>
+<p class="lede">Five public companies, three contractors and two "economy backbone" names, written up the way I would underwrite a bond programme: liquidity, leverage, profitability, working capital, backlog and adjusted tangible net worth.</p>
+{memo_table(summaries)}
+{sec("i", "Formulas used", "Every ratio in the memos is calculated from these definitions.")}
+<div class="formula-list">{''.join(f'<div>{tex(f, True)}</div>' for f in R.FORMULAS.values())}</div></div>"""
     return page("/memos/", "Credit Memos | Surety-style analysis of public contractors", "Credit memos with sourced figures, recalculated ratios and adjusted tangible net worth for Aecon, Granite, Sterling, CN and NVIDIA.", body, "/memos/")
 
 
@@ -307,88 +323,185 @@ def notes_pages():
         slug = os.path.basename(f)[:-3]
         notes.append((slug, fm))
         pages[f"notes/{slug}.html"] = page(f"/notes/{slug}.html", fm.get("title", slug), fm.get("summary", "Market note"),
-                                           f'<div class="wrap section" style="max-width:780px"><span class="eyebrow">Market note · {e(fm.get("date", ""))}</span>'
-                                           f'<h1>{e(fm.get("title", slug))}</h1>{md_to_html(body_md)}<p class="small muted">Every point links to its source. Not investment advice.</p></div>', "/notes/")
-    items = "".join(f'<a class="card" href="/notes/{s}.html"><span class="eyebrow">{e(fm.get("date", ""))}</span><h3>{e(fm.get("title", s))}</h3><p class="small muted">{e(fm.get("summary", ""))}</p></a>' for s, fm in notes)
-    empty = '<div class="card"><p class="muted" style="margin:0">The first weekly note will appear here once it has been reviewed and approved. Drafts are never published automatically.</p></div>'
+                                           f'<div class="wrap section narrow"><span class="eyebrow">Market note · {e(fm.get("date", ""))}</span>'
+                                           f'<h1>{e(fm.get("title", slug))}</h1>{md_to_html(body_md)}<p class="small muted">Every point links to its source. Not investment advice.</p>'
+                                           f'<p><a href="/notes/">All market notes</a></p></div>', "/notes/")
+    items = "".join(f'<div class="entry"><div class="when">{e(fm.get("date", ""))}</div><div><h3><a href="/notes/{s}.html">{e(fm.get("title", s))}</a></h3>'
+                    f'<p class="muted">{e(fm.get("summary", ""))}</p></div></div>' for s, fm in notes)
+    empty = ('<div class="entry"><div class="when">Next edition</div><div><p>I review each weekly draft before it goes out, so a note appears here '
+             'only once I have checked every source. Nothing is published automatically.</p></div></div>')
     pages["notes/index.html"] = page("/notes/", "Market Notes | Construction, credit & rates", "Short weekly notes on construction, infrastructure, credit conditions and surety, with every point sourced.",
-                                     f'<div class="wrap section"><span class="eyebrow">Market Notes</span><h1>The week in construction credit</h1><p class="lede">A short weekly read on construction and infrastructure, credit conditions, the Bank of Canada and the Fed, and the surety market. Every point links to its source.</p><div class="grid" style="margin-top:2rem">{items or empty}</div></div>', "/notes/")
+                                     f'<div class="wrap section"><span class="eyebrow">Market Notes</span><h1>The week in construction credit</h1>'
+                                     f'<p class="lede">A short weekly read on construction and infrastructure, credit conditions, the Bank of Canada and the Fed, and the surety market. Every point links to its source.</p>'
+                                     f'<div class="entries" style="margin-top:2.4rem">{items or empty}</div></div>', "/notes/")
     return pages, notes
 
 
 def models_page():
     models = read_json("models.json", [])
-    cards = "".join(f"""<div class="card"><span class="eyebrow">{e(mo['ticker'])} · 3-statement + DCF</span><h3>{e(mo['company'])}</h3>
-<p class="small">{e(mo['summary'])}</p>
-<div class="kv"><span>Model checks</span><b>{e(mo['audit'])}</b></div>
-<p style="margin:1rem 0 0"><a class="btn" href="/downloads/{e(mo['file'])}" download>Download Excel model</a></p></div>""" for mo in models)
-    how = """<h2>How the models are built</h2>
+    rows = "".join(f'<tr><th scope=row>{e(mo["company"])}<br><span class="small muted">{e(mo["ticker"])}</span></th>'
+                   f'<td>${mo["value_per_share"]:,.0f}</td><td>${mo["price"]:,.2f}</td>'
+                   f'<td>{(mo["value_per_share"] / mo["price"] - 1) * 100:+.0f}%</td><td class="l">{e(mo["audit"])}</td>'
+                   f'<td class="l"><a href="/downloads/{e(mo["file"])}" download>Excel</a></td></tr>' for mo in models)
+    entries = "".join(f'<div class="entry"><div class="when">{e(mo["ticker"])} · 3-statement + DCF</div><div><h3>{e(mo["company"])}</h3>'
+                      f'<p>{e(mo["summary"])}</p><p><a class="btn ghost" href="/downloads/{e(mo["file"])}" download>Download the Excel model</a></p></div></div>' for mo in models)
+    body = f"""<div class="wrap section"><span class="eyebrow">Models</span><h1>Three-statement models and DCF</h1>
+<p class="lede">Integrated Excel models I built from the latest 10-K filings, then audited line by line. Every input is blue and sourced; every calculation is a live formula.</p>
+<div class="tbl-title"><b>Table 2. Base-case value against market price</b><span>Prices: close, Dec 3, 2026</span></div>
+<div class="table-wrap"><table><thead><tr><th scope=col>Company</th><th scope=col>DCF value / share</th><th scope=col>Share price</th><th scope=col>Difference</th><th scope=col class="l">Model checks</th><th scope=col class="l">File</th></tr></thead>
+<tbody>{rows}</tbody><caption>Source: my models (downloadable), built from each company's 10-K on SEC EDGAR. Risk-free rate: Federal Reserve H.15 10-year Treasury, 5.07% (Dec 2, 2026).</caption></table></div>
+<div class="entries" style="margin-top:2rem">{entries}</div>
+{sec("i", "How the models are built")}
 <ul><li><b>Blue</b> cells are inputs (historical figures from the 10-K and stated assumptions); <b>black</b> cells are formulas. No hardcoded numbers sit inside formulas.</li>
 <li>An <b>Assumptions</b> tab lists every input with its source link.</li>
-<li>Checks tab: balance sheet balances every year, cash on the cash-flow statement ties to the balance sheet, and a sensitivity table shows value per share across WACC and terminal growth.</li></ul>"""
-    body = f'<div class="wrap section"><span class="eyebrow">Models</span><h1>Three-statement models &amp; DCF</h1><p class="lede">Integrated Excel models I built from the latest 10-K filings, then audited.</p><div class="grid" style="margin-top:2rem">{cards}</div>{how}<p>{tex(r"EV=\sum_{t=1}^{5}\frac{UFCF_t}{(1+WACC)^t}+\frac{UFCF_5(1+g)}{(WACC-g)(1+WACC)^5}", True)}</p></div>'
+<li>A <b>Checks</b> tab confirms the balance sheet balances every year and cash on the cash-flow statement ties to the balance sheet; a sensitivity table shows value per share across WACC and terminal growth.</li></ul>
+<p>{tex(r"EV=\sum_{t=1}^{5}\frac{UFCF_t}{(1+WACC)^t}+\frac{UFCF_5(1+g)}{(WACC-g)(1+WACC)^5}", True)}</p></div>"""
     return page("/models/", "Models | 3-statement & DCF in Excel", "Downloadable, audited 3-statement and DCF models for Granite Construction and Sterling Infrastructure.", body, "/models/")
 
 
 def projects_page():
     fa = read_json("fa_demo.json", None)
-    fa_card = ""
+    fa_entry = ""
     if fa:
-        fa_card = f"""<div class="card"><span class="eyebrow">Tool · Claude Code skill</span><h3>FA template auto-filler (demo on public data)</h3>
-<p class="small">{e(fa['summary'])}</p>
-<div class="kv"><span>Company (public filing)</span><b>{e(fa['company'])}</b></div>
-<div class="kv"><span>Lines mapped</span><b>{fa['lines_mapped']}</b></div>
-<div class="kv"><span>Lines flagged for review</span><b>{fa['lines_flagged']}</b></div>
-<div class="kv"><span>Net income ties</span><b>{e(fa['ties'])}</b></div>
-<p style="margin:1rem 0 0"><a class="btn" href="/downloads/{e(fa['file'])}" download>Download demo workbook</a></p></div>"""
-    gm_img = '<img src="/assets/globe-and-mind.png" alt="Screenshot of the Globe &amp; Mind app home screen" width="1280" height="800" loading="lazy" style="border-radius:10px;border:1px solid var(--rule);margin-bottom:1rem">' \
+        fa_entry = f"""<div class="entry"><div class="when">Tool · Python + Excel</div><div><h3>FA template auto-filler</h3>
+<p>{e(fa['summary'])}</p>
+<dl class="facts-row"><div><dt>Demo company</dt><dd>{e(fa['company'])}</dd></div><div><dt>Lines mapped</dt><dd>{fa['lines_mapped']}</dd></div>
+<div><dt>Flagged for review</dt><dd>{fa['lines_flagged']}</dd></div><div><dt>Net income ties</dt><dd>{e(fa['ties'])}</dd></div></dl>
+<p><a class="btn ghost" href="/downloads/{e(fa['file'])}" download>Download the demo workbook</a></p></div></div>"""
+    gm_img = '<img src="/assets/globe-and-mind.png" alt="Screenshot of the Globe &amp; Mind app home screen" width="1280" height="800" loading="lazy">' \
         if os.path.exists(os.path.join(ROOT, "src", "globe-and-mind.png")) else ""
     body = f"""<div class="wrap section"><span class="eyebrow">Projects</span><h1>Things I have built</h1>
-<div class="grid" style="margin-top:2rem">
-<div class="card">{gm_img}<span class="eyebrow">Web app</span><h3>Globe &amp; Mind</h3>
-<p class="small">My learning web app, live on Vercel. Opens in a new tab.</p>
-<p style="margin:1rem 0 0"><a class="btn" href="{e(CFG['globe_and_mind_url'])}" target="_blank" rel="noopener">Open Globe &amp; Mind ↗</a></p></div>
-{fa_card}</div></div>"""
-    return page("/projects/", "Projects | Globe & Mind and the FA auto-filler", "Projects: Globe & Mind, and a demo of my financial-analysis template auto-filler on public data.", body, "/projects/")
+<p class="lede">Tools I made to do the analysis faster and more carefully, and one learning project.</p>
+<div class="entries" style="margin-top:2.4rem">
+{fa_entry}
+<div class="entry"><div class="when">Credit research · Python</div><div><h3>Sourced credit memos</h3>
+<p>A pipeline that pulls figures from SEC EDGAR and company annual reports, recalculates every ratio, checks each one against a second, independent implementation, and verifies quoted text against the original filing before a page is built.</p>
+<p><a href="/memos/">Read the memos</a> · <a href="/about/#method">Method</a></p></div></div>
+<div class="entry"><div class="when">Web app</div><div><h3>Globe &amp; Mind</h3>{gm_img}
+<p>My learning web app, live on Vercel.</p>
+<p><a class="btn ghost" href="{e(CFG['globe_and_mind_url'])}" target="_blank" rel="noopener">Open Globe &amp; Mind (new tab)</a></p></div></div>
+</div></div>"""
+    return page("/projects/", "Projects | FA auto-filler, credit pipeline, Globe & Mind", "Projects: an FA template auto-filler demoed on public data, a sourced credit-memo pipeline, and Globe & Mind.", body, "/projects/")
+
+
+def resume_data():
+    return read_json("resume.json", {})
+
+
+def experience_page():
+    r = resume_data()
+    jobs = "".join(f'<div class="entry"><div class="when">{e(j["dates"])}</div><div><h3>{e(j["title"])}</h3><p class="muted">{e(j["org"])}</p>'
+                   f'<ul>{"".join(f"<li>{e(b)}</li>" for b in j["bullets"])}</ul></div></div>' for j in r.get("experience", []))
+    edu = "".join(f'<div class="entry"><div class="when">{e(x["dates"])}</div><div><h3>{e(x["credential"])}</h3><p class="muted">{e(x["school"])}</p>'
+                  f'{"".join(f"<p>{e(n)}</p>" for n in x.get("notes", []))}</div></div>' for x in r.get("education", []))
+    work = "".join(f'<div class="entry"><div class="when">{e(w["kind"])}</div><div><h3><a href="{e(w["url"])}">{e(w["title"])}</a></h3><p>{e(w["detail"])}</p></div></div>'
+                   for w in r.get("selected_work", []))
+    body = f"""<div class="wrap section"><span class="eyebrow">Experience</span><h1>What I do, and what I have done</h1>
+<p class="lede">{e(r.get('summary', ''))}</p>
+{sec("01", "Work")}<div class="entries">{jobs}</div>
+{sec("02", "Education")}<div class="entries">{edu}</div>
+{sec("03", "Selected work", "Public work you can open and check.")}<div class="entries">{work}</div>
+<p class="actions"><a class="btn" href="/resume/">View the resume</a><a class="btn ghost" href="/contact/">Get in touch</a></p></div>"""
+    return page("/experience/", f"Experience | {CFG['name']}", f"{CFG['name']}: surety underwriting experience, education and selected credit work.", body, "/experience/")
+
+
+def resume_page():
+    r = resume_data()
+    li = CFG.get("linkedin") or ""
+    contact = [f'<a href="mailto:{e(CFG["email"])}">{e(CFG["email"])}</a>' if CFG.get("email") else "",
+               f'<a href="{e(CFG["site_url"])}">{e(CFG["site_url"].replace("https://", ""))}</a>',
+               f'<a href="{e(li)}">LinkedIn</a>' if li else ""]
+    jobs = "".join(f'<div class="row"><b>{e(j["title"])}</b><span class="small muted">{e(j["dates"])}</span></div><div class="small muted">{e(j["org"])}</div>'
+                   f'<ul>{"".join(f"<li>{e(b)}</li>" for b in j["bullets"])}</ul>' for j in r.get("experience", []))
+    work = "".join(f'<li><b>{e(w["title"])}.</b> {e(w["detail"])}</li>' for w in r.get("selected_work", []))
+    edu = "".join(f'<div class="row"><b>{e(x["credential"])}</b><span class="small muted">{e(x["dates"])}</span></div><div class="small muted">{e(x["school"])}</div>'
+                  for x in r.get("education", []))
+    skills = "".join(f'<li><b>{e(k)}:</b> {e(v)}</li>' for k, v in r.get("skills", {}).items())
+    body = f"""<div class="wrap section"><div class="no-print"><span class="eyebrow">Resume</span>
+<p class="small muted" style="margin:.4rem 0 1.4rem">One page. Use <a href="javascript:print()">Print / Save as PDF</a> for a copy, or <a href="/downloads/carter-alton-resume.pdf" download>download the PDF</a>.</p></div>
+<article class="resume" aria-label="Resume">
+<h1>{e(CFG['name'])}</h1>
+<div class="contact">{''.join(f"<span>{c}</span>" for c in contact if c)}</div>
+<h2>Profile</h2><p>{e(r.get('summary', ''))}</p>
+<h2>Experience</h2>{jobs}
+<h2>Selected work</h2><ul>{work}</ul>
+<h2>Education</h2>{edu}
+<h2>Skills</h2><ul>{skills}</ul>
+</article></div>"""
+    return page("/resume/", f"Resume | {CFG['name']}", f"Resume of {CFG['name']}: surety underwriting, credit analysis, Honours Economics (Wilfrid Laurier, 2027).", body, "/resume/")
+
+
+def contact_page():
+    li = CFG.get("linkedin") or ""
+    user, _, domain = (CFG.get("email") or "@").partition("@")
+    body = f"""<div class="wrap section narrow"><span class="eyebrow">Contact</span><h1>Get in touch</h1>
+<p class="lede">I am happy to talk about surety, credit and corporate finance roles, or about anything in the memos.</p>
+<div class="entries" style="margin-top:2rem">
+<div class="entry"><div class="when">Email</div><div><p><a id="em" data-u="{e(user)}" data-d="{e(domain)}" href="#">{e(user)} [at] {e(domain)}</a></p></div></div>
+<div class="entry"><div class="when">LinkedIn</div><div><p>{f'<a href="{e(li)}" target="_blank" rel="noopener">My LinkedIn profile (new tab)</a>' if li else 'Profile link coming soon. Email is the fastest way to reach me.'}</p></div></div>
+<div class="entry"><div class="when">Resume</div><div><p><a href="/resume/">One-page resume</a> (printable)</p></div></div>
+</div>
+{sec("i", "Write a message", "This opens your own email app with the message filled in. Nothing is stored on this site.")}
+<form class="form" id="cf">
+<label>Your name<input name="n" autocomplete="name" required></label>
+<label>Organisation<input name="o" autocomplete="organization"></label>
+<label>Message<textarea name="m" rows="6" required></textarea></label>
+<p><button class="btn" type="submit">Open in my email app</button></p>
+</form></div>
+<script>
+(function(){{var a=document.getElementById('em');var t=a.dataset.u+'@'+a.dataset.d;a.textContent=t;a.href='mailto:'+t;
+document.getElementById('cf').addEventListener('submit',function(ev){{ev.preventDefault();var f=ev.target;
+var s='Hello from '+f.n.value+(f.o.value?' ('+f.o.value+')':'');
+location.href='mailto:'+t+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(f.m.value+'\\n\\n'+f.n.value);}});}})();
+</script>"""
+    return page("/contact/", f"Contact | {CFG['name']}", f"Contact {CFG['name']} about surety, credit and corporate finance roles.", body, "/contact/")
 
 
 def about_page():
-    li = CFG["linkedin"]
-    li_html = f'<a class="btn" href="{e(li)}" target="_blank" rel="noopener">LinkedIn ↗</a>' if li else '<span class="btn ghost" aria-disabled="true">LinkedIn: link coming soon</span>'
-    body = f"""<div class="wrap section" style="max-width:820px"><span class="eyebrow">About</span><h1>{e(CFG['name'])}</h1>
-<p class="lede">{e(CFG['headline'])}</p>
-<h2>What I do</h2><p>I analyse contractors' financial statements to decide how much surety credit (performance and payment bonds) they can safely support. That means spreading statements, adjusting for assets that would not survive a default, and judging character, capacity and capital.</p>
-<h2>Education</h2><p>Honours BA, Economics, Wilfrid Laurier University (expected April 2027).</p>
-<h2>Resume</h2><p>A resume is available on request through LinkedIn.</p>
-<h2>Contact</h2><div class="actions">{li_html}</div>
-<h2 id="method">Method &amp; integrity</h2>
-<ul><li>Every figure comes from an official filing (SEC EDGAR, or the company's own audited annual report / SEDAR+) and links to it.</li>
+    body = f"""<div class="wrap section narrow"><span class="eyebrow">About</span><h1>About me</h1>
+<p class="lede">{e(CFG['about_lede'])}</p>
+{''.join(f"<p>{e(p)}</p>" for p in CFG['about'])}
+{sec("i", "Method and integrity", "The rules every page on this site follows.")}
+<div id="method"></div>
+<ul><li>Every figure comes from an official filing (SEC EDGAR, or the company's own audited annual report or SEDAR+) and links to it.</li>
 <li>Ratios are recalculated in code from those figures and checked by a second, independent implementation.</li>
 <li>Where something is not reported or cannot be verified, it is marked <i>n/r</i> or "Not verified", never estimated.</li>
-<li>No client or employer information appears anywhere on this site.</li></ul></div>"""
+<li>No client or employer information appears anywhere on this site.</li></ul>
+<p class="actions"><a class="btn" href="/experience/">Experience</a><a class="btn ghost" href="/contact/">Contact</a></p></div>"""
     return page("/about/", f"About {CFG['name']}", f"About {CFG['name']}: surety underwriting, credit analysis and economics.", body, "/about/")
 
 
 def home_page(summaries, notes):
-    latest = ""
-    if notes:
-        s, fm = notes[0]
-        latest = f'<a class="card" href="/notes/{s}.html"><span class="eyebrow">Latest market note · {e(fm.get("date", ""))}</span><h3>{e(fm.get("title", s))}</h3><p class="small muted">{e(fm.get("summary", ""))}</p></a>'
-    cards = "".join(f'<a class="card" href="/memos/{t}.html"><span class="eyebrow">{e(summaries[t][2]["exchange"])}</span><h3>{e(summaries[t][0]["name"])}</h3><p style="margin:.6rem 0 0"><span class="pill {VERDICT_CLASS.get(summaries[t][2]["recommendation"][0], "good")}">{e(summaries[t][2]["recommendation"][0])}</span></p></a>' for t in ORDER)
-    body = f"""<section class="hero"><div class="wrap">
-<span class="eyebrow">Credit · Surety · Economics</span>
-<h1>{e(CFG['name'])}</h1>
-<p class="lede">{e(CFG['headline'])}<br>{e(CFG['tagline'])}</p>
-<div class="actions"><a class="btn" href="/memos/">Read the credit memos</a><a class="btn ghost" href="/models/">Download the models</a></div>
-</div></section>
-<section class="wrap section"><span class="eyebrow">Credit memos</span><h2 style="margin-top:.4rem">Public contractors, underwritten</h2>
-<div class="grid">{cards}</div></section>
-<section class="wrap section" style="padding-top:0"><div class="grid">
-<a class="card" href="/models/"><span class="eyebrow">Models</span><h3>3-statement &amp; DCF in Excel</h3><p class="small muted">Granite and Sterling, audited: balance sheet balances, cash ties, sensitivity tables.</p></a>
-<a class="card" href="/projects/"><span class="eyebrow">Projects</span><h3>Globe &amp; Mind · FA auto-filler</h3><p class="small muted">A learning app, and a tool that spreads audited statements into an FA template.</p></a>
-{latest or '<a class="card" href="/notes/"><span class="eyebrow">Market notes</span><h3>Weekly construction credit notes</h3><p class="small muted">Rates, construction and surety, with every point sourced.</p></a>'}
-</div></section>"""
-    return page("/", f"{CFG['name']}: Credit & Surety Analyst", CFG["headline"], body, "/")
+    latest = ("Weekly notes on construction, credit and rates, published once I have checked every source."
+              if not notes else f'Latest: {e(notes[0][1].get("title", ""))} ({e(notes[0][1].get("date", ""))}).')
+    contents = [
+        ("01", "/memos/", "Credit memos", "Five public companies underwritten the way I would assess a bond programme."),
+        ("02", "/models/", "Models", "Audited three-statement and DCF models in Excel, free to download."),
+        ("03", "/projects/", "Projects", "An FA template auto-filler, a sourced credit pipeline, and Globe & Mind."),
+        ("04", "/notes/", "Market notes", latest),
+        ("05", "/experience/", "Experience", "Surety underwriting, and an Honours Economics degree finishing April 2027."),
+        ("06", "/resume/", "Resume", "One page, printable."),
+        ("07", "/contact/", "Contact", "Email is the fastest way to reach me."),
+    ]
+    toc = "".join(f'<li><a href="{h}"><span class="no">{n}</span><span><b>{t}</b><span class="d">{d}</span></span><span class="go">Open</span></a></li>'
+                  for n, h, t, d in contents)
+    body = f"""<section class="cover"><div class="wrap cover-grid"><div>
+<span class="eyebrow">Credit · Surety · Corporate Finance</span>
+<h1>{e(CFG['home_title'])}</h1>
+<p class="lede">{e(CFG['home_lede'])}</p>
+<div class="actions"><a class="btn" href="/memos/">Read the credit memos</a><a class="btn ghost" href="/resume/">Resume</a></div>
+<div class="meta"><span>Financial Analyst / Underwriter, surety</span><span>Honours Economics, Wilfrid Laurier University (2027)</span><span>Every figure sourced</span></div>
+</div>
+<aside class="glance" aria-label="At a glance"><h2>At a glance</h2><dl>
+<div><dt>5</dt><dd>credit memos on listed companies</dd></div>
+<div><dt>105</dt><dd>ratios recalculated and cross-checked in code</dd></div>
+<div><dt>36</dt><dd>quoted passages verified against the filings</dd></div>
+<div><dt>2</dt><dd>audited three-statement and DCF models</dd></div>
+</dl></aside></div></section>
+<section class="wrap">{sec("01", "Selected figures", "The five credit files, side by side. Each company name opens the full memo.")}
+{memo_table(summaries, with_sector=False)}
+{sec("02", "Contents")}<ol class="contents">{toc}</ol></section>"""
+    return page("/", f"{CFG['name']} | Credit, Surety & Corporate Finance", CFG["headline"], body, "/")
 
 
 # ---------------------------------------------------------------- build
@@ -401,9 +514,10 @@ def main():
     os.makedirs(os.path.join(SITE, "memos"), exist_ok=True)
     os.makedirs(os.path.join(SITE, "assets", "fonts"), exist_ok=True)
     nm = os.path.join(ROOT, "node_modules")
-    for f in ["@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
-              "@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2",
-              "@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-italic.woff2"]:
+    for f in ["@fontsource-variable/newsreader/files/newsreader-latin-opsz-normal.woff2",
+              "@fontsource-variable/newsreader/files/newsreader-latin-opsz-italic.woff2",
+              "@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2",
+              "@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-italic.woff2"]:
         shutil.copy(os.path.join(nm, f), os.path.join(SITE, "assets", "fonts"))
     shutil.copytree(os.path.join(nm, "katex", "dist"), os.path.join(SITE, "assets", "katex"),
                     ignore=shutil.ignore_patterns("*.js", "*.mjs", "contrib", "README*", "*.ttf", "*.woff"))
@@ -423,8 +537,11 @@ def main():
     pages["models/index.html"] = models_page()
     pages["projects/index.html"] = projects_page()
     pages["about/index.html"] = about_page()
+    pages["experience/index.html"] = experience_page()
+    pages["resume/index.html"] = resume_page()
+    pages["contact/index.html"] = contact_page()
     pages["index.html"] = home_page(summaries, notes)
-    pages["404.html"] = page("/404.html", "Page not found", "Page not found", '<div class="wrap section"><h1>Page not found</h1><p><a href="/">Return home</a></p></div>')
+    pages["404.html"] = page("/404.html", "Page not found", "Page not found", '<div class="wrap section narrow"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you asked for is not here. <a href="/">Return to the contents</a>.</p></div>')
     pages = render_tex(pages)
     for rel, content in pages.items():
         p = os.path.join(SITE, rel); os.makedirs(os.path.dirname(p), exist_ok=True)
