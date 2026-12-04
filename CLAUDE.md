@@ -33,7 +33,7 @@ Companion private repo: `career-tools`.
 ## Status
 (updated after every step, see bottom)
 
-### Status: last updated 2026-12-04
+### Status: last updated 2026-12-04 (career system)
 - [x] Step 0: setup. Companies: Aecon (ARE), Granite (GVA), Sterling (STRL), CN (CNI), NVIDIA (NVDA).
   LinkedIn: placeholder in `src/config.json`. Market summary: Sundays 12:00 PM America/Toronto.
   GitHub: this folder pushes to `Carter05/Career-Hub` (public); `career-tools` pushes to
@@ -57,3 +57,12 @@ Companion private repo: `career-tools`.
 - [x] Step 7: Playwright: 11 pages × phone/desktop, no issues (h1, overflow, alt text, og tags, KaTeX, broken links).
   Spot check: `python3 scripts/recheck_numbers.py` → VERIFICATION.md, 10/10 found in original filings.
   Privacy scan: no private/, raw/, .env, secrets or personal email in either repo or its history. HOW-TO-USE.md written.
+- [x] Career system, Step 1-2: new identity + complete public portfolio. Wordmark "Carter Alton"; navy #14284B / ivory #FAF7F0 /
+  claret #8C2A1F; Newsreader + IBM Plex Sans; annual-report tables. Pages: Home, About, Experience, Credit Memos, Models, Projects,
+  Market Notes, Resume (+ one-page PDF in downloads/), Contact (email approved by owner; mailto form). Copy in src/config.json and
+  content/resume.json (employer anonymised). `node scripts/make_assets.js` redraws link previews + resume PDF.
+- [x] Step 4: `npm run build` = build_site.py && site_check.py (offline gate on every Vercel deploy). /update-site skill lives in
+  Career-Tools and edits this repo only with the owner's approval. HOW-TO-UPDATE.md written.
+- [x] Step 5: deployed (main = e1a0f5c+). Live click-test `node scripts/test_site.js <url>`: 14 pages + 4 downloads, phone + desktop,
+  207 checks pass. Private-text scan of the public build: clean (Career-Tools `node hq/check.mjs`).
+  Open: LinkedIn URL still empty in src/config.json; resume experience has no start date (owner to supply).
