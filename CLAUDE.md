@@ -45,8 +45,14 @@ Companion private repo: `career-tools`.
   Audit: Clean (0 critical/warn/info). Report: models/audit-report.md. Risk-free = Fed H.15 10y 5.07% (Dec 2, 2026); prices = Bigdata.com Dec 3, 2026 close.
 - [x] Step 3: /fa-fill skill lives in career-tools. Public demo (Aecon 2025, public data) at
   `downloads/fa-demo-aecon-2025.xlsx` (copied into `site/downloads/` by build_site.py), summary in `content/fa_demo.json`.
-- [ ] Step 4: interview app + /mock-interview (career-tools)
+- [x] Step 4: interview app + /mock-interview live in career-tools.
 - [x] Step 5: weekly market summary runs from career-tools (Sundays). It drafts notes into `content/notes/`
   with `approved: false`; build_site.py only publishes notes with `approved: true`. Draft waiting: 2026-12-04.
-- [ ] Step 6: website + Vercel deploy
-- [ ] Step 7: tests + handover
+- [~] Step 6: website built and tested (Home, Credit Memos, Models, Projects incl. Globe & Mind link + screenshot
+  and FA demo, Market Notes, About). Link-preview images in `src/og/`. Aecon memo has a sourced "Since year-end" item.
+  **Deploy BLOCKED:** the Vercel token on the "Career Hub" environment is not reaching api.vercel.com ("missing
+  authentication token"). Once fixed: `python3 scripts/deploy_vercel.py --dir site --name career-hub`, then set
+  `site_url` in src/config.json to the real URL, rebuild, deploy again.
+- [x] Step 7: Playwright: 11 pages × phone/desktop, no issues (h1, overflow, alt text, og tags, KaTeX, broken links).
+  Spot check: `python3 scripts/recheck_numbers.py` → VERIFICATION.md, 10/10 found in original filings.
+  Privacy scan: no private/, raw/, .env, secrets or personal email in either repo or its history. HOW-TO-USE.md written.
