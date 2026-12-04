@@ -46,6 +46,7 @@ Companion private repo: `career-tools`.
 - [x] Step 3: /fa-fill skill lives in career-tools. Public demo (Aecon 2025, public data) at
   `downloads/fa-demo-aecon-2025.xlsx` (copied into `site/downloads/` by build_site.py), summary in `content/fa_demo.json`.
 - [ ] Step 4: interview app + /mock-interview (career-tools)
-- [ ] Step 5: weekly market summary scheduled task
+- [x] Step 5: weekly market summary runs from career-tools (Sundays). It drafts notes into `content/notes/`
+  with `approved: false`; build_site.py only publishes notes with `approved: true`. Draft waiting: 2026-12-04.
 - [ ] Step 6: website + Vercel deploy
 - [ ] Step 7: tests + handover
