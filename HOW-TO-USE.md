@@ -96,14 +96,15 @@ cd interview-app && npm install && python3 build.py
 
 ## 5. Deploy
 
+**Public website:** nothing to do. The site (https://carter-alton-portfolio.vercel.app) is connected to the
+`Career-Hub` GitHub repo, so every `git push` deploys it automatically (`vercel.json` tells Vercel to serve `site/`).
+Check progress on the commit in GitHub or in your Vercel dashboard.
+
 ```bash
-# public website (from career-site)
-python3 scripts/build_site.py && python3 scripts/deploy_vercel.py --dir site --name career-hub
 # private interview app (from career-site; protected by Vercel Authentication)
 python3 scripts/deploy_vercel.py --dir ../career-tools/interview-app/dist --name career-interview-prep --private
 ```
-After the first website deploy, put the real address in `src/config.json` → `site_url` (it is used for
-LinkedIn link previews), rebuild and deploy once more.
+If the website address ever changes, update `src/config.json` → `site_url` (used for LinkedIn link previews).
 
 ## 6. Save your work (commit and push)
 

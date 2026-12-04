@@ -48,11 +48,12 @@ Companion private repo: `career-tools`.
 - [x] Step 4: interview app + /mock-interview live in career-tools.
 - [x] Step 5: weekly market summary runs from career-tools (Sundays). It drafts notes into `content/notes/`
   with `approved: false`; build_site.py only publishes notes with `approved: true`. Draft waiting: 2026-12-04.
-- [~] Step 6: website built and tested (Home, Credit Memos, Models, Projects incl. Globe & Mind link + screenshot
-  and FA demo, Market Notes, About). Link-preview images in `src/og/`. Aecon memo has a sourced "Since year-end" item.
-  **Deploy BLOCKED:** the Vercel token on the "Career Hub" environment is not reaching api.vercel.com ("missing
-  authentication token"). Once fixed: `python3 scripts/deploy_vercel.py --dir site --name career-hub`, then set
-  `site_url` in src/config.json to the real URL, rebuild, deploy again.
+- [x] Step 6: website LIVE at https://carter-alton-portfolio.vercel.app (Vercel project `carter-alton-portfolio`,
+  connected to this GitHub repo: every push to main redeploys automatically). `vercel.json` sets
+  `"outputDirectory": "site"` (Vercel runs `npm run build` = scripts/build_site.py). `site_url` in src/config.json
+  is the live address (used by LinkedIn link previews). Live Playwright check: 11 pages x phone/desktop, no issues.
+  Network: the Career Hub environment allows carter-alton-portfolio.vercel.app for live tests.
+  Interview app NOT yet deployed (private): needs the Vercel API token to work, or a separate protected project.
 - [x] Step 7: Playwright: 11 pages × phone/desktop, no issues (h1, overflow, alt text, og tags, KaTeX, broken links).
   Spot check: `python3 scripts/recheck_numbers.py` → VERIFICATION.md, 10/10 found in original filings.
   Privacy scan: no private/, raw/, .env, secrets or personal email in either repo or its history. HOW-TO-USE.md written.
