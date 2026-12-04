@@ -221,6 +221,7 @@ def memo_page(t):
   <p class="small">{tex(R.FORMULAS['atnw'], True)}</p>
   {atnw_tbl}
   <h2>Red flags</h2><ul class="flags">{flags}</ul>
+  {('<h3>Since year-end</h3><ul class="flags">' + "".join(f"<li>{e(txt)}{cite_html(ci)}</li>" for txt, ci in m["subsequent"]) + '</ul>') if m.get("subsequent") else ''}
   <h3>Auditor &amp; related parties</h3>
   <p class="small">{e(m['auditor'][0])}{cite_html(m['auditor'][1])}</p>
   <p class="small">{e(m['related_parties'][0])}{cite_html(m['related_parties'][1])}</p>

@@ -45,12 +45,13 @@ def source_text(url, page):
             t = p.pages[page - 1].extract_text() or ""
         t = re.sub(r"\(cid:(\d+)\)", lambda m: chr(int(m.group(1)) + 29), t)
     else:
-        fn = os.path.join(ROOT, "raw", "docs", local[name] + ".htm")
+        fn = os.path.join(ROOT, "raw", "docs", local.get(name, re.sub(r"[^\w.-]", "_", name)) + ".htm")
         if not os.path.exists(fn):
             req = urllib.request.Request(base, headers={"User-Agent": UA})
             os.makedirs(os.path.dirname(fn), exist_ok=True)
             open(fn, "wb").write(urllib.request.urlopen(req, timeout=60).read())
         t = re.sub(r"<[^>]+>", " ", open(fn, encoding="utf8", errors="ignore").read())
+        t = html.unescape(t)
     _cache[key] = norm(t)
     return _cache[key]
 
@@ -58,7 +59,7 @@ def source_text(url, page):
 def check_quotes():
     n = 0
     for t, m in MEMOS.items():
-        cites = [x[1] for x in m["overview"] + m["red_flags"]] + [m["auditor"][1], m["related_parties"][1]]
+        cites = [x[1] for x in m["overview"] + m["red_flags"] + m.get("subsequent", [])] + [m["auditor"][1], m["related_parties"][1]]
         for ci in cites:
             if not ci:
                 continue

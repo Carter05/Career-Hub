@@ -48,6 +48,13 @@ MEMOS = {
     "requires significant judgement. The opinion itself is clean (PwC).",
     c(ARE25, "Revenue recognition from long-term construction", 64)),
   ],
+  "subsequent": [
+   ("November 3, 2026: Aecon closed the purchase of all outstanding Aecon Utilities preferred shares (the Oaktree position above) "
+    "for $320 million in cash, funded from cash on hand. This removes the senior, debt-like claim but uses liquidity; the FY2025 "
+    "figures on this page are unchanged and do not yet reflect it.",
+    c("https://www.aecon.com/press-room/news/2026/11/03/aecon-completes-purchase-of-preferred-shares-of-aecon-utilities",
+      "purchase all the outstanding Preferred Shares of Aecon Utilities for $320 million in cash")),
+  ],
   "auditor": ("PricewaterhouseCoopers LLP: unqualified opinion; no going-concern emphasis found in the report.",
               c(ARE25, "the accompanying consolidated financial statements present fairly, in all material respects", 63)),
   "related_parties": ("Note 33 lists subsidiaries and joint arrangements. No related-party receivable is presented as a separate "
