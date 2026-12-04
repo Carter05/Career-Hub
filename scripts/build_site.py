@@ -447,12 +447,13 @@ def contact_page():
 <label>Organisation<input name="o" autocomplete="organization"></label>
 <label>Message<textarea name="m" rows="6" required></textarea></label>
 <p><button class="btn" type="submit">Open in my email app</button></p>
+<a id="cf-link" href="#" hidden>Send</a>
 </form></div>
 <script>
 (function(){{var a=document.getElementById('em');var t=a.dataset.u+'@'+a.dataset.d;a.textContent=t;a.href='mailto:'+t;
 document.getElementById('cf').addEventListener('submit',function(ev){{ev.preventDefault();var f=ev.target;
 var s='Hello from '+f.n.value+(f.o.value?' ('+f.o.value+')':'');
-location.href='mailto:'+t+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(f.m.value+'\\n\\n'+f.n.value);}});}})();
+var l=document.getElementById('cf-link');l.href='mailto:'+t+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(f.m.value+'\\n\\n'+f.n.value);l.click();}});}})();
 </script>"""
     return page("/contact/", f"Contact | {CFG['name']}", f"Contact {CFG['name']} about surety, credit and corporate finance roles.", body, "/contact/")
 
