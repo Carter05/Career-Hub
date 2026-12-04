@@ -36,8 +36,9 @@ Companion private repo: `career-tools`.
 ### Status: last updated 2026-12-04
 - [x] Step 0: setup. Companies: Aecon (ARE), Granite (GVA), Sterling (STRL), CN (CNI), NVIDIA (NVDA).
   LinkedIn: placeholder in `src/config.json`. Market summary: Sundays 12:00 PM America/Toronto.
-  GitHub repos `career-site` (public) and `career-tools` (private) must be created by the owner
-  on github.com (the session token cannot create repos), then pushed.
+  GitHub: this folder pushes to `Carter05/Career-Hub` (public); `career-tools` pushes to
+  `Carter05/Career-Tools` (private). Both pushed 2026-12-04. (In cloud sessions the clone path is
+  `/home/user/career-hub`.)
 - [x] Step 1: credit memos. `python3 scripts/fetch_sec.py && python3 scripts/aecon_data.py && python3 scripts/build_site.py && python3 scripts/verify.py`
   (36 source quotes verified, 105 ratios cross-checked).
 - [x] Step 2: Excel models (GVA, STRL). `python3 scripts/build_models.py && python3 scripts/audit_models.py && python3 scripts/model_summaries.py`
