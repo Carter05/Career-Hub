@@ -393,13 +393,10 @@ def home_page(summaries, notes):
 # ---------------------------------------------------------------- build
 def main():
     if os.path.exists(SITE):
-        keep = os.path.join(SITE, "downloads")
-        tmp = None
-        if os.path.exists(keep):
-            tmp = os.path.join(ROOT, ".downloads_tmp"); shutil.rmtree(tmp, ignore_errors=True); shutil.copytree(keep, tmp)
         shutil.rmtree(SITE)
-        if tmp:
-            shutil.copytree(tmp, keep); shutil.rmtree(tmp)
+    os.makedirs(os.path.join(SITE, "downloads"), exist_ok=True)
+    for f in glob.glob(os.path.join(ROOT, "models", "*.xlsx")) + glob.glob(os.path.join(ROOT, "downloads", "*")):
+        shutil.copy(f, os.path.join(SITE, "downloads"))
     os.makedirs(os.path.join(SITE, "memos"), exist_ok=True)
     os.makedirs(os.path.join(SITE, "assets", "fonts"), exist_ok=True)
     nm = os.path.join(ROOT, "node_modules")

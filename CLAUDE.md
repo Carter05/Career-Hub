@@ -42,7 +42,8 @@ Companion private repo: `career-tools`.
   (36 source quotes verified, 105 ratios cross-checked).
 - [x] Step 2: Excel models (GVA, STRL). `python3 scripts/build_models.py && python3 scripts/audit_models.py && python3 scripts/model_summaries.py`
   Audit: Clean (0 critical/warn/info). Report: models/audit-report.md. Risk-free = Fed H.15 10y 5.07% (Dec 2, 2026); prices = Bigdata.com Dec 3, 2026 close.
-- [ ] Step 3: /fa-fill (career-tools)
+- [x] Step 3: /fa-fill skill lives in career-tools. Public demo (Aecon 2025, public data) at
+  `downloads/fa-demo-aecon-2025.xlsx` (copied into `site/downloads/` by build_site.py), summary in `content/fa_demo.json`.
 - [ ] Step 4: interview app + /mock-interview (career-tools)
 - [ ] Step 5: weekly market summary scheduled task
 - [ ] Step 6: website + Vercel deploy

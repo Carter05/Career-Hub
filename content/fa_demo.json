@@ -1,0 +1,8 @@
+{
+ "company": "Aecon Group Inc. 2025 audited statements (IFRS, public)",
+ "file": "fa-demo-aecon-2025.xlsx",
+ "lines_mapped": 36,
+ "lines_flagged": 4,
+ "ties": "Yes: back-solve = 0",
+ "summary": "Reads audited statements (any language, IFRS or US GAAP), maps every printed line into an FA template with SUMIFS formulas, applies standard surety haircuts, back-solves so net income ties exactly, and lists every uncertain line with its PDF page for the underwriter to decide. Demo uses public data only."
+}
