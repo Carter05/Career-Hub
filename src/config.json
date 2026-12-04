@@ -4,6 +4,6 @@
   "tagline": "I read contractors' financial statements for a living, and publish my public-company credit work here, with every number sourced.",
   "linkedin": "",
   "linkedin_placeholder_note": "TODO: paste your LinkedIn URL into src/config.json -> linkedin, then run: python3 scripts/build_site.py",
-  "site_url": "https://career-site.vercel.app",
+  "site_url": "https://carter-alton-portfolio.vercel.app",
   "globe_and_mind_url": "https://globe-and-mind.vercel.app"
 }

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://career-site.vercel.app/sitemap.xml
+Sitemap: https://carter-alton-portfolio.vercel.app/sitemap.xml
