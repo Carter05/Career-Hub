@@ -1,0 +1,20 @@
+[
+ {
+  "ticker": "GVA",
+  "company": "Granite Construction Inc.",
+  "file": "gva-3statement-dcf.xlsx",
+  "summary": "Base case: revenue growth fading from 8% to 4%, a 6.5% EBIT margin, WACC 9.6% and 2.5% terminal growth give about $66 per share, 49% below the $130.47 share price (Dec 3, 2026). Across WACC \u00b12 pts and growth \u00b11 pt the value ranges $43 to $124, so none of the 25 sensitivity cases reaches the market price. Conclusion: the market is pricing in stronger, longer growth or higher margins than the CAP (backlog) supports in my base case. Terminal value is 73% of enterprise value, so long-run assumptions drive the answer.",
+  "value_per_share": 66.4638075096066,
+  "price": 130.47,
+  "audit": "Clean: BS balances, cash ties, 0 hardcodes"
+ },
+ {
+  "ticker": "STRL",
+  "company": "Sterling Infrastructure, Inc.",
+  "file": "strl-3statement-dcf.xlsx",
+  "summary": "Base case: revenue growth fading from 15% to 6%, a 16.0% EBIT margin, WACC 11.9% and 2.5% terminal growth give about $164 per share, 49% below the $325.08 share price (Dec 3, 2026). Across WACC \u00b12 pts and growth \u00b11 pt the value ranges $128 to $234, so none of the 25 sensitivity cases reaches the market price. Conclusion: the market is pricing in stronger, longer growth or higher margins than the data-centre-driven backlog supports in my base case. Terminal value is 66% of enterprise value, so long-run assumptions drive the answer.",
+  "value_per_share": 164.438362083199,
+  "price": 325.08,
+  "audit": "Clean: BS balances, cash ties, 0 hardcodes"
+ }
+]

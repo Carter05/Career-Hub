@@ -40,7 +40,8 @@ Companion private repo: `career-tools`.
   on github.com (the session token cannot create repos), then pushed.
 - [x] Step 1: credit memos. `python3 scripts/fetch_sec.py && python3 scripts/aecon_data.py && python3 scripts/build_site.py && python3 scripts/verify.py`
   (36 source quotes verified, 105 ratios cross-checked).
-- [ ] Step 2: Excel models (GVA, STRL)
+- [x] Step 2: Excel models (GVA, STRL). `python3 scripts/build_models.py && python3 scripts/audit_models.py && python3 scripts/model_summaries.py`
+  Audit: Clean (0 critical/warn/info). Report: models/audit-report.md. Risk-free = Fed H.15 10y 5.07% (Dec 2, 2026); prices = Bigdata.com Dec 3, 2026 close.
 - [ ] Step 3: /fa-fill (career-tools)
 - [ ] Step 4: interview app + /mock-interview (career-tools)
 - [ ] Step 5: weekly market summary scheduled task
