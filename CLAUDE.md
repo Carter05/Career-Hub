@@ -1,0 +1,48 @@
+# Career Hub: `career-site` (PUBLIC)
+
+Public portfolio website for an Honours Economics student at Wilfrid Laurier University
+(graduating April 2027), working as a Financial Analyst / Underwriter in surety.
+Companion private repo: `career-tools`.
+
+## Ground rules (non-negotiable)
+
+1. **Real, linked sources only.** Every number and fact must come from a real, linked source
+   (company filings on SEC EDGAR / SEDAR+ / official investor sites, central-bank sites, official
+   industry bodies). Never invent figures, quotes or news. If something cannot be verified, say
+   "Not verified" plainly instead of guessing.
+2. **Confidentiality.** No client or employer data ever goes into the public site or any GitHub
+   repo. Client files stay in the local `private/` folder, which is listed in `.gitignore`.
+   Before every commit, run `git status` and confirm nothing from `private/` is staged.
+3. **Formulas.** Render all formulas with KaTeX on web pages; in Excel, show them as real
+   cell formulas (never pasted values).
+4. **Design.** Clean, professional, "expensive" design everywhere: restrained palette
+   (ink navy, warm off-white, one brass accent), serif display type + clean sans body,
+   generous whitespace, no clip-art, no emoji in UI.
+5. **Globe & Mind.** Never modify, copy or redeploy the Globe & Mind app or its repos
+   (`Carter05/globe-and-mind`, `Carter05/Globe-Mind`). The website only links to its existing
+   Vercel URL with a short description and a screenshot.
+6. **Explain in plain English.** The owner is a beginner: every step is explained simply.
+7. **After each step:** commit, push, and update the Status section at the bottom of this file.
+
+## Layout
+- `data/` raw figures per company (JSON) with a source URL on every figure.
+- `scripts/` Python that fetches filings, recalculates every ratio, and builds the HTML.
+- `site/` the generated static website (this is what Vercel serves).
+- `models/` Excel models (also copied to `site/downloads/`).
+
+## Status
+(updated after every step, see bottom)
+
+### Status: last updated 2026-12-04
+- [x] Step 0: setup. Companies: Aecon (ARE), Granite (GVA), Sterling (STRL), CN (CNI), NVIDIA (NVDA).
+  LinkedIn: placeholder in `src/config.json`. Market summary: Sundays 12:00 PM America/Toronto.
+  GitHub repos `career-site` (public) and `career-tools` (private) must be created by the owner
+  on github.com (the session token cannot create repos), then pushed.
+- [x] Step 1: credit memos. `python3 scripts/fetch_sec.py && python3 scripts/aecon_data.py && python3 scripts/build_site.py && python3 scripts/verify.py`
+  (36 source quotes verified, 105 ratios cross-checked).
+- [ ] Step 2: Excel models (GVA, STRL)
+- [ ] Step 3: /fa-fill (career-tools)
+- [ ] Step 4: interview app + /mock-interview (career-tools)
+- [ ] Step 5: weekly market summary scheduled task
+- [ ] Step 6: website + Vercel deploy
+- [ ] Step 7: tests + handover

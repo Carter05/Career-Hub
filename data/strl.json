@@ -1,0 +1,663 @@
+{
+ "ticker": "STRL",
+ "name": "Sterling Infrastructure, Inc.",
+ "currency": "USD",
+ "scale": "millions",
+ "source_system": "SEC EDGAR XBRL companyfacts API",
+ "fiscal_year_ends": [
+  "2023-12-31",
+  "2024-12-31",
+  "2025-12-31"
+ ],
+ "items": {
+  "revenue": {
+   "2023-12-31": {
+    "value": 1972.229,
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 2115.756,
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 2490.049,
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "gross_profit": {
+   "2023-12-31": {
+    "value": 337.638,
+    "tag": "GrossProfit",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 426.123,
+    "tag": "GrossProfit",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 572.314,
+    "tag": "GrossProfit",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "operating_income": {
+   "2023-12-31": {
+    "value": 205.795,
+    "tag": "OperatingIncomeLoss",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 264.622,
+    "tag": "OperatingIncomeLoss",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 405.916,
+    "tag": "OperatingIncomeLoss",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "interest_expense": {
+   "2023-12-31": null,
+   "2024-12-31": null,
+   "2025-12-31": null
+  },
+  "interest_paid": {
+   "2023-12-31": {
+    "value": 27.011,
+    "tag": "InterestPaidNet",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 23.383,
+    "tag": "InterestPaidNet",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 17.842,
+    "tag": "InterestPaidNet",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "net_income": {
+   "2023-12-31": {
+    "value": 138.655,
+    "tag": "NetIncomeLoss",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 257.461,
+    "tag": "NetIncomeLoss",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 290.153,
+    "tag": "NetIncomeLoss",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "da": {
+   "2023-12-31": {
+    "value": 57.403,
+    "tag": "DepreciationDepletionAndAmortization",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 68.41,
+    "tag": "DepreciationDepletionAndAmortization",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 77.114,
+    "tag": "DepreciationDepletionAndAmortization",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "cfo": {
+   "2023-12-31": {
+    "value": 478.584,
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 497.104,
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 439.988,
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "capex": {
+   "2023-12-31": {
+    "value": 64.379,
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 80.954,
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 77.312,
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "cash": {
+   "2023-12-31": {
+    "value": 471.563,
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 664.195,
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 390.721,
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "receivables": {
+   "2023-12-31": {
+    "value": 252.435,
+    "tag": "ReceivablesLongTermContractsOrPrograms",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 247.05,
+    "tag": "ReceivablesLongTermContractsOrPrograms",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 501.163,
+    "tag": "ReceivablesLongTermContractsOrPrograms",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "inventory": {
+   "2023-12-31": null,
+   "2024-12-31": null,
+   "2025-12-31": null
+  },
+  "current_assets": {
+   "2023-12-31": {
+    "value": 847.979,
+    "tag": "AssetsCurrent",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 1021.88,
+    "tag": "AssetsCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 1034.462,
+    "tag": "AssetsCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "total_assets": {
+   "2023-12-31": {
+    "value": 1777.184,
+    "tag": "Assets",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 2016.774,
+    "tag": "Assets",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 2633.831,
+    "tag": "Assets",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "current_liabilities": {
+   "2023-12-31": {
+    "value": 678.168,
+    "tag": "LiabilitiesCurrent",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 741.958,
+    "tag": "LiabilitiesCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 1022.454,
+    "tag": "LiabilitiesCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "total_liabilities": {
+   "2023-12-31": {
+    "value": 1153.331,
+    "tag": "Liabilities",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 1190.296,
+    "tag": "Liabilities",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 1527.396,
+    "tag": "Liabilities",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "liabilities_and_equity": {
+   "2023-12-31": {
+    "value": 1777.184,
+    "tag": "LiabilitiesAndStockholdersEquity",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 2016.774,
+    "tag": "LiabilitiesAndStockholdersEquity",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 2633.831,
+    "tag": "LiabilitiesAndStockholdersEquity",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "equity": {
+   "2023-12-31": {
+    "value": 618.913,
+    "tag": "StockholdersEquity",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 808.081,
+    "tag": "StockholdersEquity",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 1108.517,
+    "tag": "StockholdersEquity",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "equity_incl_nci": {
+   "2023-12-31": {
+    "value": 623.853,
+    "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 826.478,
+    "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 1106.435,
+    "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "goodwill": {
+   "2023-12-31": {
+    "value": 281.117,
+    "tag": "Goodwill",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2024-12-31": {
+    "value": 264.597,
+    "tag": "Goodwill",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 585.221,
+    "tag": "Goodwill",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "intangibles": {
+   "2023-12-31": {
+    "value": 328.397,
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 316.39,
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 554.702,
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "deferred_tax_assets": {
+   "2023-12-31": null,
+   "2024-12-31": null,
+   "2025-12-31": null
+  },
+  "debt_current": {
+   "2023-12-31": {
+    "value": 26.52,
+    "tag": "LongTermDebtCurrent",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 26.423,
+    "tag": "LongTermDebtCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 15.146,
+    "tag": "LongTermDebtCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "debt_noncurrent": {
+   "2023-12-31": {
+    "value": 314.996,
+    "tag": "LongTermDebtNoncurrent",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 289.898,
+    "tag": "LongTermDebtNoncurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 275.903,
+    "tag": "LongTermDebtNoncurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "related_party_receivables": {
+   "2023-12-31": null,
+   "2024-12-31": null,
+   "2025-12-31": null
+  },
+  "contract_assets": {
+   "2023-12-31": null,
+   "2024-12-31": null,
+   "2025-12-31": null
+  },
+  "contract_liabilities": {
+   "2023-12-31": {
+    "value": 444.16,
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 508.846,
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 652.357,
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "rpo": {
+   "2023-12-31": {
+    "value": 2067.016,
+    "tag": "RevenueRemainingPerformanceObligation",
+    "accn": "0000874238-24-000032",
+    "form": "10-K",
+    "filed": "2024-02-27",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423824000032/strl-20231231.htm"
+   },
+   "2024-12-31": {
+    "value": 1693.223,
+    "tag": "RevenueRemainingPerformanceObligation",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 3010.942,
+    "tag": "RevenueRemainingPerformanceObligation",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  },
+  "shares_outstanding": {
+   "2023-12-31": {
+    "value": 30926000,
+    "tag": "CommonStockSharesOutstanding",
+    "accn": "0000874238-25-000025",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423825000025/strl-20241231.htm"
+   },
+   "2024-12-31": {
+    "value": 30669000,
+    "tag": "CommonStockSharesOutstanding",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "2025-12-31": {
+    "value": 30682000,
+    "tag": "CommonStockSharesOutstanding",
+    "accn": "0000874238-26-000024",
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   }
+  }
+ }
+}

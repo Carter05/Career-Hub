@@ -1,0 +1,14 @@
+{
+  "name": "career-site",
+  "private": true,
+  "description": "Career Hub public portfolio site (static).",
+  "scripts": {
+    "build": "python3 scripts/build_site.py",
+    "verify": "python3 scripts/verify.py"
+  },
+  "devDependencies": {
+    "katex": "0.16.22",
+    "@fontsource-variable/inter": "5.2.5",
+    "@fontsource-variable/source-serif-4": "5.2.5"
+  }
+}

@@ -1,0 +1,698 @@
+{
+ "ticker": "NVDA",
+ "name": "NVIDIA Corporation",
+ "currency": "USD",
+ "scale": "millions",
+ "source_system": "SEC EDGAR XBRL companyfacts API",
+ "fiscal_year_ends": [
+  "2024-01-28",
+  "2025-01-26",
+  "2026-01-25"
+ ],
+ "items": {
+  "revenue": {
+   "2024-01-28": {
+    "value": 60922.0,
+    "tag": "Revenues",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 130497.0,
+    "tag": "Revenues",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 215938.0,
+    "tag": "Revenues",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "gross_profit": {
+   "2024-01-28": {
+    "value": 44301.0,
+    "tag": "GrossProfit",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 97858.0,
+    "tag": "GrossProfit",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 153463.0,
+    "tag": "GrossProfit",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "operating_income": {
+   "2024-01-28": {
+    "value": 32972.0,
+    "tag": "OperatingIncomeLoss",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 81453.0,
+    "tag": "OperatingIncomeLoss",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 130387.0,
+    "tag": "OperatingIncomeLoss",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "interest_expense": {
+   "2024-01-28": {
+    "value": 257.0,
+    "tag": "InterestExpenseNonoperating",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 247.0,
+    "tag": "InterestExpenseNonoperating",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 259.0,
+    "tag": "InterestExpenseNonoperating",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "interest_paid": {
+   "2024-01-28": {
+    "value": 252.0,
+    "tag": "InterestPaidNet",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 246.0,
+    "tag": "InterestPaidNet",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2026-01-25": null
+  },
+  "net_income": {
+   "2024-01-28": {
+    "value": 29760.0,
+    "tag": "NetIncomeLoss",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 72880.0,
+    "tag": "NetIncomeLoss",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 120067.0,
+    "tag": "NetIncomeLoss",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "da": {
+   "2024-01-28": {
+    "value": 1508.0,
+    "tag": "DepreciationDepletionAndAmortization",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 1864.0,
+    "tag": "DepreciationDepletionAndAmortization",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 2843.0,
+    "tag": "DepreciationDepletionAndAmortization",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "cfo": {
+   "2024-01-28": {
+    "value": 28090.0,
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 64089.0,
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 102718.0,
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "capex": {
+   "2024-01-28": {
+    "value": 1069.0,
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 3236.0,
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 6042.0,
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "cash": {
+   "2024-01-28": {
+    "value": 7280.0,
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 8589.0,
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 10605.0,
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "receivables": {
+   "2024-01-28": {
+    "value": 9999.0,
+    "tag": "AccountsReceivableNetCurrent",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 23065.0,
+    "tag": "AccountsReceivableNetCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 38466.0,
+    "tag": "AccountsReceivableNetCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "inventory": {
+   "2024-01-28": {
+    "value": 5282.0,
+    "tag": "InventoryNet",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 10080.0,
+    "tag": "InventoryNet",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 21403.0,
+    "tag": "InventoryNet",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "current_assets": {
+   "2024-01-28": {
+    "value": 44345.0,
+    "tag": "AssetsCurrent",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 80126.0,
+    "tag": "AssetsCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 125605.0,
+    "tag": "AssetsCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "total_assets": {
+   "2024-01-28": {
+    "value": 65728.0,
+    "tag": "Assets",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 111601.0,
+    "tag": "Assets",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 206803.0,
+    "tag": "Assets",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "current_liabilities": {
+   "2024-01-28": {
+    "value": 10631.0,
+    "tag": "LiabilitiesCurrent",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 18047.0,
+    "tag": "LiabilitiesCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 32163.0,
+    "tag": "LiabilitiesCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "total_liabilities": {
+   "2024-01-28": {
+    "value": 22750.0,
+    "tag": "Liabilities",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 32274.0,
+    "tag": "Liabilities",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 49510.0,
+    "tag": "Liabilities",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "liabilities_and_equity": {
+   "2024-01-28": {
+    "value": 65728.0,
+    "tag": "LiabilitiesAndStockholdersEquity",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 111601.0,
+    "tag": "LiabilitiesAndStockholdersEquity",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 206803.0,
+    "tag": "LiabilitiesAndStockholdersEquity",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "equity": {
+   "2024-01-28": {
+    "value": 42978.0,
+    "tag": "StockholdersEquity",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2025-01-26": {
+    "value": 79327.0,
+    "tag": "StockholdersEquity",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 157293.0,
+    "tag": "StockholdersEquity",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "equity_incl_nci": {
+   "2024-01-28": null,
+   "2025-01-26": null,
+   "2026-01-25": null
+  },
+  "goodwill": {
+   "2024-01-28": {
+    "value": 4430.0,
+    "tag": "Goodwill",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 5188.0,
+    "tag": "Goodwill",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 20832.0,
+    "tag": "Goodwill",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "intangibles": {
+   "2024-01-28": {
+    "value": 1112.0,
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 807.0,
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 3306.0,
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "deferred_tax_assets": {
+   "2024-01-28": {
+    "value": 6081.0,
+    "tag": "DeferredIncomeTaxAssetsNet",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 10979.0,
+    "tag": "DeferredIncomeTaxAssetsNet",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 13258.0,
+    "tag": "DeferredIncomeTaxAssetsNet",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "debt_current": {
+   "2024-01-28": {
+    "value": 1250.0,
+    "tag": "LongTermDebtCurrent",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 0.0,
+    "tag": "LongTermDebtCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 999.0,
+    "tag": "LongTermDebtCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "debt_noncurrent": {
+   "2024-01-28": {
+    "value": 8459.0,
+    "tag": "LongTermDebtNoncurrent",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 8463.0,
+    "tag": "LongTermDebtNoncurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 7469.0,
+    "tag": "LongTermDebtNoncurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "related_party_receivables": {
+   "2024-01-28": null,
+   "2025-01-26": null,
+   "2026-01-25": null
+  },
+  "contract_assets": {
+   "2024-01-28": null,
+   "2025-01-26": null,
+   "2026-01-25": null
+  },
+  "contract_liabilities": {
+   "2024-01-28": {
+    "value": 764.0,
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 837.0,
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 1379.0,
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "rpo": {
+   "2024-01-28": {
+    "value": 1100.0,
+    "tag": "RevenueRemainingPerformanceObligation",
+    "accn": "0001045810-24-000029",
+    "form": "10-K",
+    "filed": "2024-02-21",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+   },
+   "2025-01-26": {
+    "value": 1700.0,
+    "tag": "RevenueRemainingPerformanceObligation",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2026-01-25": {
+    "value": 2300.0,
+    "tag": "RevenueRemainingPerformanceObligation",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  },
+  "shares_outstanding": {
+   "2024-01-28": {
+    "value": 24643000000,
+    "tag": "CommonStockSharesOutstanding",
+    "accn": "0001045810-25-000023",
+    "form": "10-K",
+    "filed": "2025-02-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+   },
+   "2025-01-26": {
+    "value": 24477000000,
+    "tag": "CommonStockSharesOutstanding",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   },
+   "2026-01-25": {
+    "value": 24304000000,
+    "tag": "CommonStockSharesOutstanding",
+    "accn": "0001045810-26-000021",
+    "form": "10-K",
+    "filed": "2026-02-25",
+    "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+   }
+  }
+ }
+}

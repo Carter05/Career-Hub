@@ -1,0 +1,9 @@
+{
+  "name": "Carter Alton",
+  "headline": "Honours Economics, Wilfrid Laurier University (April 2027). Financial Analyst / Underwriter in surety.",
+  "tagline": "I read contractors' financial statements for a living, and publish my public-company credit work here, with every number sourced.",
+  "linkedin": "",
+  "linkedin_placeholder_note": "TODO: paste your LinkedIn URL into src/config.json -> linkedin, then run: python3 scripts/build_site.py",
+  "site_url": "https://career-site.vercel.app",
+  "globe_and_mind_url": "https://globe-and-mind.vercel.app"
+}
