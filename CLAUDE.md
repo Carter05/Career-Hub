@@ -24,7 +24,19 @@ Companion private repo: `career-tools`.
 6. **Explain in plain English.** The owner is a beginner: every step is explained simply.
 7. **After each step:** commit, push, and update the Status section at the bottom of this file.
 
+## Alton Capital rules (owner's hard rules, 2026-12-25)
+- Never modify, copy or redeploy Globe & Mind or its repos; linking is fine.
+- No client or employer data, ever. The FA template auto-filler and anything from the employer stay OUT (so does `fa-demo-aecon-2025.xlsx`).
+- API keys only in Vercel environment variables, used server-side (`TIINGO_API_KEY`). Never in browser code or the repo.
+- Personal positions/holdings: on the device only (localStorage), never in the repo or on a server.
+- Free tiers only. Work in phases; commit + push after each; keep PROGRESS.md current.
+- Every Research number comes from the Excel model via `npm run export-models`; never type numbers into JSON or pages.
+  Words go in the JSON `narrative` section. Computed extras (e.g. reverse DCF) are labelled "computed, not in the model".
+
 ## Layout
+- Alton Capital (branch `alton-capital`, Next.js): `app/` pages + `app/api/prices`; `lib/` (xlsx reader, extractor, coverage, prices, brand);
+  `data/coverage.json` + `data/companies/*.json`; `models/research/` (valuation workbooks + templates); `tests/` (vitest); PROGRESS.md.
+- Old static site (still what main serves): `npm run legacy:build`.
 - `data/` raw figures per company (JSON) with a source URL on every figure.
 - `scripts/` Python that fetches filings, recalculates every ratio, and builds the HTML.
 - `site/` the generated static website (this is what Vercel serves).
@@ -66,3 +78,5 @@ Companion private repo: `career-tools`.
 - [x] Step 5: deployed (main = e1a0f5c+). Live click-test `node scripts/test_site.js <url>`: 14 pages + 4 downloads, phone + desktop,
   207 checks pass. Private-text scan of the public build: clean (Career-Tools `node hq/check.mjs`).
   Open: LinkedIn URL still empty in src/config.json; resume experience has no start date (owner to supply).
+- [x] Alton Capital Phase 1 (branch `alton-capital`, 2026-12-25): data foundation. `npm run export-models`, `npm run check-models`
+  (runs in `npm run build`), `npm run add-company`, `npm test` (22 pass). Details and next steps: PROGRESS.md.

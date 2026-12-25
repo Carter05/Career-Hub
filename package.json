@@ -1,14 +1,38 @@
 {
-  "name": "career-site",
+  "name": "alton-capital",
   "private": true,
-  "description": "Career Hub public portfolio site (static).",
+  "description": "Alton Capital: Research (public company analysis) and Terminal (personal dashboard).",
   "scripts": {
-    "build": "python3 scripts/build_site.py && python3 scripts/site_check.py",
-    "verify": "python3 scripts/verify.py"
+    "dev": "next dev",
+    "build": "npm run check-models && next build",
+    "start": "next start",
+    "export-models": "tsx scripts/export_models.ts",
+    "check-models": "tsx scripts/export_models.ts --check",
+    "add-company": "tsx scripts/add_company.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "legacy:build": "python3 scripts/build_site.py && python3 scripts/site_check.py",
+    "legacy:verify": "python3 scripts/verify.py"
   },
   "devDependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.3.0",
     "@fontsource-variable/newsreader": "^5.3.0",
-    "katex": "0.16.22"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "katex": "0.16.22",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2",
+    "fflate": "^0.8.4",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

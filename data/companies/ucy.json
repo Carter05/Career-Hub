@@ -1,0 +1,2419 @@
+{
+ "ticker": "UCY",
+ "name": "United City Yachts",
+ "kind": "private",
+ "as_of": "2026-12-10",
+ "model_file": "models/research/United_City_Yachts_Valuation.xlsx",
+ "model_sha256": "f8f1690ca358c17bf41a14c8dadfe9785e92b763065adef5a23cc55ea2562416",
+ "exported_at": "2026-12-25T02:48:17.228Z",
+ "narrative": {
+  "overview": [],
+  "thesis": [],
+  "change_my_mind": [],
+  "risks": [],
+  "catalysts": []
+ },
+ "model": {
+  "layout": "private",
+  "profile": {
+   "company": "United City Yachts",
+   "ticker": null,
+   "currency": "C$",
+   "units": "thousands",
+   "basis": "Estimated (no public accounts)",
+   "period": "FY2026E (Jan-26–Dec-26)",
+   "valuation_date": "2026-12-10"
+  },
+  "cover": {
+   "title": "United City Yachts",
+   "subtitle": "Private company · FY2026E (Jan-26–Dec-26) · valuation date 10 Dec 2026",
+   "headline": "Equity value C$2,375k (range 1,523 – 3,591) · 3.8x EBITDA",
+   "note": "Blue cells on Inputs drive the model. Not investment advice.",
+   "disclosure": "Built from public information only; not verified with the company."
+  },
+  "takeaways": [
+   "Four revenue methods; run-rate and market share anchor base",
+   "Earnings estimate, not the multiple, drives the range",
+   "US expansion is upside, not in the value"
+  ],
+  "risks": [
+   "Rates and boat financing: affordability, days on market",
+   "Broker departures take listings and clients",
+   "US commission litigation could cut the 10% norm",
+   "No audited accounts; several inputs self-reported",
+   "US expansion burns cash before scale"
+  ],
+  "summary": {
+   "tiles": [
+    {
+     "title": "Equity value (mid)",
+     "value": 2375.43152048959,
+     "note": "Case: Base"
+    },
+    {
+     "title": "Implied EV / EBITDA",
+     "value": 3.83318105450594,
+     "note": "EV / revenue 0.9x"
+    },
+    {
+     "title": "Value range",
+     "value": "1,523 – 3,591",
+     "note": "Low – high (000)"
+    },
+    {
+     "title": "EBITDA margin",
+     "value": 0.221932091783476,
+     "note": "EBITDA 620"
+    },
+    {
+     "title": "Revenue",
+     "value": 2792.30642399218,
+     "note": "FY2026E (Jan-26–Dec-26)"
+    }
+   ],
+   "key_figures": [
+    {
+     "label": "Brokerage GCI",
+     "Low": 1525.41725641026,
+     "Base": 2520.57159399095,
+     "High": 4073.91290384615,
+     "Selected": 2520.57159399095
+    },
+    {
+     "label": "Ancillary revenue",
+     "Low": 18.0110150571085,
+     "Base": 271.734830001228,
+     "High": 864.41763456172,
+     "Selected": 271.734830001228
+    },
+    {
+     "label": "Total revenue",
+     "Low": 1543.42827146737,
+     "Base": 2792.30642399218,
+     "High": 4938.33053840787,
+     "Selected": 2792.30642399218
+    },
+    {
+     "label": "Company dollar",
+     "Low": 699.946026677447,
+     "Base": 1464.0869194964,
+     "High": 2888.96532303668,
+     "Selected": 1464.0869194964
+    },
+    {
+     "label": "EBITDA",
+     "Low": 98.4717649600576,
+     "Base": 619.702405577021,
+     "High": 1666.89887996405,
+     "Selected": 619.702405577021
+    },
+    {
+     "label": "EBITDA margin",
+     "Low": 0.0638006746283316,
+     "Base": 0.221932091783476,
+     "High": 0.337542994945303,
+     "Selected": 0.221932091783476
+    },
+    {
+     "label": "SDE",
+     "Low": 198.471764960058,
+     "Base": 719.702405577021,
+     "High": 1766.89887996405,
+     "Selected": 719.702405577021
+    }
+   ],
+   "equity_value": [
+    {
+     "label": "Trading comps",
+     "Low": 1409.82297268772,
+     "Mid": 2572.50566331067,
+     "High": 4398.52093617951,
+     "Weight": 0.3
+    },
+    {
+     "label": "Precedents",
+     "Low": 1747.5607837272,
+     "Mid": 2850.6310656543,
+     "High": 4213.97635792375,
+     "Weight": 0.3
+    },
+    {
+     "label": "SDE multiple",
+     "Low": 1439.40481115404,
+     "Mid": 1871.22625450026,
+     "High": 2518.95841951958,
+     "Weight": 0.4
+    },
+    {
+     "label": "Concluded",
+     "Low": 1522.97705138609,
+     "Mid": 2375.43152048959,
+     "High": 3591.33255603881,
+     "Weight": 1
+    },
+    {
+     "label": "Master check",
+     "Low": true
+    }
+   ],
+   "revenue_methods": [
+    {
+     "label": "A · Listings",
+     "Base GCI": 2830.26744,
+     "Weight": 0.3
+    },
+    {
+     "label": "B · Brokers",
+     "Base GCI": 1490.58,
+     "Weight": 0.2
+    },
+    {
+     "label": "C · Market share",
+     "Base GCI": 3392.10529411765,
+     "Weight": 0.25
+    },
+    {
+     "label": "D · Run-rate",
+     "Base GCI": 2101.39615384615,
+     "Weight": 0.25
+    }
+   ],
+   "master_check": true
+  },
+  "revenue": [
+   {
+    "label": "A · Listings capacity",
+    "section": true
+   },
+   {
+    "label": "Active listings",
+    "Unit": "#",
+    "Low": 225,
+    "Base": 240,
+    "High": 260
+   },
+   {
+    "label": "Listing turnover",
+    "Unit": "x",
+    "Low": 1.9,
+    "Base": 2.2,
+    "High": 2.5
+   },
+   {
+    "label": "Sell-through rate",
+    "Unit": "%",
+    "Low": 0.5,
+    "Base": 0.55,
+    "High": 0.6
+   },
+   {
+    "label": "Own listings sold",
+    "Unit": "#",
+    "Low": 213.75,
+    "Base": 290.4,
+    "High": 390
+   },
+   {
+    "label": "In-house buyer share",
+    "Unit": "%",
+    "Low": 0.4,
+    "Base": 0.5,
+    "High": 0.6
+   },
+   {
+    "label": "Buy-side deals",
+    "Unit": "% own",
+    "Low": 0.1,
+    "Base": 0.2,
+    "High": 0.3
+   },
+   {
+    "label": "Buyer-side deals",
+    "Unit": "#",
+    "Low": 106.875,
+    "Base": 203.28,
+    "High": 351
+   },
+   {
+    "label": "Total sides",
+    "Unit": "#",
+    "Low": 320.625,
+    "Base": 493.68,
+    "High": 741
+   },
+   {
+    "label": "Average asking price",
+    "Unit": "000",
+    "Low": 115,
+    "Base": 140,
+    "High": 165
+   },
+   {
+    "label": "Sale-to-list ratio",
+    "Unit": "%",
+    "Low": 0.88,
+    "Base": 0.91,
+    "High": 0.93
+   },
+   {
+    "label": "Average sale price",
+    "Unit": "000",
+    "Low": 101.2,
+    "Base": 127.4,
+    "High": 153.45
+   },
+   {
+    "label": "Total commission rate",
+    "Unit": "%",
+    "Low": 0.08,
+    "Base": 0.09,
+    "High": 0.1
+   },
+   {
+    "label": "Share per side",
+    "Unit": "%",
+    "Low": 0.5,
+    "Base": 0.5,
+    "High": 0.5
+   },
+   {
+    "label": "Commission per side",
+    "Unit": "000",
+    "Low": 4.048,
+    "Base": 5.733,
+    "High": 7.6725
+   },
+   {
+    "label": "GCI: Method A",
+    "Unit": "000",
+    "Low": 1297.89,
+    "Base": 2830.26744,
+    "High": 5685.3225
+   },
+   {
+    "label": "B · Broker productivity",
+    "section": true
+   },
+   {
+    "label": "Brokers",
+    "Unit": "#",
+    "Low": 15,
+    "Base": 20,
+    "High": 24
+   },
+   {
+    "label": "Sides per broker",
+    "Unit": "#",
+    "Low": 10,
+    "Base": 13,
+    "High": 15
+   },
+   {
+    "label": "Total sides",
+    "Unit": "#",
+    "Low": 150,
+    "Base": 260,
+    "High": 360
+   },
+   {
+    "label": "GCI: Method B",
+    "Unit": "000",
+    "Low": 607.2,
+    "Base": 1490.58,
+    "High": 2762.1
+   },
+   {
+    "label": "C · Market share",
+    "section": true
+   },
+   {
+    "label": "Market sales: two months",
+    "Unit": "000",
+    "Low": 49287,
+    "Base": 49287,
+    "High": 49287
+   },
+   {
+    "label": "Seasonal weight: two months",
+    "Unit": "%",
+    "Low": 0.17,
+    "Base": 0.17,
+    "High": 0.17
+   },
+   {
+    "label": "Annual market sales",
+    "Unit": "000",
+    "Low": 289923.529411765,
+    "Base": 289923.529411765,
+    "High": 289923.529411765
+   },
+   {
+    "label": "Firm share of value",
+    "Unit": "%",
+    "Low": 0.1,
+    "Base": 0.13,
+    "High": 0.16
+   },
+   {
+    "label": "Home-market share",
+    "Unit": "%",
+    "Low": 0.9,
+    "Base": 0.85,
+    "High": 0.8
+   },
+   {
+    "label": "Firm sales value",
+    "Unit": "000",
+    "Low": 32213.7254901961,
+    "Base": 44341.2456747405,
+    "High": 57984.7058823529
+   },
+   {
+    "label": "Sides per reported sale",
+    "Unit": "#",
+    "Low": 1.7,
+    "Base": 1.7,
+    "High": 1.7
+   },
+   {
+    "label": "GCI: Method C",
+    "Unit": "000",
+    "Low": 2190.53333333333,
+    "Base": 3392.10529411765,
+    "High": 4928.7
+   },
+   {
+    "label": "D · Observed run-rate",
+    "section": true
+   },
+   {
+    "label": "Reported sales: one month",
+    "Unit": "000",
+    "Low": 3571,
+    "Base": 3571,
+    "High": 3571
+   },
+   {
+    "label": "Seasonal weight: that month",
+    "Unit": "%",
+    "Low": 0.13,
+    "Base": 0.13,
+    "High": 0.13
+   },
+   {
+    "label": "Annualised sales value",
+    "Unit": "000",
+    "Low": 27469.2307692308,
+    "Base": 27469.2307692308,
+    "High": 27469.2307692308
+   },
+   {
+    "label": "GCI: Method D",
+    "Unit": "000",
+    "Low": 1867.90769230769,
+    "Base": 2101.39615384615,
+    "High": 2334.88461538462
+   },
+   {
+    "label": "Reconciliation",
+    "section": true
+   },
+   {
+    "label": "Method A",
+    "Unit": "000",
+    "Low": 1297.89,
+    "Base": 2830.26744,
+    "High": 5685.3225,
+    "Weight": 0.3
+   },
+   {
+    "label": "Method B",
+    "Unit": "000",
+    "Low": 607.2,
+    "Base": 1490.58,
+    "High": 2762.1,
+    "Weight": 0.2
+   },
+   {
+    "label": "Method C",
+    "Unit": "000",
+    "Low": 2190.53333333333,
+    "Base": 3392.10529411765,
+    "High": 4928.7,
+    "Weight": 0.25
+   },
+   {
+    "label": "Method D",
+    "Unit": "000",
+    "Low": 1867.90769230769,
+    "Base": 2101.39615384615,
+    "High": 2334.88461538462,
+    "Weight": 0.25
+   },
+   {
+    "label": "Triangulated GCI",
+    "Unit": "000",
+    "Low": 1525.41725641026,
+    "Base": 2520.57159399095,
+    "High": 4073.91290384615,
+    "Weight": 1
+   },
+   {
+    "label": "Method spread (max − min)",
+    "Unit": "% GCI",
+    "Low": 1.0379673670792,
+    "Base": 0.754402413583843,
+    "High": 0.822412742661302
+   },
+   {
+    "label": "Ancillary (buyer-side deals only)",
+    "section": true
+   },
+   {
+    "label": "Buyer-side deals (triangulated)",
+    "Unit": "#",
+    "Low": 125.610775396101,
+    "Base": 181.036529051997,
+    "High": 251.51491920643
+   },
+   {
+    "label": "Buyers financed",
+    "Unit": "%",
+    "Low": 0.25,
+    "Base": 0.35,
+    "High": 0.4
+   },
+   {
+    "label": "Loan-to-value",
+    "Unit": "%",
+    "Low": 0.8,
+    "Base": 0.8,
+    "High": 0.8
+   },
+   {
+    "label": "Referral fee",
+    "Unit": "% loan",
+    "Low": 0.005,
+    "Base": 0.01,
+    "High": 0.0125
+   },
+   {
+    "label": "Financing referral income",
+    "Unit": "000",
+    "Low": 12.7118104700855,
+    "Base": 64.5793506434283,
+    "High": 154.379857408907
+   },
+   {
+    "label": "Insurance attach rate",
+    "Unit": "%",
+    "Low": 0.15,
+    "Base": 0.25,
+    "High": 0.35
+   },
+   {
+    "label": "Average premium",
+    "Unit": "000",
+    "Low": 1.5,
+    "Base": 2,
+    "High": 2.5
+   },
+   {
+    "label": "Commission on premium",
+    "Unit": "%",
+    "Low": 0.125,
+    "Base": 0.15,
+    "High": 0.2
+   },
+   {
+    "label": "Policy years in force",
+    "Unit": "yrs",
+    "Low": 1.5,
+    "Base": 2,
+    "High": 2.5
+   },
+   {
+    "label": "Insurance commission income",
+    "Unit": "000",
+    "Low": 5.29920458702303,
+    "Base": 27.1554793577995,
+    "High": 110.037777152813
+   },
+   {
+    "label": "Large deals",
+    "Unit": "#",
+    "Low": 0,
+    "Base": 1,
+    "High": 2
+   },
+   {
+    "label": "Large-deal price",
+    "Unit": "000",
+    "Low": 2500,
+    "Base": 4000,
+    "High": 6000
+   },
+   {
+    "label": "Firm share of commission",
+    "Unit": "%",
+    "Low": 0.5,
+    "Base": 0.5,
+    "High": 0.5
+   },
+   {
+    "label": "Large-deal GCI",
+    "Unit": "000",
+    "Low": 0,
+    "Base": 180,
+    "High": 600
+   },
+   {
+    "label": "Ancillary revenue",
+    "Unit": "000",
+    "Low": 18.0110150571085,
+    "Base": 271.734830001228,
+    "High": 864.41763456172
+   },
+   {
+    "label": "Total revenue",
+    "Unit": "000",
+    "Low": 1543.42827146737,
+    "Base": 2792.30642399218,
+    "High": 4938.33053840787
+   },
+   {
+    "label": "Third-party ceiling",
+    "Unit": "000",
+    "Low": 6900,
+    "Base": 7000,
+    "High": 7150
+   },
+   {
+    "label": "Revenue within ceiling",
+    "Low": "Yes",
+    "Base": "Yes",
+    "High": "Yes"
+   },
+   {
+    "label": "Memo: expansion GCI (next year, not valued)",
+    "section": true
+   },
+   {
+    "label": "Expansion GCI",
+    "Unit": "000",
+    "Low": 79.488,
+    "Base": 340.2,
+    "High": 1115.4
+   }
+  ],
+  "income_statement": [
+   {
+    "label": "Brokerage GCI",
+    "Unit": "000",
+    "Low": 1525.41725641026,
+    "Base": 2520.57159399095,
+    "High": 4073.91290384615,
+    "Selected": 2520.57159399095,
+    "% revenue": 0.902684451940369
+   },
+   {
+    "label": "Ancillary revenue",
+    "Unit": "000",
+    "Low": 18.0110150571085,
+    "Base": 271.734830001228,
+    "High": 864.41763456172,
+    "Selected": 271.734830001228,
+    "% revenue": 0.0973155480596312
+   },
+   {
+    "label": "Total revenue",
+    "Unit": "000",
+    "Low": 1543.42827146737,
+    "Base": 2792.30642399218,
+    "High": 4938.33053840787,
+    "Selected": 2792.30642399218,
+    "% revenue": 1
+   },
+   {
+    "label": "Broker commission splits",
+    "Unit": "000",
+    "Low": -838.979491025641,
+    "Base": -1260.28579699548,
+    "High": -1833.26080673077,
+    "Selected": -1260.28579699548,
+    "% revenue": -0.451342225970184
+   },
+   {
+    "label": "Broker share of ancillary",
+    "Unit": "000",
+    "Low": -4.50275376427713,
+    "Base": -67.933707500307,
+    "High": -216.10440864043,
+    "Selected": -67.933707500307,
+    "% revenue": -0.0243288870149078
+   },
+   {
+    "label": "Company dollar",
+    "Unit": "000",
+    "Low": 699.946026677447,
+    "Base": 1464.0869194964,
+    "High": 2888.96532303668,
+    "Selected": 1464.0869194964,
+    "% revenue": 0.524328887014908
+   },
+   {
+    "label": "Company dollar margin",
+    "Unit": "%",
+    "Low": 0.453500845887704,
+    "Base": 0.524328887014908,
+    "High": 0.585008496407388,
+    "Selected": 0.524328887014908
+   },
+   {
+    "label": "Listing platforms",
+    "Unit": "000",
+    "Low": -135,
+    "Base": -144,
+    "High": -156,
+    "Selected": -144,
+    "% revenue": -0.0515702713580132
+   },
+   {
+    "label": "Trade shows",
+    "Unit": "000",
+    "Low": -48,
+    "Base": -72,
+    "High": -96,
+    "Selected": -72,
+    "% revenue": -0.0257851356790066
+   },
+   {
+    "label": "Other marketing",
+    "Unit": "000",
+    "Low": -46.302848144021,
+    "Base": -83.7691927197653,
+    "High": -148.149916152236,
+    "Selected": -83.7691927197653,
+    "% revenue": -0.03
+   },
+   {
+    "label": "Rent",
+    "Unit": "000",
+    "Low": -75,
+    "Base": -125,
+    "High": -175,
+    "Selected": -125,
+    "% revenue": -0.0447658605538309
+   },
+   {
+    "label": "Admin staff",
+    "Unit": "000",
+    "Low": -120,
+    "Base": -180,
+    "High": -300,
+    "Selected": -180,
+    "% revenue": -0.0644628391975165
+   },
+   {
+    "label": "Owners' salary",
+    "Unit": "000",
+    "Low": -100,
+    "Base": -100,
+    "High": -100,
+    "Selected": -100,
+    "% revenue": -0.0358126884430647
+   },
+   {
+    "label": "Other G&A",
+    "Unit": "000",
+    "Low": -77.1714135733683,
+    "Base": -139.615321199609,
+    "High": -246.916526920394,
+    "Selected": -139.615321199609,
+    "% revenue": -0.05
+   },
+   {
+    "label": "Operating expenses",
+    "Unit": "000",
+    "Low": -601.474261717389,
+    "Base": -844.384513919374,
+    "High": -1222.06644307263,
+    "Selected": -844.384513919374,
+    "% revenue": -0.302396795231432
+   },
+   {
+    "label": "EBITDA",
+    "Unit": "000",
+    "Low": 98.4717649600576,
+    "Base": 619.702405577021,
+    "High": 1666.89887996405,
+    "Selected": 619.702405577021,
+    "% revenue": 0.221932091783476
+   },
+   {
+    "label": "EBITDA margin",
+    "Unit": "%",
+    "Low": 0.0638006746283316,
+    "Base": 0.221932091783476,
+    "High": 0.337542994945303,
+    "Selected": 0.221932091783476
+   },
+   {
+    "label": "SDE",
+    "Unit": "000",
+    "Low": 198.471764960058,
+    "Base": 719.702405577021,
+    "High": 1766.89887996405,
+    "Selected": 719.702405577021,
+    "% revenue": 0.257744780226541
+   }
+  ],
+  "comps": [
+   {
+    "label": "EBITDA (selected case)",
+    "Unit": "000",
+    "Low": 619.702405577021,
+    "Mid": 619.702405577021,
+    "High": 619.702405577021
+   },
+   {
+    "label": "Net debt / (cash)",
+    "Unit": "000",
+    "Low": 0,
+    "Mid": 0,
+    "High": 0
+   },
+   {
+    "label": "Listed peer EV/EBITDA",
+    "Unit": "x",
+    "Low": 12.6746347941567,
+    "Mid": 12.6746347941567,
+    "High": 12.6746347941567
+   },
+   {
+    "label": "Peer multiple",
+    "Unit": "x",
+    "Low": 6.5,
+    "Mid": 9.2248782647189,
+    "High": 12.6746347941567
+   },
+   {
+    "label": "Size discount",
+    "Unit": "%",
+    "Low": 0.5,
+    "Mid": 0.4,
+    "High": 0.3
+   },
+   {
+    "label": "Adjusted multiple",
+    "Unit": "x",
+    "Low": 3.25,
+    "Mid": 5.53492695883134,
+    "High": 8.87224435590969
+   },
+   {
+    "label": "Enterprise value",
+    "Unit": "000",
+    "Low": 2014.03281812532,
+    "Mid": 3430.00755108089,
+    "High": 5498.15117022439
+   },
+   {
+    "label": "DLOM",
+    "Unit": "%",
+    "Low": 0.3,
+    "Mid": 0.25,
+    "High": 0.2
+   },
+   {
+    "label": "Equity value: comps",
+    "Unit": "000",
+    "Low": 1409.82297268772,
+    "Mid": 2572.50566331067,
+    "High": 4398.52093617951,
+    "Width": 2988.69796349179
+   }
+  ],
+  "precedents": [
+   {
+    "label": "EBITDA (selected case)",
+    "Unit": "000",
+    "Low": 619.702405577021,
+    "Mid": 619.702405577021,
+    "High": 619.702405577021
+   },
+   {
+    "label": "Net debt / (cash)",
+    "Unit": "000",
+    "Low": 0,
+    "Mid": 0,
+    "High": 0
+   },
+   {
+    "label": "Precedent EV/EBITDA",
+    "Unit": "x",
+    "Low": 9.4,
+    "Mid": 11.5,
+    "High": 13.6
+   },
+   {
+    "label": "Size discount",
+    "Unit": "%",
+    "Low": 0.7,
+    "Mid": 0.6,
+    "High": 0.5
+   },
+   {
+    "label": "Adjusted multiple",
+    "Unit": "x",
+    "Low": 2.82,
+    "Mid": 4.6,
+    "High": 6.8
+   },
+   {
+    "label": "Equity value: precedents",
+    "Unit": "000",
+    "Low": 1747.5607837272,
+    "Mid": 2850.6310656543,
+    "High": 4213.97635792375,
+    "Width": 2466.41557419654
+   },
+   {
+    "label": "Control prices: no DLOM",
+    "section": true
+   }
+  ],
+  "valuation": [
+   {
+    "label": "SDE (selected case)",
+    "Unit": "000",
+    "Low": 719.702405577021,
+    "Mid": 719.702405577021,
+    "High": 719.702405577021
+   },
+   {
+    "label": "Net debt / (cash)",
+    "Unit": "000",
+    "Low": 0,
+    "Mid": 0,
+    "High": 0
+   },
+   {
+    "label": "SDE multiple",
+    "Unit": "x",
+    "Low": 2,
+    "Mid": 2.6,
+    "High": 3.5
+   },
+   {
+    "label": "Equity value: SDE",
+    "Unit": "000",
+    "Low": 1439.40481115404,
+    "Mid": 1871.22625450026,
+    "High": 2518.95841951958
+   },
+   {
+    "label": "Concluded value",
+    "Width": "Weight"
+   },
+   {
+    "label": "Comps",
+    "Unit": "000",
+    "Low": 1409.82297268772,
+    "Mid": 2572.50566331067,
+    "High": 4398.52093617951,
+    "Width": 0.3
+   },
+   {
+    "label": "Precedents",
+    "Unit": "000",
+    "Low": 1747.5607837272,
+    "Mid": 2850.6310656543,
+    "High": 4213.97635792375,
+    "Width": 0.3
+   },
+   {
+    "label": "SDE",
+    "Unit": "000",
+    "Low": 1439.40481115404,
+    "Mid": 1871.22625450026,
+    "High": 2518.95841951958,
+    "Width": 0.4
+   },
+   {
+    "label": "Concluded equity value",
+    "Unit": "000",
+    "Low": 1522.97705138609,
+    "Mid": 2375.43152048959,
+    "High": 3591.33255603881,
+    "Width": 1
+   },
+   {
+    "label": "Implied EV / revenue",
+    "Unit": "x",
+    "Low": 0.545419026472276,
+    "Mid": 0.850705889611292,
+    "High": 1.28615273924853
+   },
+   {
+    "label": "Implied EV / EBITDA",
+    "Unit": "x",
+    "Low": 2.45759422212991,
+    "Mid": 3.83318105450594,
+    "High": 5.79525353414567
+   },
+   {
+    "label": "Operating cases at mid multiples",
+    "section": true
+   },
+   {
+    "label": "Concluded at case earnings",
+    "Unit": "000",
+    "Low": 464.934327179593,
+    "Mid": 2375.43152048959,
+    "High": 6213.78208789371
+   }
+  ],
+  "football_field": [
+   {
+    "label": "Trading comps",
+    "Low": 1409.82297268772,
+    "High": 4398.52093617951,
+    "Width": 2988.69796349179,
+    "Mid": 2572.50566331067
+   },
+   {
+    "label": "Precedent transactions",
+    "Low": 1747.5607837272,
+    "High": 4213.97635792375,
+    "Width": 2466.41557419654,
+    "Mid": 2850.6310656543
+   },
+   {
+    "label": "SDE multiple",
+    "Low": 1439.40481115404,
+    "High": 2518.95841951958,
+    "Width": 1079.55360836553,
+    "Mid": 1871.22625450026
+   },
+   {
+    "label": "Operating cases",
+    "Low": 464.934327179593,
+    "High": 6213.78208789371,
+    "Width": 5748.84776071412,
+    "Mid": 2375.43152048959
+   },
+   {
+    "label": "Concluded range",
+    "Low": 1522.97705138609,
+    "High": 3591.33255603881,
+    "Width": 2068.35550465271,
+    "Mid": 2375.43152048959
+   }
+  ],
+  "sensitivities": [
+   {
+    "title": "Base revenue: commission rate × asking price",
+    "rowLabel": "Commission",
+    "colLabel": "Asking price",
+    "cols": [
+     100,
+     120,
+     140,
+     160,
+     180
+    ],
+    "rows": [
+     0.07,
+     0.08,
+     0.09,
+     0.1,
+     0.11
+    ],
+    "values": [
+     [
+      1918.79566406432,
+      2055.48753358481,
+      2192.1794031053,
+      2328.87127262579,
+      2465.56314214628
+     ],
+     [
+      2182.44024650776,
+      2337.34158002825,
+      2492.24291354874,
+      2647.14424706923,
+      2802.04558058972
+     ],
+     [
+      2446.0848289512,
+      2619.19562647169,
+      2792.30642399218,
+      2965.41722151267,
+      3138.52801903316
+     ],
+     [
+      2709.72941139464,
+      2901.04967291513,
+      3092.36993443562,
+      3283.69019595611,
+      3475.0104574766
+     ],
+     [
+      2973.37399383808,
+      3182.90371935857,
+      3392.43344487906,
+      3601.96317039955,
+      3811.49289592004
+     ]
+    ]
+   },
+   {
+    "title": "Enterprise value: EBITDA margin × EV/EBITDA",
+    "rowLabel": "Margin",
+    "colLabel": "EV/EBITDA",
+    "cols": [
+     0.833181054505936,
+     2.33318105450594,
+     3.83318105450594,
+     5.33318105450594,
+     6.83318105450594
+    ],
+    "rows": [
+     0.121932091783476,
+     0.171932091783476,
+     0.221932091783476,
+     0.271932091783476,
+     0.321932091783476
+    ],
+    "values": [
+     [
+      283.674622673978,
+      794.382267440683,
+      1305.08991220739,
+      1815.79755697409,
+      2326.5052017408
+     ],
+     [
+      399.999463216253,
+      1120.13008978237,
+      1840.26071634849,
+      2560.39134291461,
+      3280.52196948073
+     ],
+     [
+      516.324303758528,
+      1445.87791212406,
+      2375.43152048959,
+      3304.98512885512,
+      4234.53873722066
+     ],
+     [
+      632.649144300803,
+      1771.62573446575,
+      2910.60232463069,
+      4049.57891479564,
+      5188.55550496059
+     ],
+     [
+      748.973984843078,
+      2097.37355680744,
+      3445.7731287718,
+      4794.17270073615,
+      6142.57227270051
+     ]
+    ]
+   },
+   {
+    "title": "Comps equity value: DLOM × size discount",
+    "rowLabel": "DLOM",
+    "colLabel": "Size disc.",
+    "cols": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6
+    ],
+    "rows": [
+     0.15,
+     0.2,
+     0.25,
+     0.3,
+     0.35
+    ],
+    "values": [
+     [
+      3887.34189122501,
+      3401.42415482188,
+      2915.50641841876,
+      2429.58868201563,
+      1943.6709456125
+     ],
+     [
+      3658.67472115295,
+      3201.34038100883,
+      2744.00604086471,
+      2286.67170072059,
+      1829.33736057647
+     ],
+     [
+      3430.00755108089,
+      3001.25660719578,
+      2572.50566331067,
+      2143.75471942556,
+      1715.00377554044
+     ],
+     [
+      3201.34038100883,
+      2801.17283338273,
+      2401.00528575662,
+      2000.83773813052,
+      1600.67019050441
+     ],
+     [
+      2972.67321093677,
+      2601.08905956967,
+      2229.50490820258,
+      1857.92075683548,
+      1486.33660546839
+     ]
+    ]
+   }
+  ],
+  "seasonality": [
+   {
+    "label": "Jan",
+    "Weight": 0.03,
+    "Revenue": 83.7691927197653,
+    "Variable cost": -46.5481205524547,
+    "Fixed cost": -51.75,
+    "EBITDA": -14.5289278326894,
+    "Cumulative": 83.7691927197653
+   },
+   {
+    "label": "Feb",
+    "Weight": 0.05,
+    "Revenue": 139.615321199609,
+    "Variable cost": -77.5802009207578,
+    "Fixed cost": -51.75,
+    "EBITDA": 10.2851202788511,
+    "Cumulative": 223.384513919374
+   },
+   {
+    "label": "Mar",
+    "Weight": 0.07,
+    "Revenue": 195.461449679452,
+    "Variable cost": -108.612281289061,
+    "Fixed cost": -51.75,
+    "EBITDA": 35.0991683903915,
+    "Cumulative": 418.845963598827
+   },
+   {
+    "label": "Apr",
+    "Weight": 0.1,
+    "Revenue": 279.230642399218,
+    "Variable cost": -155.160401841516,
+    "Fixed cost": -51.75,
+    "EBITDA": 72.3202405577022,
+    "Cumulative": 698.076605998044
+   },
+   {
+    "label": "May",
+    "Weight": 0.13,
+    "Revenue": 362.999835118983,
+    "Variable cost": -201.70852239397,
+    "Fixed cost": -51.75,
+    "EBITDA": 109.541312725013,
+    "Cumulative": 1061.07644111703
+   },
+   {
+    "label": "Jun",
+    "Weight": 0.14,
+    "Revenue": 390.922899358905,
+    "Variable cost": -217.224562578122,
+    "Fixed cost": -51.75,
+    "EBITDA": 121.948336780783,
+    "Cumulative": 1451.99934047593
+   },
+   {
+    "label": "Jul",
+    "Weight": 0.13,
+    "Revenue": 362.999835118983,
+    "Variable cost": -201.70852239397,
+    "Fixed cost": -51.75,
+    "EBITDA": 109.541312725013,
+    "Cumulative": 1814.99917559492
+   },
+   {
+    "label": "Aug",
+    "Weight": 0.11,
+    "Revenue": 307.15370663914,
+    "Variable cost": -170.676442025667,
+    "Fixed cost": -51.75,
+    "EBITDA": 84.7272646134724,
+    "Cumulative": 2122.15288223406
+   },
+   {
+    "label": "Sep",
+    "Weight": 0.1,
+    "Revenue": 279.230642399218,
+    "Variable cost": -155.160401841516,
+    "Fixed cost": -51.75,
+    "EBITDA": 72.3202405577022,
+    "Cumulative": 2401.38352463327
+   },
+   {
+    "label": "Oct",
+    "Weight": 0.07,
+    "Revenue": 195.461449679452,
+    "Variable cost": -108.612281289061,
+    "Fixed cost": -51.75,
+    "EBITDA": 35.0991683903915,
+    "Cumulative": 2596.84497431273
+   },
+   {
+    "label": "Nov",
+    "Weight": 0.04,
+    "Revenue": 111.692256959687,
+    "Variable cost": -62.0641607366063,
+    "Fixed cost": -51.75,
+    "EBITDA": -2.12190377691913,
+    "Cumulative": 2708.53723127241
+   },
+   {
+    "label": "Dec",
+    "Weight": 0.03,
+    "Revenue": 83.7691927197653,
+    "Variable cost": -46.5481205524547,
+    "Fixed cost": -51.75,
+    "EBITDA": -14.5289278326894,
+    "Cumulative": 2792.30642399218
+   },
+   {
+    "label": "Total",
+    "Weight": 1,
+    "Revenue": 2792.30642399218,
+    "Variable cost": -1551.60401841516,
+    "Fixed cost": -621,
+    "EBITDA": 619.702405577022
+   },
+   {
+    "label": "Loss months",
+    "Revenue": 3
+   }
+  ],
+  "checks": {
+   "master": true,
+   "items": [
+    {
+     "check": "Case switch is 1, 2 or 3",
+     "value": 2,
+     "pass": true
+    },
+    {
+     "check": "Seasonality sums to 100%",
+     "value": 1,
+     "pass": true
+    },
+    {
+     "check": "Monthly revenue = annual",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Monthly EBITDA = annual",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Revenue weights = 100%",
+     "value": 1,
+     "pass": true
+    },
+    {
+     "check": "Valuation weights = 100%",
+     "value": 1,
+     "pass": true
+    },
+    {
+     "check": "Revenue: low ≤ base ≤ high",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Each method: low ≤ base ≤ high",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Income statement ties",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Income statement = Revenue sheet",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Grid 1 base = model",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Grid 2 base = model",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Grid 3 base = model",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Concluded: low ≤ mid ≤ high",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Football field: low ≤ high",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Every fact input has a source",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "No errors in model sheets",
+     "value": null,
+     "pass": true
+    }
+   ]
+  },
+  "inputs": [
+   {
+    "label": "FX rate (home per US$)",
+    "Unit": "x",
+    "Type": "Fact",
+    "Low": 1.38,
+    "Base": 1.4,
+    "High": 1.43,
+    "Selected": 1.4,
+    "Source": 30,
+    "Note": "Converts US$ inputs"
+   },
+   {
+    "label": "Active listings",
+    "Unit": "#",
+    "Type": "Est.",
+    "Low": 225,
+    "Base": 240,
+    "High": 260,
+    "Selected": 240,
+    "Source": "5, 6",
+    "Note": "Rightboat ~245, YachtWorld 233; cross-listed"
+   },
+   {
+    "label": "Listing turnover",
+    "Unit": "x / yr",
+    "Type": "Est.",
+    "Low": 1.9,
+    "Base": 2.2,
+    "High": 2.5,
+    "Selected": 2.2,
+    "Source": "12, 13",
+    "Note": "Used-boat days on market ~139"
+   },
+   {
+    "label": "Sell-through rate",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.5,
+    "Base": 0.55,
+    "High": 0.6,
+    "Selected": 0.55,
+    "Source": 12,
+    "Note": "Share of listings that sell"
+   },
+   {
+    "label": "In-house buyer share",
+    "Unit": "% own",
+    "Type": "Est.",
+    "Low": 0.4,
+    "Base": 0.5,
+    "High": 0.6,
+    "Selected": 0.5,
+    "Source": 16,
+    "Note": "~70% co-brokered industry-wide; network keeps more"
+   },
+   {
+    "label": "Buy-side deals",
+    "Unit": "% own",
+    "Type": "Est.",
+    "Low": 0.1,
+    "Base": 0.2,
+    "High": 0.3,
+    "Selected": 0.2,
+    "Source": 16,
+    "Note": "Buyer side on outside listings"
+   },
+   {
+    "label": "Average asking price",
+    "Unit": "000",
+    "Type": "Est.",
+    "Low": 115,
+    "Base": 140,
+    "High": 165,
+    "Selected": 140,
+    "Source": "5, 9, 33",
+    "Note": "UCY May-26 average sale C$108k"
+   },
+   {
+    "label": "Sale-to-list ratio",
+    "Unit": "%",
+    "Type": "Fact",
+    "Low": 0.88,
+    "Base": 0.91,
+    "High": 0.93,
+    "Selected": 0.91,
+    "Source": 14,
+    "Note": "Ask-to-sold 90.7% (Q2-26), 92.3% (Q3-26)"
+   },
+   {
+    "label": "Total commission rate",
+    "Unit": "% price",
+    "Type": "Est.",
+    "Low": 0.08,
+    "Base": 0.09,
+    "High": 0.1,
+    "Selected": 0.09,
+    "Source": "15, 16",
+    "Note": "Industry standard ~10% of price"
+   },
+   {
+    "label": "Commission share per side",
+    "Unit": "%",
+    "Type": "Fact",
+    "Base": 0.5,
+    "Selected": 0.5,
+    "Source": "15, 16",
+    "Note": "Each side earns half"
+   },
+   {
+    "label": "Brokers",
+    "Unit": "#",
+    "Type": "Est.",
+    "Low": 15,
+    "Base": 20,
+    "High": 24,
+    "Selected": 20,
+    "Source": "7, 8, 10",
+    "Note": "~15 named; LinkedIn 14 staff"
+   },
+   {
+    "label": "Sides per broker",
+    "Unit": "# / yr",
+    "Type": "Est.",
+    "Low": 10,
+    "Base": 13,
+    "High": 15,
+    "Selected": 13,
+    "Source": 9,
+    "Note": "Small-boat broker 10–20 sides a year"
+   },
+   {
+    "label": "Market sales: month 1",
+    "Unit": "000",
+    "Type": "Fact",
+    "Base": 25378,
+    "Selected": 25378,
+    "Source": 9,
+    "Note": "Canada brokered sales, Sep-25"
+   },
+   {
+    "label": "Month 1 number",
+    "Unit": "1–12",
+    "Type": "Fact",
+    "Base": 9,
+    "Selected": 9,
+    "Source": 9
+   },
+   {
+    "label": "Market sales: month 2",
+    "Unit": "000",
+    "Type": "Fact",
+    "Base": 23909,
+    "Selected": 23909,
+    "Source": 9,
+    "Note": "Canada brokered sales, Oct-25"
+   },
+   {
+    "label": "Month 2 number",
+    "Unit": "1–12",
+    "Type": "Fact",
+    "Base": 10,
+    "Selected": 10,
+    "Source": 9
+   },
+   {
+    "label": "Firm share of value",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.1,
+    "Base": 0.13,
+    "High": 0.16,
+    "Selected": 0.13,
+    "Source": "9, 2",
+    "Note": "Self-described largest Canadian brokerage"
+   },
+   {
+    "label": "Home-market share of activity",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.9,
+    "Base": 0.85,
+    "High": 0.8,
+    "Selected": 0.85,
+    "Source": "1, 5",
+    "Note": "Canada share; US launched Jul-25"
+   },
+   {
+    "label": "Reported sales: one month",
+    "Unit": "000",
+    "Type": "Fact",
+    "Base": 3571,
+    "Selected": 3571,
+    "Source": 9,
+    "Note": "Yacht Network May-26: 33 boats"
+   },
+   {
+    "label": "Run-rate month number",
+    "Unit": "1–12",
+    "Type": "Fact",
+    "Base": 5,
+    "Selected": 5,
+    "Source": 9
+   },
+   {
+    "label": "Sides per reported sale",
+    "Unit": "#",
+    "Type": "Est.",
+    "Base": 1.7,
+    "Selected": 1.7,
+    "Source": 16,
+    "Note": "1 listing side + 0.5 in-house + 0.2 buy-side"
+   },
+   {
+    "label": "Weight: Method A",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.3,
+    "Selected": 0.3
+   },
+   {
+    "label": "Weight: Method B",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.2,
+    "Selected": 0.2
+   },
+   {
+    "label": "Weight: Method C",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.25,
+    "Selected": 0.25
+   },
+   {
+    "label": "Weight: Method D",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.25,
+    "Selected": 0.25
+   },
+   {
+    "label": "Third-party revenue ceiling",
+    "Unit": "US$000",
+    "Type": "Fact",
+    "Base": 5000,
+    "Selected": 5000,
+    "Source": 31,
+    "Note": "ZoomInfo '< US$5M'; unverified"
+   },
+   {
+    "label": "Buyers financed via partners",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.25,
+    "Base": 0.35,
+    "High": 0.4,
+    "Selected": 0.35,
+    "Source": "18, 3",
+    "Note": "~60% of buyers finance (MRAA)"
+   },
+   {
+    "label": "Loan-to-value",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.8,
+    "Selected": 0.8,
+    "Source": 3
+   },
+   {
+    "label": "Lender referral fee",
+    "Unit": "% loan",
+    "Type": "Est.",
+    "Low": 0.005,
+    "Base": 0.01,
+    "High": 0.0125,
+    "Selected": 0.01,
+    "Source": 18
+   },
+   {
+    "label": "Insurance attach rate",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.15,
+    "Base": 0.25,
+    "High": 0.35,
+    "Selected": 0.25,
+    "Source": 4
+   },
+   {
+    "label": "Average annual premium",
+    "Unit": "000",
+    "Type": "Est.",
+    "Low": 1.5,
+    "Base": 2,
+    "High": 2.5,
+    "Selected": 2
+   },
+   {
+    "label": "Insurance commission",
+    "Unit": "% prem",
+    "Type": "Fact",
+    "Low": 0.125,
+    "Base": 0.15,
+    "High": 0.2,
+    "Selected": 0.15,
+    "Source": 19,
+    "Note": "Canadian broker commission 15–20%"
+   },
+   {
+    "label": "Policy years in force",
+    "Unit": "yrs",
+    "Type": "Est.",
+    "Low": 1.5,
+    "Base": 2,
+    "High": 2.5,
+    "Selected": 2,
+    "Note": "Renewals"
+   },
+   {
+    "label": "Large-deal division deals",
+    "Unit": "# / yr",
+    "Type": "Est.",
+    "Low": 0,
+    "Base": 1,
+    "High": 2,
+    "Selected": 1,
+    "Source": "2, 33"
+   },
+   {
+    "label": "Large-deal average price",
+    "Unit": "000",
+    "Type": "Est.",
+    "Low": 2500,
+    "Base": 4000,
+    "High": 6000,
+    "Selected": 4000,
+    "Source": 33,
+    "Note": "Lower end of superyacht market"
+   },
+   {
+    "label": "Firm share of commission",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.5,
+    "Selected": 0.5,
+    "Source": 15,
+    "Note": "Large deals are co-brokered"
+   },
+   {
+    "label": "Expansion brokers",
+    "Unit": "#",
+    "Type": "Est.",
+    "Low": 3,
+    "Base": 6,
+    "High": 10,
+    "Selected": 6,
+    "Source": 1,
+    "Note": "Yacht Network US; 5 states at launch"
+   },
+   {
+    "label": "Expansion sides per broker",
+    "Unit": "# / yr",
+    "Type": "Est.",
+    "Low": 6,
+    "Base": 9,
+    "High": 12,
+    "Selected": 9
+   },
+   {
+    "label": "Expansion average price",
+    "Unit": "US$000",
+    "Type": "Est.",
+    "Low": 80,
+    "Base": 100,
+    "High": 130,
+    "Selected": 100,
+    "Source": 5
+   },
+   {
+    "label": "Broker commission split",
+    "Unit": "% GCI",
+    "Type": "Est.",
+    "Low": 0.55,
+    "Base": 0.5,
+    "High": 0.45,
+    "Selected": 0.5,
+    "Source": 17,
+    "Note": "Paid to brokers"
+   },
+   {
+    "label": "Broker share of ancillary",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.25,
+    "Selected": 0.25
+   },
+   {
+    "label": "Platform cost per listing",
+    "Unit": "000 / yr",
+    "Type": "Est.",
+    "Base": 0.6,
+    "Selected": 0.6
+   },
+   {
+    "label": "Trade shows attended",
+    "Unit": "#",
+    "Type": "Est.",
+    "Low": 4,
+    "Base": 6,
+    "High": 8,
+    "Selected": 6,
+    "Source": 11
+   },
+   {
+    "label": "Cost per show",
+    "Unit": "000",
+    "Type": "Est.",
+    "Base": 12,
+    "Selected": 12
+   },
+   {
+    "label": "Other marketing",
+    "Unit": "% rev",
+    "Type": "Est.",
+    "Base": 0.03,
+    "Selected": 0.03
+   },
+   {
+    "label": "Rent-paying offices",
+    "Unit": "#",
+    "Type": "Est.",
+    "Low": 3,
+    "Base": 5,
+    "High": 7,
+    "Selected": 5,
+    "Source": 2
+   },
+   {
+    "label": "Rent per office",
+    "Unit": "000 / yr",
+    "Type": "Est.",
+    "Base": 25,
+    "Selected": 25
+   },
+   {
+    "label": "Admin staff",
+    "Unit": "FTE",
+    "Type": "Est.",
+    "Low": 2,
+    "Base": 3,
+    "High": 5,
+    "Selected": 3,
+    "Source": 10
+   },
+   {
+    "label": "Cost per admin FTE",
+    "Unit": "000",
+    "Type": "Est.",
+    "Base": 60,
+    "Selected": 60
+   },
+   {
+    "label": "Owners' salary",
+    "Unit": "000",
+    "Type": "Est.",
+    "Base": 100,
+    "Selected": 100,
+    "Note": "Added back in SDE"
+   },
+   {
+    "label": "Other G&A",
+    "Unit": "% rev",
+    "Type": "Est.",
+    "Base": 0.05,
+    "Selected": 0.05
+   },
+   {
+    "label": "Net debt / (cash)",
+    "Unit": "000",
+    "Type": "Est.",
+    "Base": 0,
+    "Selected": 0
+   },
+   {
+    "label": "Peer EV/EBITDA range: low",
+    "Unit": "x",
+    "Type": "Fact",
+    "Base": 6.5,
+    "Selected": 6.5,
+    "Source": 35,
+    "Note": "Wells Fargo public comps 6.5–8.5x"
+   },
+   {
+    "label": "Peer EV/EBITDA range: high",
+    "Unit": "x",
+    "Type": "Fact",
+    "Base": 8.5,
+    "Selected": 8.5,
+    "Source": 35
+   },
+   {
+    "label": "Listed peer EV",
+    "Unit": "US$M",
+    "Type": "Fact",
+    "Base": 954.4,
+    "Selected": 954.4,
+    "Source": 23,
+    "Note": "OneWater Marine, 10-Dec-2026"
+   },
+   {
+    "label": "Listed peer EBITDA",
+    "Unit": "US$M",
+    "Type": "Fact",
+    "Base": 75.3,
+    "Selected": 75.3,
+    "Source": 22,
+    "Note": "OneWater FY2026 adj. EBITDA"
+   },
+   {
+    "label": "Precedent 1 EV/EBITDA",
+    "Unit": "x",
+    "Type": "Fact",
+    "Base": 9.4,
+    "Selected": 9.4,
+    "Source": 26,
+    "Note": "RE/MAX by Real, 2026"
+   },
+   {
+    "label": "Precedent 2 EV/EBITDA",
+    "Unit": "x",
+    "Type": "Fact",
+    "Base": 13.6,
+    "Selected": 13.6,
+    "Source": "24, 25",
+    "Note": "MarineMax by Safe Harbor, Dec-2026"
+   },
+   {
+    "label": "Size discount: comps",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.5,
+    "Base": 0.4,
+    "High": 0.3,
+    "Selected": 0.4,
+    "Note": "~1/500th of peer size; key-person risk"
+   },
+   {
+    "label": "Size discount: precedents",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.7,
+    "Base": 0.6,
+    "High": 0.5,
+    "Selected": 0.6,
+    "Note": "Control deals for large platforms"
+   },
+   {
+    "label": "DLOM (comps only)",
+    "Unit": "%",
+    "Type": "Est.",
+    "Low": 0.3,
+    "Base": 0.25,
+    "High": 0.2,
+    "Selected": 0.25,
+    "Source": "28, 29",
+    "Note": "Practitioner range 15–35%"
+   },
+   {
+    "label": "SDE multiple",
+    "Unit": "x",
+    "Type": "Fact",
+    "Low": 2,
+    "Base": 2.6,
+    "High": 3.5,
+    "Selected": 2.6,
+    "Source": 27,
+    "Note": "BizBuySell service avg 2.58x"
+   },
+   {
+    "label": "Weight: comps",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.3,
+    "Selected": 0.3
+   },
+   {
+    "label": "Weight: precedents",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.3,
+    "Selected": 0.3
+   },
+   {
+    "label": "Weight: SDE",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.4,
+    "Selected": 0.4
+   },
+   {
+    "label": "Commission rate step",
+    "Unit": "p.p.",
+    "Type": "Est.",
+    "Base": 0.01,
+    "Selected": 0.01
+   },
+   {
+    "label": "Asking price step",
+    "Unit": "000",
+    "Type": "Est.",
+    "Base": 20,
+    "Selected": 20
+   },
+   {
+    "label": "EBITDA margin step",
+    "Unit": "p.p.",
+    "Type": "Est.",
+    "Base": 0.05,
+    "Selected": 0.05
+   },
+   {
+    "label": "EV/EBITDA step",
+    "Unit": "x",
+    "Type": "Est.",
+    "Base": 1.5,
+    "Selected": 1.5
+   },
+   {
+    "label": "DLOM step",
+    "Unit": "p.p.",
+    "Type": "Est.",
+    "Base": 0.05,
+    "Selected": 0.05
+   },
+   {
+    "label": "Size discount step",
+    "Unit": "p.p.",
+    "Type": "Est.",
+    "Base": 0.1,
+    "Selected": 0.1
+   },
+   {
+    "label": "Seasonality: Jan",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.03,
+    "Selected": 0.03,
+    "Source": 11,
+    "Note": "Boat shows Jan–Feb; peak Apr–Aug"
+   },
+   {
+    "label": "Seasonality: Feb",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.05,
+    "Selected": 0.05,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Mar",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.07,
+    "Selected": 0.07,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Apr",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.1,
+    "Selected": 0.1,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: May",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.13,
+    "Selected": 0.13,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Jun",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.14,
+    "Selected": 0.14,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Jul",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.13,
+    "Selected": 0.13,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Aug",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.11,
+    "Selected": 0.11,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Sep",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.1,
+    "Selected": 0.1,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Oct",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.07,
+    "Selected": 0.07,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Nov",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.04,
+    "Selected": 0.04,
+    "Source": 11
+   },
+   {
+    "label": "Seasonality: Dec",
+    "Unit": "%",
+    "Type": "Est.",
+    "Base": 0.03,
+    "Selected": 0.03,
+    "Source": 11
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "United City Yachts Expands into the USA Under New Banner: Yacht Network",
+    "publisher": "Boating Industry Canada (15-Jul-2025)",
+    "url": "https://boatingindustry.ca/current-news/united-city-yachts-yacht-network/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 2,
+    "title": "United City Yachts – home page, locations and services",
+    "publisher": "unitedcityyachts.com",
+    "url": "https://unitedcityyachts.com/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 3,
+    "title": "Boat Loans & Marine Financing in Canada",
+    "publisher": "unitedcityyachts.com",
+    "url": "https://unitedcityyachts.com/financing/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 4,
+    "title": "Trusted Boat Insurance",
+    "publisher": "unitedcityyachts.com",
+    "url": "https://unitedcityyachts.com/trusted-boat-insurance/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 5,
+    "title": "United City Yacht Sales – broker listings page",
+    "publisher": "Rightboat",
+    "url": "https://www.rightboat.com/brokers/united-city-yacht-sales-86221",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 6,
+    "title": "Yacht Network by United City Yachts – broker listings",
+    "publisher": "YachtWorld",
+    "url": "https://www.yachtworld.com/boats-for-sale/united-city-yachts-inc-19101/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 7,
+    "title": "Toronto Yacht Sales – team members",
+    "publisher": "torontoyachtsales.com",
+    "url": "https://torontoyachtsales.com/team-members/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 8,
+    "title": "United City Yachts – team page",
+    "publisher": "unitedcityyachts.com",
+    "url": "https://www.unitedcityyachts.com/team.php",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 9,
+    "title": "Canadian Boats Sold – monthly reports (Sep-25, Oct-25, May-26)",
+    "publisher": "UCY blog / torontoyachtsales.com",
+    "url": "https://torontoyachtsales.com/blog-landing/?id=113",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 10,
+    "title": "United City Yachts – company page (14 employees; 11–50 band)",
+    "publisher": "LinkedIn",
+    "url": "https://www.linkedin.com/company/united-city-yachts",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 11,
+    "title": "Sell your boat – boat shows promoted",
+    "publisher": "kingstonyachtsales.com (UCY network)",
+    "url": "https://kingstonyachtsales.com/sell-your-boat-ga/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 12,
+    "title": "2025 Boating Market: What the Data Actually Says (Boats Group 2025 Year-End Index)",
+    "publisher": "Denison Yachting",
+    "url": "https://www.denisonyachtsales.com/news/2025-boating-market-report",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 13,
+    "title": "2024 Mid-Year Market Index",
+    "publisher": "Boats Group",
+    "url": "https://www.boatsgroup.com/wp-content/uploads/2024/07/BG_2024_Midyear_Index.pdf",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 14,
+    "title": "Yacht Market Report – Q3 2026 (ask-to-sold ratio)",
+    "publisher": "YachtSite / CatamaranSite",
+    "url": "https://www.catamaransite.com/reference/yacht-market-report-q3-2026/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 15,
+    "title": "Yacht Broker Agent Fees Explained",
+    "publisher": "YATCO",
+    "url": "https://www.yatco.com/yacht-broker-agent-fees-explained/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 16,
+    "title": "A Yacht Broker to Navigate You Through the Process (co-brokerage share)",
+    "publisher": "MarineMax",
+    "url": "https://www.marinemax.com/brokerage/brokerage-process",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 17,
+    "title": "Demystifying the Standard Boat Broker Commission (broker/firm splits)",
+    "publisher": "Industry blog (weak source)",
+    "url": "https://zerowastesonoma.org/blog/demystifying-the-standard-boat-broker-1763264991190",
+    "accessed": "2026-12-14",
+    "verify": "Verify"
+   },
+   {
+    "n": 18,
+    "title": "The Untapped Potential of F&I (finance penetration, F&I per unit)",
+    "publisher": "MRAA",
+    "url": "https://mraa.com/the-untapped-potential-of-fi/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 19,
+    "title": "Broker compensation disclosure (commission 15–20% of premium)",
+    "publisher": "HSB Canada (Munich Re)",
+    "url": "https://www.munichre.com/hsbcanada/en/about-us/distribution.item-e3e589a723efe81e436bbfd7959113c1.html",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 20,
+    "title": "NMMA's 2022 Canadian Abstract: Pre-Owned Markets Sale Trends",
+    "publisher": "Boating Industry Canada",
+    "url": "https://boatingindustry.ca/research/nmmas-2022-canadian-abstract-pre-owned-markets-sale-trends/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 21,
+    "title": "2016 Canadian Recreational Boating Statistical Abstract (63,505 pre-owned units)",
+    "publisher": "NMMA Canada",
+    "url": "https://www.nmma.ca/press/article/21411",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 22,
+    "title": "OneWater Marine – Fiscal Q4 and FY2026 results (8-K)",
+    "publisher": "SEC EDGAR",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001772921/000177292126000057/onew-q426earningsreleasexe.htm",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 23,
+    "title": "OneWater Marine – market data (EV, price) as of 10-Dec-2026",
+    "publisher": "Bigdata.com (FMP Corporate Fundamentals)",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 24,
+    "title": "MarineMax: Anatomy of a Bidding War (merger proxy multiples)",
+    "publisher": "Substack (N. Murat) citing MarineMax DEFM14A",
+    "url": "https://nicolasmurat.substack.com/p/marinemax-anatomy-of-a-bidding-war",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 25,
+    "title": "MarineMax to be acquired by Safe Harbor for $1.5bn",
+    "publisher": "Business Wire (10-Aug-2026)",
+    "url": "https://www.businesswire.com/news/home/20260809836761/en/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 26,
+    "title": "Real to Acquire REMAX (EV ~US$880m; 9.4x 2025 adj. EBITDA pre-synergy)",
+    "publisher": "Nasdaq / company release (27-Apr-2026)",
+    "url": "https://www.nasdaq.com/press-release/real-acquire-remax-creating-leading-technology-enabled-global-real-estate-platform",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 27,
+    "title": "Service Business valuation benchmarks (avg 2.58x earnings; 2.0–3.5x range)",
+    "publisher": "BizBuySell",
+    "url": "https://www.bizbuysell.com/learning-center/valuation-benchmarks/service-business/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 28,
+    "title": "Discount for Lack of Marketability – job aid",
+    "publisher": "IRS",
+    "url": "https://www.irs.gov/pub/irs-lbi/dlom.pdf",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 29,
+    "title": "Restricted stock / pre-IPO DLOM studies (15–35% practitioner range)",
+    "publisher": "Alvarez & Marsal",
+    "url": "https://www.alvarezandmarsal.com/sites/default/files/valuationservices_restrictedstock_final.pdf",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 30,
+    "title": "Daily Digest – USD/CAD",
+    "publisher": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/rates/daily-digest",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 31,
+    "title": "United City Yachts revenue estimate '< US$5M' (per research brief)",
+    "publisher": "ZoomInfo (profile not located in search; weak)",
+    "url": "https://www.zoominfo.com",
+    "accessed": "2026-12-14",
+    "verify": "Verify"
+   },
+   {
+    "n": 32,
+    "title": "United Yacht Sales has been sold (separate Florida firm – NOT UCY)",
+    "publisher": "IYBA (15-Dec-2020)",
+    "url": "https://iyba.org/news-detail/united-yacht-sales-has-been-sold",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 33,
+    "title": "Yachts for sale – United City Yachts (large-yacht listings)",
+    "publisher": "Yachtr",
+    "url": "https://yachtr.com/search-yachts-for-sale/brokerage-40000578/brokerage_name-United%20City%20Yachts/sortby-priceusd,1/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 34,
+    "title": "Yacht brokers' commissions battle brews (antitrust complaint)",
+    "publisher": "Sun Sentinel (29-Mar-2024)",
+    "url": "https://www.pressreader.com/usa/sun-sentinel-broward-edition/20240329/281492166323961",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 35,
+    "title": "Safe Harbor / MarineMax merger – Wells Fargo public comps 6.5–8.5x 2026E EBITDA",
+    "publisher": "MarineMax 8-K / proxy summary",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001057060/000119312526446269/hzo-ex99_1.htm",
+    "accessed": "2026-12-14",
+    "verify": ""
+   }
+  ]
+ }
+}

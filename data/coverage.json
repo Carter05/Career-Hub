@@ -1,0 +1,13 @@
+{
+  "_about": "Companies covered by Alton Capital. Edit with `npm run add-company TICKER`. status: idea | researching | modelled | published. file: the Excel model the Research page is exported from (npm run export-models).",
+  "companies": [
+    { "ticker": "NVDA", "name": "NVIDIA Corporation", "kind": "public", "status": "published", "file": "models/research/NVIDIA_Valuation.xlsx",
+      "drive_id": "1PPu1y91lGxlEwrihcSPt30-lyLYAaRTn", "themes": ["AI", "semiconductors"], "credit_memo": "nvda" },
+    { "ticker": "UBER", "name": "Uber Technologies, Inc.", "kind": "public", "status": "published", "file": "models/research/Uber_Valuation.xlsx",
+      "drive_id": "1r41IAJlFJYfbBo4u92Zg92lMozQsHx05", "themes": ["mobility", "platforms"] },
+    { "ticker": "SPCX", "name": "SpaceX", "kind": "public", "status": "published", "file": "models/research/SpaceX_Valuation.xlsx",
+      "drive_id": "10dB1pIj1eUx6Y64NX1qlFkAsfWFJoG3J", "themes": ["space", "connectivity", "AI"] },
+    { "ticker": "UCY", "name": "United City Yachts", "kind": "private", "status": "published", "file": "models/research/United_City_Yachts_Valuation.xlsx",
+      "drive_id": "15sZ5Kp8nTXB6c19VXSnLk9nzGV-9Lj1D", "themes": ["marine", "brokerage"] }
+  ]
+}

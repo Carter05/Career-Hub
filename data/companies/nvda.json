@@ -1,0 +1,3410 @@
+{
+ "ticker": "NVDA",
+ "name": "NVIDIA Corporation",
+ "kind": "public",
+ "as_of": "2026-12-10",
+ "model_file": "models/research/NVIDIA_Valuation.xlsx",
+ "model_sha256": "8bc4e3b5df91f7cdafbafb27ac5db91f248dab9f7f382f46fa28043484e7cb50",
+ "exported_at": "2026-12-25T02:48:16.886Z",
+ "narrative": {
+  "overview": [],
+  "thesis": [],
+  "change_my_mind": [],
+  "risks": [],
+  "catalysts": []
+ },
+ "model": {
+  "layout": "public",
+  "profile": {
+   "company": "NVIDIA Corporation",
+   "ticker": "NVDA",
+   "exchange": "NASDAQ",
+   "currency": "US$",
+   "units": "millions",
+   "basis": "GAAP",
+   "fiscal_year_end": "late Jan",
+   "valuation_date": "2026-12-10"
+  },
+  "cover": {
+   "title": "NVIDIA Corporation",
+   "subtitle": "NASDAQ: NVDA  ·  Valuation date 10 Dec 2026",
+   "headline": "Base case $188 vs $126 current, +49%",
+   "note": "Blue cells on Inputs drive the model. Not investment advice.",
+   "disclosure": "Author holds NVIDIA shares; bear case shown in full."
+  },
+  "scenario_definitions": [
+   {
+    "case": "Bear",
+    "definition": "AI capex digestion, share loss, governance penalties"
+   },
+   {
+    "case": "Base",
+    "definition": "Consensus FY2028, then gradual share loss"
+   },
+   {
+    "case": "Bull",
+    "definition": "Sustained AI build-out, share held ~30%"
+   }
+  ],
+  "takeaways": [
+   "Price sits between bear and base: market prices governance and capex risk",
+   "Lead value is perpetuity DCF; exit multiple is a cross-check",
+   "Bear case (capex digestion + penalties) is the test case"
+  ],
+  "summary": {
+   "tiles": [
+    {
+     "title": "Value today (base DCF)",
+     "value": 187.504603563484,
+     "note": "Perpetuity · Base"
+    },
+    {
+     "title": "Current price",
+     "value": 125.57,
+     "note": "10-Dec-26"
+    },
+    {
+     "title": "Upside",
+     "value": 0.49322771014959,
+     "note": "vs current"
+    },
+    {
+     "title": "Recommendation",
+     "value": "Buy",
+     "note": "Buy ≥ 15% · Sell ≤ -10%"
+    },
+    {
+     "title": "1-year target",
+     "value": 199.480595514363,
+     "note": "Weighted · +59%"
+    }
+   ],
+   "key_figures": [
+    {
+     "label": "Revenue (M)",
+     "FY2026A": 215938,
+     "FY2027E": 423680,
+     "FY2028E": 714002.290909091,
+     "FY2029E": 819111.725454545,
+     "FY2032E": 921543.863238982,
+     "FY2036E": 993652.527068758
+    },
+    {
+     "label": "Revenue growth",
+     "FY2026A": 0,
+     "FY2027E": 0.9620446609675,
+     "FY2028E": 0.68523954614117,
+     "FY2029E": 0.147211620864165,
+     "FY2032E": 0.018215556427557,
+     "FY2036E": 0.031403232029509
+    },
+    {
+     "label": "EBITDA margin",
+     "FY2026A": 0.616982652428012,
+     "FY2027E": 0.664529833836858,
+     "FY2028E": 0.657,
+     "FY2029E": 0.648,
+     "FY2032E": 0.596,
+     "FY2036E": 0.58
+    },
+    {
+     "label": "EBIT margin",
+     "FY2026A": 0.603816836314127,
+     "FY2027E": 0.65318164652568,
+     "FY2028E": 0.645,
+     "FY2029E": 0.635,
+     "FY2032E": 0.58,
+     "FY2036E": 0.56
+    },
+    {
+     "label": "Unlevered FCF (M)",
+     "FY2027E": 172903.2,
+     "FY2028E": 313627.284408182,
+     "FY2029E": 398404.272109909,
+     "FY2032E": 430289.16161269,
+     "FY2036E": 449240.821355887
+    }
+   ],
+   "valuation": [
+    {
+     "label": "DCF perpetuity (lead)",
+     "Value": 187.504603563484,
+     "vs price": 0.49322771014959
+    },
+    {
+     "label": "DCF exit multiple (check)",
+     "Value": 197.49997096152,
+     "vs price": 0.572827673500996
+    },
+    {
+     "label": "Bear (perpetuity)",
+     "Value": 57.0496609855262,
+     "vs price": -0.545674436684509
+    },
+    {
+     "label": "Base (perpetuity)",
+     "Value": 187.504603563484,
+     "vs price": 0.49322771014959
+    },
+    {
+     "label": "Bull (perpetuity)",
+     "Value": 290.490420399438,
+     "vs price": 1.31337437604076
+    },
+    {
+     "label": "Comps NTM EV/EBITDA median",
+     "Value": 227.662983782132,
+     "vs price": 0.813036424162871
+    },
+    {
+     "label": "Street median target",
+     "Value": 230,
+     "vs price": 0.831647686549335
+    },
+    {
+     "label": "WACC",
+     "Value": 0.116065591818144
+    },
+    {
+     "label": "Master check",
+     "Value": true
+    }
+   ],
+   "master_check": true
+  },
+  "wacc": [
+   {
+    "label": "Risk-free rate",
+    "Unit": "%",
+    "Value": 0.0501,
+    "Logic": "10-year Treasury"
+   },
+   {
+    "label": "Equity risk premium",
+    "Unit": "%",
+    "Value": 0.0441,
+    "Logic": "Implied ERP"
+   },
+   {
+    "label": "Unlevered beta (sector)",
+    "Unit": "x",
+    "Value": 1.5,
+    "Logic": "Bottom-up"
+   },
+   {
+    "label": "Regression beta (memo)",
+    "Unit": "x",
+    "Value": 2.317,
+    "Logic": "Provider; levered"
+   },
+   {
+    "label": "Debt / equity (market)",
+    "Unit": "%",
+    "Value": 0.0125609310356484,
+    "Logic": "Debt + leases ÷ market cap"
+   },
+   {
+    "label": "Regression beta unlevered",
+    "Unit": "x",
+    "Value": 2.29309319010208,
+    "Logic": "β ÷ (1 + (1 − t) × D/E)"
+   },
+   {
+    "label": "Weight on regression beta",
+    "Unit": "%",
+    "Value": 0
+   },
+   {
+    "label": "Unlevered beta used",
+    "Unit": "x",
+    "Value": 1.5,
+    "Logic": "Weighted"
+   },
+   {
+    "label": "Re-levered beta",
+    "Unit": "x",
+    "Value": 1.51563835913938,
+    "Logic": "βu × (1 + (1 − t) × D/E)"
+   },
+   {
+    "label": "Cost of equity",
+    "Unit": "%",
+    "Value": 0.116939651638047,
+    "Logic": "rf + β × ERP"
+   }
+  ],
+  "dcf": {
+   "case_shown": "Base",
+   "stub": [
+    {
+     "label": "Remaining-quarter revenue",
+     "section": true
+    },
+    {
+     "label": "EBIT",
+     "section": true
+    },
+    {
+     "label": "Taxes",
+     "section": true
+    },
+    {
+     "label": "D&A",
+     "section": true
+    },
+    {
+     "label": "Capex",
+     "section": true
+    },
+    {
+     "label": "Increase in NWC",
+     "section": true
+    },
+    {
+     "label": "Remaining-quarter UFCF",
+     "section": true
+    },
+    {
+     "label": "Days left after valuation",
+     "section": true
+    },
+    {
+     "label": "Days in remaining quarter",
+     "section": true
+    },
+    {
+     "label": "Stub UFCF (pro-rated)",
+     "section": true
+    },
+    {
+     "label": "Stub length",
+     "section": true
+    }
+   ],
+   "flows": [
+    {
+     "label": "Unlevered FCF",
+     "Unit": "M",
+     "Stub": 33922.8367346939,
+     "FY2028E\n(Feb-27–Jan-28)": 313627.284408182,
+     "FY2029E\n(Feb-28–Jan-29)": 398404.272109909,
+     "FY2030E\n(Feb-29–Jan-30)": 425643.100633702,
+     "FY2031E\n(Feb-30–Jan-31)": 429661.77181284,
+     "FY2032E\n(Feb-31–Jan-32)": 430289.16161269,
+     "FY2033E\n(Feb-32–Jan-33)": 427032.070819879,
+     "FY2034E\n(Feb-33–Jan-34)": 428277.400222179,
+     "FY2035E\n(Feb-34–Jan-35)": 437885.79083946,
+     "FY2036E\n(Feb-35–Jan-36)": 449240.821355887
+    },
+    {
+     "label": "Discount period",
+     "Unit": "yrs",
+     "Stub": 0.0711841204654346,
+     "FY2028E\n(Feb-27–Jan-28)": 0.642368240930869,
+     "FY2029E\n(Feb-28–Jan-29)": 1.64236824093087,
+     "FY2030E\n(Feb-29–Jan-30)": 2.64236824093087,
+     "FY2031E\n(Feb-30–Jan-31)": 3.64236824093087,
+     "FY2032E\n(Feb-31–Jan-32)": 4.64236824093087,
+     "FY2033E\n(Feb-32–Jan-33)": 5.64236824093087,
+     "FY2034E\n(Feb-33–Jan-34)": 6.64236824093087,
+     "FY2035E\n(Feb-34–Jan-35)": 7.64236824093087,
+     "FY2036E\n(Feb-35–Jan-36)": 8.64236824093087
+    },
+    {
+     "label": "Discount factor",
+     "Unit": "x",
+     "Stub": 0.992213768596172,
+     "FY2028E\n(Feb-27–Jan-28)": 0.931892119241367,
+     "FY2029E\n(Feb-28–Jan-29)": 0.834979705559468,
+     "FY2030E\n(Feb-29–Jan-30)": 0.74814572878215,
+     "FY2031E\n(Feb-30–Jan-31)": 0.670342078697518,
+     "FY2032E\n(Feb-31–Jan-32)": 0.600629643644408,
+     "FY2033E\n(Feb-32–Jan-33)": 0.538166975173872,
+     "FY2034E\n(Feb-33–Jan-34)": 0.482200131532738,
+     "FY2035E\n(Feb-34–Jan-35)": 0.432053577377296,
+     "FY2036E\n(Feb-35–Jan-36)": 0.387122029874115
+    },
+    {
+     "label": "PV of UFCF",
+     "Unit": "M",
+     "Stub": 33658.7056780033,
+     "FY2028E\n(Feb-27–Jan-28)": 292266.794719055,
+     "FY2029E\n(Feb-28–Jan-29)": 332659.481819966,
+     "FY2030E\n(Feb-29–Jan-30)": 318443.067724695,
+     "FY2031E\n(Feb-30–Jan-31)": 288020.365253878,
+     "FY2032E\n(Feb-31–Jan-32)": 258444.425803481,
+     "FY2033E\n(Feb-32–Jan-33)": 229814.557855369,
+     "FY2034E\n(Feb-33–Jan-34)": 206515.418719634,
+     "FY2035E\n(Feb-34–Jan-35)": 189190.122414875,
+     "FY2036E\n(Feb-35–Jan-36)": 173911.018665606
+    }
+   ],
+   "terms": [
+    {
+     "label": "WACC",
+     "unit": "%",
+     "value": 0.116065591818144
+    },
+    {
+     "label": "Terminal timing (exit)",
+     "unit": "yrs",
+     "value": 9.14236824093087
+    },
+    {
+     "label": "Discount factor (exit TV)",
+     "unit": "x",
+     "value": 0.36644012851781
+    },
+    {
+     "label": "Terminal timing (perpetuity)",
+     "unit": "yrs",
+     "value": 8.64236824093087
+    },
+    {
+     "label": "Discount factor (perpetuity TV)",
+     "unit": "x",
+     "value": 0.387122029874115
+    },
+    {
+     "label": "Sum of PV of UFCF",
+     "unit": "M",
+     "value": 2322923.95865456
+    },
+    {
+     "label": "Exit multiple (case)",
+     "unit": "x",
+     "value": 11
+    }
+   ],
+   "bridge": [
+    {
+     "label": "Terminal basis",
+     "Unit": "M",
+     "Perpetuity": 462718.045996564,
+     "Exit (check)": 576318.46569988
+    },
+    {
+     "label": "Terminal value",
+     "Unit": "M",
+     "Perpetuity": 5679782.9199285,
+     "Exit (check)": 6339503.12269867
+    },
+    {
+     "label": "PV of terminal value",
+     "Unit": "M",
+     "Perpetuity": 2081300.38313186,
+     "Exit (check)": 2323048.33902076
+    },
+    {
+     "label": "Enterprise value",
+     "Unit": "M",
+     "Perpetuity": 4404224.34178642,
+     "Exit (check)": 4645972.29767533
+    },
+    {
+     "label": "Terminal value % EV",
+     "Unit": "%",
+     "Perpetuity": 0.47256911129274,
+     "Exit (check)": 0.500013385827361
+    },
+    {
+     "label": "Less: debt",
+     "Unit": "M",
+     "Perpetuity": -32371,
+     "Exit (check)": -32371
+    },
+    {
+     "label": "Less: leases",
+     "Unit": "M",
+     "Perpetuity": -5777,
+     "Exit (check)": -5777
+    },
+    {
+     "label": "Less: minority interest",
+     "Unit": "M",
+     "Perpetuity": 0,
+     "Exit (check)": 0
+    },
+    {
+     "label": "Less: preferred",
+     "Unit": "M",
+     "Perpetuity": 0,
+     "Exit (check)": 0
+    },
+    {
+     "label": "Add: cash",
+     "Unit": "M",
+     "Perpetuity": 97731,
+     "Exit (check)": 97731
+    },
+    {
+     "label": "Add: non-operating × %",
+     "Unit": "M",
+     "Perpetuity": 71179,
+     "Exit (check)": 71179
+    },
+    {
+     "label": "Equity value",
+     "Unit": "M",
+     "Perpetuity": 4534986.34178642,
+     "Exit (check)": 4776734.29767533
+    },
+    {
+     "label": "Diluted shares",
+     "Unit": "M",
+     "Perpetuity": 24186,
+     "Exit (check)": 24186
+    },
+    {
+     "label": "Value per share",
+     "Unit": "US$",
+     "Perpetuity": 187.504603563484,
+     "Exit (check)": 197.49997096152
+    },
+    {
+     "label": "Current share price",
+     "Unit": "US$",
+     "Perpetuity": 125.57,
+     "Exit (check)": 125.57
+    },
+    {
+     "label": "Upside / (downside)",
+     "Unit": "%",
+     "Perpetuity": 0.49322771014959,
+     "Exit (check)": 0.572827673500996
+    }
+   ],
+   "cross_checks": [
+    {
+     "label": "Implied exit multiple (perpetuity)",
+     "unit": "x",
+     "value": 9.85528532914694
+    },
+    {
+     "label": "Implied growth (exit TV)",
+     "unit": "%",
+     "value": 0.0383326069486703
+    },
+    {
+     "label": "PV of SBC (memo)",
+     "unit": "M",
+     "value": 171509.67865808
+    },
+    {
+     "label": "Value if SBC added back",
+     "unit": "US$",
+     "value": 194.595882760461
+    }
+   ],
+   "scenarios": [
+    {
+     "label": "Sum of PV",
+     "Unit": "M",
+     "Bear": 814119.562936107,
+     "Base": 2322923.95865456,
+     "Bull": 3366699.44247674,
+     "Selected": 2322923.95865456
+    },
+    {
+     "label": "PV of TV (perpetuity)",
+     "Unit": "M",
+     "Bear": 434921.537659829,
+     "Base": 2081300.38313186,
+     "Bull": 3528339.86530406,
+     "Selected": 2081300.38313186
+    },
+    {
+     "label": "PV of TV (exit)",
+     "Unit": "M",
+     "Bear": 401772.844372119,
+     "Base": 2323048.33902076,
+     "Bull": 4651346.25457524,
+     "Selected": 2323048.33902076
+    },
+    {
+     "label": "Value per share (perpetuity)",
+     "Unit": "US$",
+     "Bear": 57.0496609855262,
+     "Base": 187.504603563484,
+     "Bull": 290.490420399438,
+     "Selected": 187.504603563484
+    },
+    {
+     "label": "Value per share (exit)",
+     "Unit": "US$",
+     "Bear": 55.6790873773351,
+     "Base": 197.49997096152,
+     "Bull": 336.922504632927,
+     "Selected": 197.49997096152
+    },
+    {
+     "label": "Upside (perpetuity)",
+     "Unit": "%",
+     "Bear": -0.545674436684509,
+     "Base": 0.49322771014959,
+     "Bull": 1.31337437604076,
+     "Selected": 0.49322771014959
+    },
+    {
+     "label": "Revenue CAGR FY1–FY10",
+     "Unit": "%",
+     "Bear": -0.0531333890157362,
+     "Base": 0.0993423360132602,
+     "Bull": 0.155004704449096,
+     "Selected": 0.0993423360132602
+    },
+    {
+     "label": "FY10 EBITDA margin",
+     "Unit": "%",
+     "Bear": 0.47,
+     "Base": 0.58,
+     "Bull": 0.63,
+     "Selected": 0.58
+    }
+   ]
+  },
+  "comps": {
+   "peers": [
+    {
+     "label": "Advanced Micro Devices",
+     "Ticker": "AMD",
+     "NTM period": "FY27 (Dec-27)",
+     "Price": 407.45,
+     "Mkt cap": 668255,
+     "EV": 669767,
+     "EV/Rev TTM": 15.204,
+     "EV/Rev NTM": 6.92791223522548,
+     "EV/EBITDA TTM": 61.026,
+     "EV/EBITDA NTM": 19.3660473158573,
+     "P/E TTM": 90.19,
+     "P/E NTM": 22.8997765943994,
+     "FCF yield": 0.0102
+    },
+    {
+     "label": "Broadcom",
+     "Ticker": "AVGO",
+     "NTM period": "FY27 (Nov-27)",
+     "Price": 322.66,
+     "Mkt cap": 1540259,
+     "EV": 1568858,
+     "EV/Rev TTM": 15.988,
+     "EV/Rev NTM": 8.90261002301042,
+     "EV/EBITDA TTM": 26.605,
+     "EV/EBITDA NTM": 13.3845273145,
+     "P/E TTM": 36.73,
+     "P/E NTM": 16.6139574543459,
+     "FCF yield": 0.027
+    },
+    {
+     "label": "Qualcomm",
+     "Ticker": "QCOM",
+     "NTM period": "FY27 (Sep-27)",
+     "Price": 151.96,
+     "Mkt cap": 162597,
+     "EV": 173953,
+     "EV/Rev TTM": 4.126,
+     "EV/Rev NTM": 3.82692773072269,
+     "EV/EBITDA TTM": 15.164,
+     "EV/EBITDA NTM": 12.0308598856068,
+     "P/E TTM": 12.16,
+     "P/E NTM": 15.705421036748,
+     "FCF yield": 0.0519
+    },
+    {
+     "label": "Intel",
+     "Ticker": "INTC",
+     "NTM period": "FY27 (Dec-27)",
+     "Price": 53.28,
+     "Mkt cap": 283183,
+     "EV": 311471,
+     "EV/Rev TTM": 5.322,
+     "EV/Rev NTM": 4.48406174328912,
+     "EV/EBITDA TTM": "n.m.",
+     "EV/EBITDA NTM": 12.2479787970303,
+     "P/E TTM": "n.m.",
+     "P/E NTM": 29.6937001203799,
+     "FCF yield": 0.013
+    },
+    {
+     "label": "TSMC (TWD)",
+     "Ticker": "TSM",
+     "NTM period": "FY27 (Dec-27)",
+     "Price": 2010,
+     "Mkt cap": 52124124,
+     "EV": 52161458,
+     "EV/Rev TTM": 10.208,
+     "EV/Rev NTM": 6.70785288093971,
+     "EV/EBITDA TTM": 13.763,
+     "EV/EBITDA NTM": 8.63380736289579,
+     "P/E TTM": 20.76,
+     "P/E NTM": 13.3581382663011,
+     "FCF yield": 0.0283
+    },
+    {
+     "label": "Arm Holdings",
+     "Ticker": "ARM",
+     "NTM period": "FY28 (Mar-28)",
+     "Price": 152.12,
+     "Mkt cap": 162768,
+     "EV": 160017,
+     "EV/Rev TTM": 30.232,
+     "EV/Rev NTM": 18.9897347653237,
+     "EV/EBITDA TTM": "n.m.",
+     "EV/EBITDA NTM": 38.7431601375236,
+     "P/E TTM": "n.m.",
+     "P/E NTM": 49.7247682430931,
+     "FCF yield": 0.0072
+    },
+    {
+     "label": "Marvell Technology",
+     "Ticker": "MRVL",
+     "NTM period": "FY28 (Jan-28)",
+     "Price": 145.17,
+     "Mkt cap": 127135,
+     "EV": 128509,
+     "EV/Rev TTM": 12.51,
+     "EV/Rev NTM": 5.92679878428424,
+     "EV/EBITDA TTM": 39.65,
+     "EV/EBITDA NTM": 10.6495346852185,
+     "P/E TTM": 91.94,
+     "P/E NTM": 16.9393034547218,
+     "FCF yield": 0.0139
+    },
+    {
+     "label": "Micron Technology",
+     "Ticker": "MU",
+     "NTM period": "FY27 (Sep-27)",
+     "Price": 709.77,
+     "Mkt cap": 805542,
+     "EV": 772357,
+     "EV/Rev TTM": 6.199,
+     "EV/Rev NTM": 2.7839867872215,
+     "EV/EBITDA TTM": 7.586,
+     "EV/EBITDA NTM": 3.09592821087155,
+     "P/E TTM": 10.05,
+     "P/E NTM": 4.0525203254075,
+     "FCF yield": 0.0687
+    }
+   ],
+   "stats": [
+    {
+     "label": "75th percentile",
+     "EV/Rev TTM": 15.4,
+     "EV/Rev NTM": 7.42158668217172,
+     "EV/EBITDA TTM": 36.38875,
+     "EV/EBITDA NTM": 14.8799073148394,
+     "P/E TTM": 76.825,
+     "P/E NTM": 24.5982574758945,
+     "FCF yield": 0.0342
+    },
+    {
+     "label": "Median",
+     "EV/Rev TTM": 11.359,
+     "EV/Rev NTM": 6.31732583261198,
+     "EV/EBITDA TTM": 20.8845,
+     "EV/EBITDA NTM": 12.1394193413186,
+     "P/E TTM": 28.745,
+     "P/E NTM": 16.7766304545338,
+     "FCF yield": 0.02045
+    },
+    {
+     "label": "25th percentile",
+     "EV/Rev TTM": 5.97975,
+     "EV/Rev NTM": 4.31977824014751,
+     "EV/EBITDA TTM": 14.11325,
+     "EV/EBITDA NTM": 10.1456028546378,
+     "P/E TTM": 14.31,
+     "P/E NTM": 15.1186003441362,
+     "FCF yield": 0.0123
+    }
+   ],
+   "company": {
+    "enterprise_value": 2906274.02,
+    "ntm_revenue": 727198.644179,
+    "ntm_ebitda": 442813.183614,
+    "ntm_eps": 16.439,
+    "multiples": {
+     "label": "NVDA multiples",
+     "EV/Rev TTM": 8.5198,
+     "EV/Rev NTM": 3.99653388144192,
+     "EV/EBITDA TTM": 11.176,
+     "EV/EBITDA NTM": 6.56320572093309,
+     "P/E TTM": 13.64,
+     "P/E NTM": 7.63854249041913,
+     "FCF yield": 0.0484
+    }
+   },
+   "implied": [
+    {
+     "label": "75th percentile",
+     "EV/Rev NTM": 228.550805132399,
+     "EV/EBITDA NTM": 277.837638715177,
+     "P/E NTM": 404.37075464623
+    },
+    {
+     "label": "Median",
+     "EV/Rev NTM": 195.349077164988,
+     "EV/EBITDA NTM": 227.662983782132,
+     "P/E NTM": 275.791028042081
+    },
+    {
+     "label": "25th percentile",
+     "EV/Rev NTM": 135.288963838138,
+     "EV/EBITDA NTM": 191.158881160401,
+     "P/E NTM": 248.534671057256
+    }
+   ]
+  },
+  "football_field": [
+   {
+    "label": "DCF perpetuity",
+    "Low": 165.56870263021,
+    "High": 218.250417494462,
+    "Width": 52.6817148642514,
+    "Mid": 191.909560062336,
+    "Basis": "WACC, g ± 1 step"
+   },
+   {
+    "label": "DCF exit multiple",
+    "Low": 170.484609832916,
+    "High": 228.304124849916,
+    "Width": 57.8195150169996,
+    "Mid": 199.394367341416,
+    "Basis": "WACC, multiple ± 1 step"
+   },
+   {
+    "label": "DCF bear to bull",
+    "Low": 57.0496609855262,
+    "High": 290.490420399438,
+    "Width": 233.440759413912,
+    "Mid": 173.770040692482,
+    "Basis": "Scenario values"
+   },
+   {
+    "label": "Comps NTM EV/EBITDA",
+    "Low": 191.158881160401,
+    "High": 277.837638715177,
+    "Width": 86.6787575547757,
+    "Mid": 234.498259937789,
+    "Basis": "Peer IQR"
+   },
+   {
+    "label": "Comps NTM P/E",
+    "Low": 248.534671057256,
+    "High": 404.37075464623,
+    "Width": 155.836083588974,
+    "Mid": 326.452712851743,
+    "Basis": "Peer IQR"
+   },
+   {
+    "label": "52-week range",
+    "Low": 125.53,
+    "High": 239.24,
+    "Width": 113.71,
+    "Mid": 182.385,
+    "Basis": "Closing prices"
+   },
+   {
+    "label": "Analyst targets",
+    "Low": 78,
+    "High": 465,
+    "Width": 387,
+    "Mid": 271.5,
+    "Basis": "Street low–high"
+   },
+   {
+    "label": "1-year projection P10–P90",
+    "Low": 62.2782868053318,
+    "High": 244.045390517275,
+    "Width": 181.767103711943,
+    "Mid": 153.161838661304,
+    "Basis": "Price_Projection"
+   },
+   {
+    "label": "Current price",
+    "Low": 125.57,
+    "High": 127.57,
+    "Width": 2,
+    "Mid": 126.57,
+    "Basis": "Valuation date"
+   }
+  ],
+  "sensitivities": [
+   {
+    "title": "Perpetuity DCF: WACC × terminal growth",
+    "rowLabel": "WACC",
+    "colLabel": "g",
+    "cols": [
+     0.02,
+     0.025,
+     0.03,
+     0.035,
+     0.04
+    ],
+    "rows": [
+     0.0960655918181443,
+     0.106065591818144,
+     0.116065591818144,
+     0.126065591818144,
+     0.136065591818144
+    ],
+    "values": [
+     [
+      221.616455675004,
+      230.139446108886,
+      239.952516628228,
+      251.372559294597,
+      264.829509500159
+     ],
+     [
+      197.167638186357,
+      203.328329198408,
+      210.298938448757,
+      218.250417494462,
+      227.405469962712
+     ],
+     [
+      177.798266973462,
+      182.384969735327,
+      187.504603563484,
+      193.25577954329,
+      199.763036668637
+     ],
+     [
+      162.072161580017,
+      165.56870263021,
+      169.429218021687,
+      173.71366031183,
+      178.495913887486
+     ],
+     [
+      149.048068483342,
+      151.765689602172,
+      154.739531524775,
+      158.007622149543,
+      161.615906444377
+     ]
+    ]
+   },
+   {
+    "title": "Exit-multiple DCF: WACC × exit multiple",
+    "rowLabel": "WACC",
+    "colLabel": "Multiple",
+    "cols": [
+     7,
+     9,
+     11,
+     13,
+     15
+    ],
+    "rows": [
+     0.0960655918181443,
+     0.106065591818144,
+     0.116065591818144,
+     0.126065591818144,
+     0.136065591818144
+    ],
+    "values": [
+     [
+      180.995141223754,
+      201.59803027173,
+      222.200919319705,
+      242.803808367681,
+      263.406697415657
+     ],
+     [
+      171.420300131109,
+      190.381575037378,
+      209.342849943647,
+      228.304124849916,
+      247.265399756185
+     ],
+     [
+      162.572953242468,
+      180.036462101994,
+      197.49997096152,
+      214.963479821046,
+      232.426988680573
+     ],
+     [
+      154.388747253955,
+      170.484609832916,
+      186.580472411877,
+      202.676334990839,
+      218.7721975698
+     ],
+     [
+      146.809659454152,
+      161.655682761843,
+      176.501706069534,
+      191.347729377224,
+      206.193752684915
+     ]
+    ]
+   },
+   {
+    "title": "Perpetuity DCF: segment 1 growth Δ × gross margin Δ",
+    "rowLabel": "Seg 1 Δ",
+    "colLabel": "GM Δ",
+    "cols": [
+     -0.04,
+     -0.02,
+     0,
+     0.02,
+     0.04
+    ],
+    "rows": [
+     -0.05,
+     -0.025,
+     0,
+     0.025,
+     0.05
+    ],
+    "values": [
+     [
+      137.116262794799,
+      142.052296783309,
+      146.988330771819,
+      151.924364760328,
+      156.860398748838
+     ],
+     [
+      154.405097582347,
+      160.053372842347,
+      165.701648102347,
+      171.349923362346,
+      176.998198622346
+     ],
+     [
+      174.534450618735,
+      181.01952709111,
+      187.504603563484,
+      193.989680035859,
+      200.474756508233
+     ],
+     [
+      197.937638067144,
+      205.404336109193,
+      212.871034151242,
+      220.33773219329,
+      227.804430235339
+     ],
+     [
+      225.104873547783,
+      233.721118211557,
+      242.337362875332,
+      250.953607539106,
+      259.56985220288
+     ]
+    ]
+   }
+  ],
+  "price_projection": {
+   "horizons": [
+    {
+     "label": "Horizon date",
+     "Unit": "date",
+     "Year 1": 46752,
+     "Year 2": 47118,
+     "Year 3": 47483,
+     "Year 4": 47848,
+     "Year 5": 48213
+    },
+    {
+     "label": "Years from valuation date",
+     "Unit": "yrs",
+     "Year 1": 1.05681040383299,
+     "Year 2": 2.05886379192334,
+     "Year 3": 3.05817932922656,
+     "Year 4": 4.05749486652977,
+     "Year 5": 5.05681040383299
+    },
+    {
+     "label": "Forward year index (NTM)",
+     "Unit": "#",
+     "Year 1": 2,
+     "Year 2": 3,
+     "Year 3": 4,
+     "Year 4": 5,
+     "Year 5": 6
+    },
+    {
+     "label": "Forward year used",
+     "Unit": "FY",
+     "Year 1": "FY2029E\n(Feb-28–Jan-29)",
+     "Year 2": "FY2030E\n(Feb-29–Jan-30)",
+     "Year 3": "FY2031E\n(Feb-30–Jan-31)",
+     "Year 4": "FY2032E\n(Feb-31–Jan-32)",
+     "Year 5": "FY2033E\n(Feb-32–Jan-33)"
+    }
+   ],
+   "volatility": 0.51832702375245,
+   "path": [
+    {
+     "label": "Today",
+     "Unit": "US$",
+     "Year 1": 125.57,
+     "Year 2": 125.57,
+     "Year 3": 125.57,
+     "Year 4": 125.57,
+     "Year 5": 125.57
+    },
+    {
+     "label": "Bear",
+     "Unit": "US$",
+     "Year 1": 61.7515416534836,
+     "Year 2": 54.5706454203197,
+     "Year 3": 53.7224749600104,
+     "Year 4": 54.9114256469936,
+     "Year 5": 57.8614767149467
+    },
+    {
+     "label": "Base",
+     "Unit": "US$",
+     "Year 1": 201.758613657285,
+     "Year 2": 214.653171085928,
+     "Year 3": 224.461755700995,
+     "Year 4": 235.608518790683,
+     "Year 5": 247.412930798672
+    },
+    {
+     "label": "Bull",
+     "Unit": "US$",
+     "Year 1": 332.6536130894,
+     "Year 2": 387.333124059415,
+     "Year 3": 429.546767581792,
+     "Year 4": 469.854719014941,
+     "Year 5": 506.026940429667
+    },
+    {
+     "label": "Probability-weighted",
+     "Unit": "US$",
+     "Year 1": 199.480595514363,
+     "Year 2": 217.802527912898,
+     "Year 3": 233.048188485948,
+     "Year 4": 248.995795560825,
+     "Year 5": 264.678569685489
+    },
+    {
+     "label": "Upside vs current",
+     "Unit": "%",
+     "Year 1": 0.588600744718988,
+     "Year 2": 0.734510853809807,
+     "Year 3": 0.855922501281742,
+     "Year 4": 0.982924229997813,
+     "Year 5": 1.10781691236354
+    },
+    {
+     "label": "Implied annual return",
+     "Unit": "%",
+     "Year 1": 0.549561853131656,
+     "Year 2": 0.30668054348612,
+     "Year 3": 0.224100013989248,
+     "Year 4": 0.183786328347586,
+     "Year 5": 0.158881316218553
+    },
+    {
+     "label": "P10 band",
+     "Unit": "US$",
+     "Year 1": 62.2782868053318,
+     "Year 2": 46.7083289695924,
+     "Year 3": 37.2643281739823,
+     "Year 4": 30.6998188749711,
+     "Year 5": 25.8204061755685
+    },
+    {
+     "label": "P90 band",
+     "Unit": "US$",
+     "Year 1": 244.045390517275,
+     "Year 2": 314.250220626061,
+     "Year 3": 380.435152918792,
+     "Year 4": 446.007473990043,
+     "Year 5": 512.175610712147
+    }
+   ],
+   "output": [
+    {
+     "label": "Horizon Dec-27",
+     "section": true
+    },
+    {
+     "label": "Earnings × multiple",
+     "Bear": 59.1594831810965,
+     "Base": 232.04609500168,
+     "Bull": 383.148538891606,
+     "Prob-weighted": 226.600053019016,
+     "Upside": 0.804571577757551,
+     "Annual return": 0.748204943042561
+    },
+    {
+     "label": "DCF roll-forward",
+     "Bear": 64.0802275499465,
+     "Base": 210.70887681514,
+     "Bull": 326.462798573256,
+     "Prob-weighted": 202.990194938371,
+     "Upside": 0.616550091091587,
+     "Annual return": 0.575346700675024
+    },
+    {
+     "label": "Statistical P10/P50/P90",
+     "Bear": 62.2782868053318,
+     "Base": 123.283124652785,
+     "Bull": 244.045390517275,
+     "Prob-weighted": 138.222481657044,
+     "Upside": 0.100760385896665,
+     "Annual return": 0.0950943397525299
+    },
+    {
+     "label": "Method-weighted",
+     "Bear": 61.7515416534836,
+     "Base": 201.758613657285,
+     "Bull": 332.6536130894,
+     "Prob-weighted": 199.480595514363,
+     "Upside": 0.588600744718988,
+     "Annual return": 0.549561853131656
+    },
+    {
+     "label": "Horizon Dec-29",
+     "section": true
+    },
+    {
+     "label": "Earnings × multiple",
+     "Bear": 35.8031056265508,
+     "Base": 238.795699625061,
+     "Bull": 476.392389992364,
+     "Prob-weighted": 247.446723717259,
+     "Upside": 0.970587908873609,
+     "Annual return": 0.248333017508291
+    },
+    {
+     "label": "DCF roll-forward",
+     "Bear": 79.8709176864841,
+     "Base": 262.825798744981,
+     "Bull": 407.25695250272,
+     "Prob-weighted": 253.194866919792,
+     "Upside": 1.0163643140861,
+     "Annual return": 0.257742133870594
+    },
+    {
+     "label": "Statistical P10/P50/P90",
+     "Bear": 37.2643281739823,
+     "Base": 119.065781764893,
+     "Bull": 380.435152918792,
+     "Prob-weighted": 163.95776115564,
+     "Upside": 0.305708060489289,
+     "Annual return": 0.09114065224725
+    },
+    {
+     "label": "Method-weighted",
+     "Bear": 53.7224749600104,
+     "Base": 224.461755700995,
+     "Bull": 429.546767581792,
+     "Prob-weighted": 233.048188485948,
+     "Upside": 0.855922501281742,
+     "Annual return": 0.224100013989248
+    },
+    {
+     "label": "Horizon Dec-31",
+     "section": true
+    },
+    {
+     "label": "Earnings × multiple",
+     "Bear": 32.1998881773319,
+     "Base": 233.278059137769,
+     "Bull": 501.065956203627,
+     "Prob-weighted": 249.955490664124,
+     "Upside": 0.990566940066292,
+     "Annual return": 0.145838974866787
+    },
+    {
+     "label": "DCF roll-forward",
+     "Bear": 99.5436005222506,
+     "Base": 327.755175905629,
+     "Bull": 507.913589514468,
+     "Prob-weighted": 315.741885461994,
+     "Upside": 1.51446910457907,
+     "Annual return": 0.200022815644889
+    },
+    {
+     "label": "Statistical P10/P50/P90",
+     "Bear": 25.8204061755685,
+     "Base": 114.998183906562,
+     "Bull": 512.175610712147,
+     "Prob-weighted": 191.99809617521,
+     "Upside": 0.529012472526956,
+     "Annual return": 0.0875966342029988
+    },
+    {
+     "label": "Method-weighted",
+     "Bear": 57.8614767149467,
+     "Base": 247.412930798672,
+     "Bull": 506.026940429667,
+     "Prob-weighted": 264.678569685489,
+     "Upside": 1.10781691236354,
+     "Annual return": 0.158881316218553
+    }
+   ],
+   "chart": [
+    {
+     "label": "2026-12-10",
+     "Bear": 125.57,
+     "Base": 125.57,
+     "Bull": 125.57,
+     "P10": 125.57,
+     "P90": 125.57,
+     "Current": 125.57
+    },
+    {
+     "label": "2027-12-31",
+     "Bear": 61.7515416534836,
+     "Base": 201.758613657285,
+     "Bull": 332.6536130894,
+     "P10": 62.2782868053318,
+     "P90": 244.045390517275,
+     "Current": 125.57
+    },
+    {
+     "label": "2028-12-31",
+     "Bear": 54.5706454203197,
+     "Base": 214.653171085928,
+     "Bull": 387.333124059415,
+     "P10": 46.7083289695924,
+     "P90": 314.250220626061,
+     "Current": 125.57
+    },
+    {
+     "label": "2029-12-31",
+     "Bear": 53.7224749600104,
+     "Base": 224.461755700995,
+     "Bull": 429.546767581792,
+     "P10": 37.2643281739823,
+     "P90": 380.435152918792,
+     "Current": 125.57
+    },
+    {
+     "label": "2030-12-31",
+     "Bear": 54.9114256469936,
+     "Base": 235.608518790683,
+     "Bull": 469.854719014941,
+     "P10": 30.6998188749711,
+     "P90": 446.007473990043,
+     "Current": 125.57
+    },
+    {
+     "label": "2031-12-31",
+     "Bear": 57.8614767149467,
+     "Base": 247.412930798672,
+     "Bull": 506.026940429667,
+     "P10": 25.8204061755685,
+     "P90": 512.175610712147,
+     "Current": 125.57
+    }
+   ]
+  },
+  "stock": {
+   "stats": {
+    "Current price": 125.57,
+    "52-week high (close)": 239.24,
+    "52-week low (close)": 125.53,
+    "Position in 52-week range": 0.000351772051710422,
+    "Volatility (annualised, 12M)": 0.51832702375245,
+    "Beta vs Index 1 (daily, 12M)": 2.38465625621252,
+    "Beta (data provider)": 2.317,
+    "Maximum drawdown (12M)": -0.475296773114864,
+    "Current drawdown from high": -0.475129576993814
+   },
+   "returns": [
+    {
+     "label": "1M",
+     "Company": -0.256498312511102,
+     "Index 1": -0.0618999359931726,
+     "Index 2": -0.0624814748947774,
+     "Peer avg": -0.0955375,
+     "vs Index 1": -0.194598376517929,
+     "vs Peers": -0.160960812511102
+    },
+    {
+     "label": "3M",
+     "Company": -0.424940465286683,
+     "Index 1": -0.071691540319069,
+     "Index 2": -0.107367113970848,
+     "Peer avg": -0.260125,
+     "vs Index 1": -0.353248924967614,
+     "vs Peers": -0.164815465286683
+    },
+    {
+     "label": "YTD",
+     "Company": -0.326702412868633,
+     "Index 1": 0.0316459408728298,
+     "Index 2": 0.0297732415230096,
+     "Peer avg": 0.5143875,
+     "vs Index 1": -0.358348353741463,
+     "vs Peers": -0.841089912868633
+    },
+    {
+     "label": "1Y",
+     "Company": -0.316737403417129,
+     "Index 1": 0.0231685501112613,
+     "Index 2": 0.00795079746976635,
+     "Peer avg": 0.4375375,
+     "vs Index 1": -0.339905953528391,
+     "vs Peers": -0.754274903417129
+    },
+    {
+     "label": "Since IPO",
+     "Company": "n.a.",
+     "Index 1": "n.a.",
+     "Index 2": "n.a.",
+     "Peer avg": "n.a.",
+     "vs Index 1": "n.a.",
+     "vs Peers": "n.a."
+    },
+    {
+     "label": "Index 1 = SPY (S&P 500 ETF); Index 2 = QQQ (Nasdaq-100 ETF)",
+     "section": true
+    }
+   ],
+   "index_note": "Index 1 = SPY (S&P 500 ETF); Index 2 = QQQ (Nasdaq-100 ETF)",
+   "analysts": {
+    "buy": 55,
+    "hold": 24,
+    "sell": 3,
+    "consensus": "Buy"
+   },
+   "targets": {
+    "low": 78,
+    "median": 230,
+    "high": 465,
+    "median_vs_price": 0.831647686549335
+   },
+   "consensus_vs_model": [
+    {
+     "label": "Revenue",
+     "FY+1 street": 727198.644179,
+     "FY+1 model": 714002.290909091,
+     "FY+2 street": 932957.10829,
+     "FY+2 model": 819111.725454545
+    },
+    {
+     "label": "EBITDA",
+     "FY+1 street": 442813.183614,
+     "FY+1 model": 469099.505127273,
+     "FY+2 street": 559614.743108,
+     "FY+2 model": 530784.398094545
+    },
+    {
+     "label": "EPS",
+     "FY+1 street": 16.439,
+     "FY+1 model": 15.8994370225074,
+     "FY+2 street": 21.865,
+     "FY+2 model": 17.8496996155139
+    },
+    {
+     "label": "Model EPS = NOPAT ÷ diluted shares",
+     "section": true
+    }
+   ],
+   "short_interest": 0.014311,
+   "days_to_cover": 1.6571,
+   "valuation_vs_history": [
+    {
+     "label": "EV / revenue (TTM)",
+     "Current": 8.5198,
+     "Own 5Y avg": 21.9554,
+     "Peer median": 11.359,
+     "vs own": -0.611949679805424,
+     "vs peers": -0.24995158024474
+    },
+    {
+     "label": "EV / EBITDA (TTM)",
+     "Current": 11.176,
+     "Own 5Y avg": 48.8848,
+     "Peer median": 20.8845,
+     "vs own": -0.771380879128073,
+     "vs peers": -0.4648662883957
+    },
+    {
+     "label": "P / E (TTM)",
+     "Current": 13.64,
+     "Own 5Y avg": 48.0275,
+     "Peer median": 28.745,
+     "vs own": -0.715996043933163,
+     "vs peers": -0.525482692642199
+    },
+    {
+     "label": "FCF yield (TTM)",
+     "Current": 0.0484,
+     "Own 5Y avg": 0.0162,
+     "Peer median": 0.02045,
+     "vs own": 0.0322,
+     "vs peers": 0.02795
+    }
+   ],
+   "catalysts": [
+    {
+     "event": "House Intelligence closed hearing",
+     "date": "2026-12-11",
+     "days": 1
+    },
+    {
+     "event": "Commerce Secretary Senate testimony",
+     "date": "2026-12-17",
+     "days": 7
+    },
+    {
+     "event": "Q4 FY2027 results, FY2028 guidance",
+     "date": "2027-02-24",
+     "days": 76
+    }
+   ],
+   "thesis": {
+    "bull": [
+     {
+      "point": "Base DCF above price after share loss",
+      "metric": "49.3%"
+     },
+     {
+      "point": "Low multiple of FY+2 model earnings",
+      "metric": "7.0x"
+     },
+     {
+      "point": "Street median target far above price",
+      "metric": "83.2%"
+     }
+    ],
+    "bear": [
+     {
+      "point": "Bear case well below price",
+      "metric": "$57.05"
+     },
+     {
+      "point": "Governance shock: drawdown and volatility",
+      "metric": "-47.5%"
+     },
+     {
+      "point": "Most value sits in terminal period",
+      "metric": "47.3%"
+     }
+    ]
+   },
+   "events": [
+    {
+     "label": "−9.3%",
+     "date": "2026-11-05",
+     "price": 181.6
+    },
+    {
+     "label": "CEO resigns",
+     "date": "2026-11-12",
+     "price": 166.19
+    },
+    {
+     "label": "Q3 results",
+     "date": "2026-11-17",
+     "price": 155.46
+    },
+    {
+     "label": "−14.0%",
+     "date": "2026-11-20",
+     "price": 125.53
+    },
+    {
+     "label": "Reinstated +31.5%",
+     "date": "2026-11-23",
+     "price": 165.05
+    },
+    {
+     "label": "",
+     "date": "2026-12-10",
+     "price": 125.57
+    }
+   ],
+   "prices": [
+    [
+     "2025-09-02",
+     170.78
+    ],
+    [
+     "2025-09-03",
+     170.62
+    ],
+    [
+     "2025-09-04",
+     171.66
+    ],
+    [
+     "2025-09-05",
+     167.02
+    ],
+    [
+     "2025-09-08",
+     168.31
+    ],
+    [
+     "2025-09-09",
+     170.76
+    ],
+    [
+     "2025-09-10",
+     177.33
+    ],
+    [
+     "2025-09-11",
+     177.17
+    ],
+    [
+     "2025-09-12",
+     177.82
+    ],
+    [
+     "2025-09-15",
+     177.75
+    ],
+    [
+     "2025-09-16",
+     174.88
+    ],
+    [
+     "2025-09-17",
+     170.29
+    ],
+    [
+     "2025-09-18",
+     176.24
+    ],
+    [
+     "2025-09-19",
+     176.67
+    ],
+    [
+     "2025-09-22",
+     183.61
+    ],
+    [
+     "2025-09-23",
+     178.43
+    ],
+    [
+     "2025-09-24",
+     176.97
+    ],
+    [
+     "2025-09-25",
+     177.69
+    ],
+    [
+     "2025-09-26",
+     178.19
+    ],
+    [
+     "2025-09-29",
+     181.85
+    ],
+    [
+     "2025-09-30",
+     186.58
+    ],
+    [
+     "2025-10-01",
+     187.24
+    ],
+    [
+     "2025-10-02",
+     188.89
+    ],
+    [
+     "2025-10-03",
+     187.62
+    ],
+    [
+     "2025-10-06",
+     185.54
+    ],
+    [
+     "2025-10-07",
+     185.04
+    ],
+    [
+     "2025-10-08",
+     189.11
+    ],
+    [
+     "2025-10-09",
+     192.57
+    ],
+    [
+     "2025-10-10",
+     183.16
+    ],
+    [
+     "2025-10-13",
+     188.32
+    ],
+    [
+     "2025-10-14",
+     180.03
+    ],
+    [
+     "2025-10-15",
+     179.83
+    ],
+    [
+     "2025-10-16",
+     181.81
+    ],
+    [
+     "2025-10-17",
+     183.22
+    ],
+    [
+     "2025-10-20",
+     182.64
+    ],
+    [
+     "2025-10-21",
+     181.16
+    ],
+    [
+     "2025-10-22",
+     180.28
+    ],
+    [
+     "2025-10-23",
+     182.16
+    ],
+    [
+     "2025-10-24",
+     186.26
+    ],
+    [
+     "2025-10-27",
+     191.49
+    ],
+    [
+     "2025-10-28",
+     201.03
+    ],
+    [
+     "2025-10-29",
+     207.04
+    ],
+    [
+     "2025-10-30",
+     202.89
+    ],
+    [
+     "2025-10-31",
+     202.49
+    ],
+    [
+     "2025-11-03",
+     206.88
+    ],
+    [
+     "2025-11-04",
+     198.69
+    ],
+    [
+     "2025-11-05",
+     195.21
+    ],
+    [
+     "2025-11-06",
+     188.08
+    ],
+    [
+     "2025-11-07",
+     188.15
+    ],
+    [
+     "2025-11-10",
+     199.05
+    ],
+    [
+     "2025-11-11",
+     193.16
+    ],
+    [
+     "2025-11-12",
+     193.8
+    ],
+    [
+     "2025-11-13",
+     186.86
+    ],
+    [
+     "2025-11-14",
+     190.17
+    ],
+    [
+     "2025-11-17",
+     186.6
+    ],
+    [
+     "2025-11-18",
+     181.36
+    ],
+    [
+     "2025-11-19",
+     186.52
+    ],
+    [
+     "2025-11-20",
+     180.64
+    ],
+    [
+     "2025-11-21",
+     178.88
+    ],
+    [
+     "2025-11-24",
+     182.55
+    ],
+    [
+     "2025-11-25",
+     177.82
+    ],
+    [
+     "2025-11-26",
+     180.26
+    ],
+    [
+     "2025-11-28",
+     177
+    ],
+    [
+     "2025-12-01",
+     179.92
+    ],
+    [
+     "2025-12-02",
+     181.46
+    ],
+    [
+     "2025-12-03",
+     179.59
+    ],
+    [
+     "2025-12-04",
+     183.38
+    ],
+    [
+     "2025-12-05",
+     182.41
+    ],
+    [
+     "2025-12-08",
+     185.55
+    ],
+    [
+     "2025-12-09",
+     184.97
+    ],
+    [
+     "2025-12-10",
+     183.78
+    ],
+    [
+     "2025-12-11",
+     180.93
+    ],
+    [
+     "2025-12-12",
+     175.02
+    ],
+    [
+     "2025-12-15",
+     176.29
+    ],
+    [
+     "2025-12-16",
+     177.72
+    ],
+    [
+     "2025-12-17",
+     170.94
+    ],
+    [
+     "2025-12-18",
+     174.14
+    ],
+    [
+     "2025-12-19",
+     180.99
+    ],
+    [
+     "2025-12-22",
+     183.69
+    ],
+    [
+     "2025-12-23",
+     189.21
+    ],
+    [
+     "2025-12-24",
+     188.61
+    ],
+    [
+     "2025-12-26",
+     190.53
+    ],
+    [
+     "2025-12-29",
+     188.22
+    ],
+    [
+     "2025-12-30",
+     187.54
+    ],
+    [
+     "2025-12-31",
+     186.5
+    ],
+    [
+     "2026-01-02",
+     188.85
+    ],
+    [
+     "2026-01-05",
+     188.12
+    ],
+    [
+     "2026-01-06",
+     187.24
+    ],
+    [
+     "2026-01-07",
+     189.11
+    ],
+    [
+     "2026-01-08",
+     185.04
+    ],
+    [
+     "2026-01-09",
+     184.86
+    ],
+    [
+     "2026-01-12",
+     184.94
+    ],
+    [
+     "2026-01-13",
+     185.81
+    ],
+    [
+     "2026-01-14",
+     183.14
+    ],
+    [
+     "2026-01-15",
+     187.05
+    ],
+    [
+     "2026-01-16",
+     186.23
+    ],
+    [
+     "2026-01-20",
+     178.07
+    ],
+    [
+     "2026-01-21",
+     183.32
+    ],
+    [
+     "2026-01-22",
+     184.84
+    ],
+    [
+     "2026-01-23",
+     187.67
+    ],
+    [
+     "2026-01-26",
+     186.47
+    ],
+    [
+     "2026-01-27",
+     188.52
+    ],
+    [
+     "2026-01-28",
+     191.52
+    ],
+    [
+     "2026-01-29",
+     192.51
+    ],
+    [
+     "2026-01-30",
+     191.13
+    ],
+    [
+     "2026-02-02",
+     185.61
+    ],
+    [
+     "2026-02-03",
+     180.34
+    ],
+    [
+     "2026-02-04",
+     174.19
+    ],
+    [
+     "2026-02-05",
+     171.88
+    ],
+    [
+     "2026-02-06",
+     185.41
+    ],
+    [
+     "2026-02-09",
+     190.04
+    ],
+    [
+     "2026-02-10",
+     188.54
+    ],
+    [
+     "2026-02-11",
+     190.05
+    ],
+    [
+     "2026-02-12",
+     186.94
+    ],
+    [
+     "2026-02-13",
+     182.81
+    ],
+    [
+     "2026-02-17",
+     184.97
+    ],
+    [
+     "2026-02-18",
+     187.98
+    ],
+    [
+     "2026-02-19",
+     187.9
+    ],
+    [
+     "2026-02-20",
+     189.82
+    ],
+    [
+     "2026-02-23",
+     191.55
+    ],
+    [
+     "2026-02-24",
+     192.85
+    ],
+    [
+     "2026-02-25",
+     195.56
+    ],
+    [
+     "2026-02-26",
+     184.89
+    ],
+    [
+     "2026-02-27",
+     177.19
+    ],
+    [
+     "2026-03-02",
+     182.48
+    ],
+    [
+     "2026-03-03",
+     180.05
+    ],
+    [
+     "2026-03-04",
+     183.04
+    ],
+    [
+     "2026-03-05",
+     183.34
+    ],
+    [
+     "2026-03-06",
+     177.82
+    ],
+    [
+     "2026-03-09",
+     182.65
+    ],
+    [
+     "2026-03-10",
+     184.77
+    ],
+    [
+     "2026-03-11",
+     186.03
+    ],
+    [
+     "2026-03-12",
+     183.14
+    ],
+    [
+     "2026-03-13",
+     180.25
+    ],
+    [
+     "2026-03-16",
+     183.22
+    ],
+    [
+     "2026-03-17",
+     181.93
+    ],
+    [
+     "2026-03-18",
+     180.4
+    ],
+    [
+     "2026-03-19",
+     178.56
+    ],
+    [
+     "2026-03-20",
+     172.7
+    ],
+    [
+     "2026-03-23",
+     175.64
+    ],
+    [
+     "2026-03-24",
+     175.2
+    ],
+    [
+     "2026-03-25",
+     178.68
+    ],
+    [
+     "2026-03-26",
+     171.24
+    ],
+    [
+     "2026-03-27",
+     167.52
+    ],
+    [
+     "2026-03-30",
+     165.17
+    ],
+    [
+     "2026-03-31",
+     174.4
+    ],
+    [
+     "2026-04-01",
+     175.75
+    ],
+    [
+     "2026-04-02",
+     177.39
+    ],
+    [
+     "2026-04-06",
+     177.64
+    ],
+    [
+     "2026-04-07",
+     178.1
+    ],
+    [
+     "2026-04-08",
+     182.08
+    ],
+    [
+     "2026-04-09",
+     183.91
+    ],
+    [
+     "2026-04-10",
+     188.63
+    ],
+    [
+     "2026-04-13",
+     189.31
+    ],
+    [
+     "2026-04-14",
+     196.51
+    ],
+    [
+     "2026-04-15",
+     198.87
+    ],
+    [
+     "2026-04-16",
+     198.35
+    ],
+    [
+     "2026-04-17",
+     201.68
+    ],
+    [
+     "2026-04-20",
+     202.06
+    ],
+    [
+     "2026-04-21",
+     199.88
+    ],
+    [
+     "2026-04-22",
+     202.5
+    ],
+    [
+     "2026-04-23",
+     199.64
+    ],
+    [
+     "2026-04-24",
+     208.27
+    ],
+    [
+     "2026-04-27",
+     216.61
+    ],
+    [
+     "2026-04-28",
+     213.17
+    ],
+    [
+     "2026-04-29",
+     209.25
+    ],
+    [
+     "2026-04-30",
+     199.57
+    ],
+    [
+     "2026-05-01",
+     198.45
+    ],
+    [
+     "2026-05-04",
+     198.48
+    ],
+    [
+     "2026-05-05",
+     196.5
+    ],
+    [
+     "2026-05-06",
+     207.83
+    ],
+    [
+     "2026-05-07",
+     211.5
+    ],
+    [
+     "2026-05-08",
+     215.2
+    ],
+    [
+     "2026-05-11",
+     219.44
+    ],
+    [
+     "2026-05-12",
+     220.78
+    ],
+    [
+     "2026-05-13",
+     225.83
+    ],
+    [
+     "2026-05-14",
+     235.74
+    ],
+    [
+     "2026-05-15",
+     225.32
+    ],
+    [
+     "2026-05-18",
+     222.32
+    ],
+    [
+     "2026-05-19",
+     220.61
+    ],
+    [
+     "2026-05-20",
+     223.47
+    ],
+    [
+     "2026-05-21",
+     219.51
+    ],
+    [
+     "2026-05-22",
+     215.33
+    ],
+    [
+     "2026-05-26",
+     214.86
+    ],
+    [
+     "2026-05-27",
+     212.6
+    ],
+    [
+     "2026-05-28",
+     214.25
+    ],
+    [
+     "2026-05-29",
+     211.14
+    ],
+    [
+     "2026-06-01",
+     224.36
+    ],
+    [
+     "2026-06-02",
+     222.82
+    ],
+    [
+     "2026-06-03",
+     214.75
+    ],
+    [
+     "2026-06-04",
+     218.66
+    ],
+    [
+     "2026-06-05",
+     205.1
+    ],
+    [
+     "2026-06-08",
+     208.64
+    ],
+    [
+     "2026-06-09",
+     208.19
+    ],
+    [
+     "2026-06-10",
+     200.42
+    ],
+    [
+     "2026-06-11",
+     204.87
+    ],
+    [
+     "2026-06-12",
+     205.19
+    ],
+    [
+     "2026-06-15",
+     212.45
+    ],
+    [
+     "2026-06-16",
+     207.41
+    ],
+    [
+     "2026-06-17",
+     204.65
+    ],
+    [
+     "2026-06-18",
+     210.69
+    ],
+    [
+     "2026-06-22",
+     208.65
+    ],
+    [
+     "2026-06-23",
+     200.04
+    ],
+    [
+     "2026-06-24",
+     199
+    ],
+    [
+     "2026-06-25",
+     195.74
+    ],
+    [
+     "2026-06-26",
+     192.53
+    ],
+    [
+     "2026-06-29",
+     194.97
+    ],
+    [
+     "2026-06-30",
+     200.09
+    ],
+    [
+     "2026-07-01",
+     197.58
+    ],
+    [
+     "2026-07-02",
+     194.83
+    ],
+    [
+     "2026-07-06",
+     195.55
+    ],
+    [
+     "2026-07-07",
+     196.93
+    ],
+    [
+     "2026-07-08",
+     204.12
+    ],
+    [
+     "2026-07-09",
+     202.78
+    ],
+    [
+     "2026-07-10",
+     210.96
+    ],
+    [
+     "2026-07-13",
+     203.53
+    ],
+    [
+     "2026-07-14",
+     211.8
+    ],
+    [
+     "2026-07-15",
+     212.5
+    ],
+    [
+     "2026-07-16",
+     207.4
+    ],
+    [
+     "2026-07-17",
+     202.81
+    ],
+    [
+     "2026-07-20",
+     203.28
+    ],
+    [
+     "2026-07-21",
+     207.29
+    ],
+    [
+     "2026-07-22",
+     212.06
+    ],
+    [
+     "2026-07-23",
+     208.76
+    ],
+    [
+     "2026-07-24",
+     206.84
+    ],
+    [
+     "2026-07-27",
+     196.51
+    ],
+    [
+     "2026-07-28",
+     197.01
+    ],
+    [
+     "2026-07-29",
+     190.01
+    ],
+    [
+     "2026-07-30",
+     195.04
+    ],
+    [
+     "2026-07-31",
+     200.75
+    ],
+    [
+     "2026-08-03",
+     206.64
+    ],
+    [
+     "2026-08-04",
+     211.94
+    ],
+    [
+     "2026-08-05",
+     219.22
+    ],
+    [
+     "2026-08-06",
+     218.99
+    ],
+    [
+     "2026-08-07",
+     223.96
+    ],
+    [
+     "2026-08-10",
+     217.55
+    ],
+    [
+     "2026-08-11",
+     217.5
+    ],
+    [
+     "2026-08-12",
+     224.09
+    ],
+    [
+     "2026-08-13",
+     225.3
+    ],
+    [
+     "2026-08-14",
+     225.16
+    ],
+    [
+     "2026-08-17",
+     225.01
+    ],
+    [
+     "2026-08-18",
+     219.74
+    ],
+    [
+     "2026-08-19",
+     217.56
+    ],
+    [
+     "2026-08-20",
+     216.85
+    ],
+    [
+     "2026-08-21",
+     214.72
+    ],
+    [
+     "2026-08-24",
+     208.48
+    ],
+    [
+     "2026-08-25",
+     213.05
+    ],
+    [
+     "2026-08-26",
+     209.66
+    ],
+    [
+     "2026-08-27",
+     227.98
+    ],
+    [
+     "2026-08-28",
+     217.55
+    ],
+    [
+     "2026-08-31",
+     220.78
+    ],
+    [
+     "2026-09-01",
+     217.44
+    ],
+    [
+     "2026-09-02",
+     224.41
+    ],
+    [
+     "2026-09-03",
+     228.45
+    ],
+    [
+     "2026-09-04",
+     230.36
+    ],
+    [
+     "2026-09-08",
+     225.73
+    ],
+    [
+     "2026-09-09",
+     223.67
+    ],
+    [
+     "2026-09-10",
+     218.36
+    ],
+    [
+     "2026-09-11",
+     218.29
+    ],
+    [
+     "2026-09-14",
+     210.96
+    ],
+    [
+     "2026-09-15",
+     212.17
+    ],
+    [
+     "2026-09-16",
+     213.9
+    ],
+    [
+     "2026-09-17",
+     219.34
+    ],
+    [
+     "2026-09-18",
+     222.27
+    ],
+    [
+     "2026-09-21",
+     227.38
+    ],
+    [
+     "2026-09-22",
+     228.87
+    ],
+    [
+     "2026-09-23",
+     225.51
+    ],
+    [
+     "2026-09-24",
+     224.58
+    ],
+    [
+     "2026-09-25",
+     225.07
+    ],
+    [
+     "2026-09-28",
+     228.86
+    ],
+    [
+     "2026-09-29",
+     227.21
+    ],
+    [
+     "2026-09-30",
+     228.38
+    ],
+    [
+     "2026-10-01",
+     230.86
+    ],
+    [
+     "2026-10-02",
+     233.95
+    ],
+    [
+     "2026-10-05",
+     238.9
+    ],
+    [
+     "2026-10-06",
+     239.24
+    ],
+    [
+     "2026-10-07",
+     237.47
+    ],
+    [
+     "2026-10-08",
+     230.48
+    ],
+    [
+     "2026-10-09",
+     229.28
+    ],
+    [
+     "2026-10-12",
+     226.32
+    ],
+    [
+     "2026-10-13",
+     228.52
+    ],
+    [
+     "2026-10-14",
+     221.3
+    ],
+    [
+     "2026-10-15",
+     217.23
+    ],
+    [
+     "2026-10-16",
+     214.13
+    ],
+    [
+     "2026-10-19",
+     217.09
+    ],
+    [
+     "2026-10-20",
+     216.47
+    ],
+    [
+     "2026-10-21",
+     221.97
+    ],
+    [
+     "2026-10-22",
+     212.21
+    ],
+    [
+     "2026-10-23",
+     210.96
+    ],
+    [
+     "2026-10-26",
+     216
+    ],
+    [
+     "2026-10-27",
+     217.94
+    ],
+    [
+     "2026-10-28",
+     215.38
+    ],
+    [
+     "2026-10-29",
+     213.66
+    ],
+    [
+     "2026-10-30",
+     204.64
+    ],
+    [
+     "2026-11-02",
+     202.06
+    ],
+    [
+     "2026-11-03",
+     206.69
+    ],
+    [
+     "2026-11-04",
+     200.13
+    ],
+    [
+     "2026-11-05",
+     181.6
+    ],
+    [
+     "2026-11-06",
+     186.64
+    ],
+    [
+     "2026-11-09",
+     178.67
+    ],
+    [
+     "2026-11-10",
+     168.89
+    ],
+    [
+     "2026-11-11",
+     173.73
+    ],
+    [
+     "2026-11-12",
+     166.19
+    ],
+    [
+     "2026-11-13",
+     162.85
+    ],
+    [
+     "2026-11-16",
+     156.14
+    ],
+    [
+     "2026-11-17",
+     155.46
+    ],
+    [
+     "2026-11-18",
+     150.96
+    ],
+    [
+     "2026-11-19",
+     145.98
+    ],
+    [
+     "2026-11-20",
+     125.53
+    ],
+    [
+     "2026-11-23",
+     165.05
+    ],
+    [
+     "2026-11-24",
+     155.38
+    ],
+    [
+     "2026-11-25",
+     149.3
+    ],
+    [
+     "2026-11-27",
+     150.49
+    ],
+    [
+     "2026-11-30",
+     152.55
+    ],
+    [
+     "2026-12-01",
+     156.67
+    ],
+    [
+     "2026-12-02",
+     151.72
+    ],
+    [
+     "2026-12-03",
+     150.57
+    ],
+    [
+     "2026-12-04",
+     138.81
+    ],
+    [
+     "2026-12-08",
+     129.86
+    ],
+    [
+     "2026-12-09",
+     132.82
+    ],
+    [
+     "2026-12-10",
+     125.57
+    ]
+   ]
+  },
+  "checks": {
+   "master": true,
+   "items": [
+    {
+     "check": "Case switch is 1, 2 or 3",
+     "value": 2,
+     "pass": true
+    },
+    {
+     "check": "Historical segments sum to revenue",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Balance sheet balances",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Current year = YTD + remaining quarter",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Forecast segments sum to revenue",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "WACC above g in all grid cells",
+     "value": 0.0560655918181443,
+     "pass": true
+    },
+    {
+     "check": "Terminal growth below risk-free rate",
+     "value": -0.0201,
+     "pass": true
+    },
+    {
+     "check": "Terminal growth below nominal GDP",
+     "value": -0.007,
+     "pass": true
+    },
+    {
+     "check": "Scenario engine = DCF (perpetuity)",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Scenario engine = DCF (exit)",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Bear ≤ base ≤ bull",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Grid 1 base = DCF perpetuity",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Grid 2 base = DCF exit",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Grid 3 base = DCF perpetuity",
+     "value": 0,
+     "pass": true
+    },
+    {
+     "check": "Football field: low ≤ high",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Scenario weights = 100%",
+     "value": 1,
+     "pass": true
+    },
+    {
+     "check": "Method weights = 100%",
+     "value": 1,
+     "pass": true
+    },
+    {
+     "check": "P10 < P50 < P90 (year 1)",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "Horizon dates after valuation date",
+     "value": null,
+     "pass": true
+    },
+    {
+     "check": "No errors in model sheets",
+     "value": null,
+     "pass": true
+    }
+   ]
+  },
+  "inputs": [
+   {
+    "label": "Share price",
+    "Unit": "US$",
+    "Type": "Fact",
+    "Value": 125.57,
+    "Source": 6,
+    "Note": "Close on valuation date"
+   },
+   {
+    "label": "Diluted shares",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 24186,
+    "Source": 2,
+    "Note": "Reported diluted"
+   },
+   {
+    "label": "Cash and short-term investments",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 97731,
+    "Source": 3,
+    "Note": "Latest balance sheet"
+   },
+   {
+    "label": "Total debt",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 32371,
+    "Source": 3
+   },
+   {
+    "label": "Lease liabilities",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 5777,
+    "Source": 3
+   },
+   {
+    "label": "Minority interest",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 0
+   },
+   {
+    "label": "Preferred equity",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 0
+   },
+   {
+    "label": "Non-operating assets",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 71179,
+    "Source": 3,
+    "Note": "Long-term investments"
+   },
+   {
+    "label": "Non-operating assets counted",
+    "Unit": "%",
+    "Type": "Est.",
+    "Value": 1,
+    "Note": "Haircut for illiquidity"
+   },
+   {
+    "label": "Current fiscal year end",
+    "Unit": "date",
+    "Type": "Fact",
+    "Value": 46418,
+    "Source": 4
+   },
+   {
+    "label": "Latest balance sheet date",
+    "Unit": "date",
+    "Type": "Fact",
+    "Value": 46320,
+    "Source": 3
+   },
+   {
+    "label": "Remaining-quarter revenue",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 130000,
+    "Source": 4,
+    "Note": "Guidance midpoint"
+   },
+   {
+    "label": "Remaining-quarter gross margin",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.715,
+    "Source": 4
+   },
+   {
+    "label": "Remaining-quarter opex",
+    "Unit": "M",
+    "Type": "Fact",
+    "Value": 11000,
+    "Source": 4,
+    "Note": "Incl. SBC"
+   },
+   {
+    "label": "Remaining-quarter D&A",
+    "Unit": "% rev",
+    "Type": "Est.",
+    "Value": 0.011,
+    "Source": 2
+   },
+   {
+    "label": "Remaining-quarter capex",
+    "Unit": "% rev",
+    "Type": "Est.",
+    "Value": 0.038,
+    "Source": 2
+   },
+   {
+    "label": "Remaining-quarter SBC",
+    "Unit": "% rev",
+    "Type": "Est.",
+    "Value": 0.018,
+    "Source": 2,
+    "Note": "Memo"
+   },
+   {
+    "label": "Current-year tax rate",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.17,
+    "Source": 4
+   },
+   {
+    "label": "Current-year NWC",
+    "Unit": "% rev",
+    "Type": "Est.",
+    "Value": 0.2,
+    "Source": 3
+   },
+   {
+    "label": "Risk-free rate",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.0501,
+    "Source": "10, 11",
+    "Note": "10-year Treasury"
+   },
+   {
+    "label": "Equity risk premium",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.0441,
+    "Source": 12,
+    "Note": "Implied ERP"
+   },
+   {
+    "label": "Unlevered beta (bottom-up)",
+    "Unit": "x",
+    "Type": "Est.",
+    "Value": 1.5,
+    "Source": 13,
+    "Note": "Sector"
+   },
+   {
+    "label": "Regression beta (memo)",
+    "Unit": "x",
+    "Type": "Fact",
+    "Value": 2.317,
+    "Source": 6,
+    "Note": "Not used if weight 0%"
+   },
+   {
+    "label": "Weight on regression beta",
+    "Unit": "%",
+    "Type": "Est.",
+    "Value": 0
+   },
+   {
+    "label": "Pre-tax cost of debt",
+    "Unit": "%",
+    "Type": "Est.",
+    "Value": 0.056,
+    "Source": 10
+   },
+   {
+    "label": "Marginal tax rate",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.17,
+    "Source": 4
+   },
+   {
+    "label": "Terminal growth",
+    "Unit": "%",
+    "Type": "Est.",
+    "Value": 0.03,
+    "Source": 16,
+    "Note": "Below rf and nominal GDP"
+   },
+   {
+    "label": "Long-run nominal GDP growth",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.037,
+    "Source": 16
+   },
+   {
+    "label": "Exit multiple: bear",
+    "Unit": "x",
+    "Type": "Est.",
+    "Value": 9,
+    "Source": 9,
+    "Note": "EV / final-year EBITDA"
+   },
+   {
+    "label": "Exit multiple: base",
+    "Unit": "x",
+    "Type": "Est.",
+    "Value": 11
+   },
+   {
+    "label": "Exit multiple: bull",
+    "Unit": "x",
+    "Type": "Est.",
+    "Value": 13
+   },
+   {
+    "label": "Mid-year switch (1 on, 0 off)",
+    "Unit": "#",
+    "Type": "Est.",
+    "Value": 1
+   },
+   {
+    "label": "Comps n.m. above",
+    "Unit": "x",
+    "Type": "Est.",
+    "Value": 100,
+    "Note": "Excludes distorted multiples"
+   },
+   {
+    "label": "Price marker width",
+    "Unit": "US$",
+    "Type": "Est.",
+    "Value": 2,
+    "Note": "Display only"
+   },
+   {
+    "label": "WACC step",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.01
+   },
+   {
+    "label": "Terminal growth step",
+    "Unit": "%",
+    "Type": "Fact",
+    "Value": 0.005
+   },
+   {
+    "label": "Exit multiple step",
+    "Unit": "x",
+    "Type": "Fact",
+    "Value": 2
+   },
+   {
+    "label": "Segment 1 growth step",
+    "Unit": "p.p.",
+    "Type": "Fact",
+    "Value": 0.025
+   },
+   {
+    "label": "Gross margin step",
+    "Unit": "p.p.",
+    "Type": "Fact",
+    "Value": 0.02
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "NVIDIA Form 10-K FY2022–FY2026",
+    "publisher": "SEC EDGAR via Bigdata.com",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 2,
+    "title": "NVIDIA quarterly results Q1 FY2026–Q3 FY2027",
+    "publisher": "SEC EDGAR via Bigdata.com",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 3,
+    "title": "NVIDIA 10-Q Q3 FY2027 (filed 9-Dec-2026; material weakness; Huang resignation)",
+    "publisher": "Bigdata.com",
+    "url": "https://app.bigdata.com/documents/4B576203FCE89FBF408835033A4B4D5C",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 4,
+    "title": "Q3 FY2027 earnings call, 17-Nov-2026 (Q4 guidance)",
+    "publisher": "Bigdata.com (Quartr)",
+    "url": "https://app.bigdata.com/documents/FDC8234EDEA428C995BAF854A9D855FD",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 5,
+    "title": "Q3 FY2027 results report (Data Center $107.6bn)",
+    "publisher": "Bigdata.com (Quartr)",
+    "url": "https://app.bigdata.com/documents/FCCD7FE141EAB1E152E4F89CD4EFBC5D",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 6,
+    "title": "Price, market cap, beta, TTM multiples (10-Dec-2026)",
+    "publisher": "Bigdata.com (FMP)",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 7,
+    "title": "Analyst ratings and price targets",
+    "publisher": "Bigdata.com (FMP)",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 8,
+    "title": "Consensus estimates FY2028–FY2029; peer NTM",
+    "publisher": "Bigdata.com (FMP)",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 9,
+    "title": "Peer market data, TTM multiples, returns",
+    "publisher": "Bigdata.com (FMP)",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 10,
+    "title": "Treasury yield snapshot: 10-year 5.01%",
+    "publisher": "Advisor Perspectives",
+    "url": "https://www.advisorperspectives.com/dshort/updates/Treasury-Yield-Snapshot.php",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 11,
+    "title": "10-year auction 4.977% (8-Dec-2026)",
+    "publisher": "Morningstar / Dow Jones",
+    "url": "https://www.morningstar.com/news/dow-jones/202612086572/us-10-year-treasury-auction-shows-strong-demand",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 12,
+    "title": "Implied ERP 4.41% (1-Nov-2026)",
+    "publisher": "Kagels Trading (Damodaran)",
+    "url": "https://kagels-trading.com/blog/aswath-damodaran/",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 13,
+    "title": "Betas by sector: semiconductors unlevered 1.50",
+    "publisher": "A. Damodaran, NYU Stern",
+    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 14,
+    "title": "Hyperscaler AI capex tracker 2026 (~$730bn)",
+    "publisher": "Yield Theory",
+    "url": "https://www.yieldtheory.app/research/hyperscaler-ai-capex-tracker-2026",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 15,
+    "title": "Hyperscaler capex 2027 forecast",
+    "publisher": "Yield Theory",
+    "url": "https://www.yieldtheory.app/research/hyperscaler-capex-2027-forecast",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 16,
+    "title": "CBO Long-Term Budget Outlook 2025: nominal GDP 3.7%",
+    "publisher": "Congressional Budget Office",
+    "url": "https://www.cbo.gov/system/files/2025-03/61187-Long-Term-Outlook-2025.pdf",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 17,
+    "title": "Daily closes NVDA, SPY, QQQ",
+    "publisher": "Bigdata.com",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 18,
+    "title": "Short interest (ORTEX, 10-Dec-2026)",
+    "publisher": "Bigdata.com (ORTEX)",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 19,
+    "title": "Top institutional holders",
+    "publisher": "Bigdata.com",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 20,
+    "title": "Huang reinstated 23-Nov-2026",
+    "publisher": "Bigdata.com (Benzinga)",
+    "url": "https://app.bigdata.com/documents/56F9289DEB75B851132863B6FCDED434",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 21,
+    "title": "Huang $1 salary, forfeits $189m unvested",
+    "publisher": "Bigdata.com (Alliance News)",
+    "url": "https://app.bigdata.com/documents/B9A461EDC9B10690FA0F2361426F18FD",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 22,
+    "title": "Congress: hearing 11-Dec, Lutnick 17-Dec, chip bills",
+    "publisher": "Bigdata.com (CNBC)",
+    "url": "https://app.bigdata.com/documents/A350664FCB0CA23B4E19FBC2A6571D43",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 23,
+    "title": "Delaware shareholder lawsuit",
+    "publisher": "Bigdata.com (Finwire)",
+    "url": "https://app.bigdata.com/documents/7C1AE1C212463847565FC0CB08CCC6BE",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 24,
+    "title": "Possible export-control penalties, investor suits",
+    "publisher": "Bigdata.com (Alliance News)",
+    "url": "https://app.bigdata.com/documents/B316CE0212BEA730AE187943D70377AB",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 25,
+    "title": "Event calendar: Q4 FY2027 earnings 24-Feb-2027",
+    "publisher": "Bigdata.com",
+    "url": "https://bigdata.com",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 26,
+    "title": "Shares plunge as CEO resigns (12-Nov-2026)",
+    "publisher": "Bigdata.com (news)",
+    "url": "https://app.bigdata.com/documents/55156A6812F65DE58A61922E4A2212B2",
+    "accessed": "2026-12-14",
+    "verify": ""
+   },
+   {
+    "n": 27,
+    "title": "Plunge of 14% on 20-Nov-2026",
+    "publisher": "Bigdata.com (news)",
+    "url": "https://app.bigdata.com/documents/607A2007E30ED4228A70F9D3AE4F62CF",
+    "accessed": "2026-12-14",
+    "verify": ""
+   }
+  ]
+ }
+}

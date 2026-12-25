@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Research palette (from CLAUDE.md design rule): ink navy, warm off-white, one brass/claret accent. */
+@theme {
+  --color-ink: #14284b;
+  --color-ivory: #faf7f0;
+  --color-claret: #8c2a1f;
+  --color-rule: #d9d2c3;
+}
+body { background: var(--color-ivory); color: var(--color-ink); }
