@@ -58,7 +58,9 @@ export async function getPrices(ticker: string, days = 400, provider: Provider =
       console.warn(`[prices] ${(e as Error).message}; using fallback`);
     }
   }
-  const snap = snapshot(ticker);
-  if (snap?.bars?.length) return snap;
-  return fromModel(ticker);
+  const fallback = snapshot(ticker) ?? fromModel(ticker);
+  if (!fallback?.bars?.length) return fallback && null;
+  // keep only the requested window, counted back from the series' own last date
+  const from = isoDaysAgo(days, new Date(fallback.as_of + "T00:00:00Z"));
+  return { ...fallback, bars: fallback.bars.filter((b) => b.date >= from) };
 }

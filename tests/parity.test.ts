@@ -5,6 +5,7 @@
 // 3. Prove the check bites: nudge one number and the comparison must catch it.
 import { describe, it, expect } from "vitest";
 import { join } from "node:path";
+import { readFileSync } from "node:fs";
 import { extract } from "../lib/extract";
 import { Workbook } from "../lib/xlsx";
 import { ROOT, loadCoverage, loadCompany } from "../lib/coverage";
@@ -58,4 +59,9 @@ it("the comparison catches a changed number", () => {
   const tampered = structuredClone(json.model!);
   (tampered.summary.tiles[0] as { value: number }).value += 0.01;
   expect(diff(tampered, extract(join(ROOT, c.file))).length).toBe(1);
+});
+
+it("tear-sheet PDFs were made from the current model versions (else run npm run tearsheets)", () => {
+  const ts = JSON.parse(readFileSync(join(ROOT, "data/tearsheets.json"), "utf8")) as Record<string, { model_sha256: string }>;
+  for (const c of covered.filter((x) => x.status === "published")) expect(ts[c.ticker]?.model_sha256, c.ticker).toBe(loadCompany(c.ticker)!.model_sha256);
 });

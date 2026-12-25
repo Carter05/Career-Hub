@@ -11,6 +11,7 @@ import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 PRIVATE_MARKERS = ["career hq", "hq-password", "vault.json", "applications.json", "contacts.json", "private/", "wins.json"]
+NEXT_ROUTES = {"/", "/credit/", "/method/", "/research/"}
 PLACEHOLDERS = re.compile(r"\b(TODO|TBD|FIXME|lorem ipsum)\b", re.I)
 REQUIRED_PAGES = ["index.html", "about/index.html", "experience/index.html", "memos/index.html", "models/index.html",
                   "projects/index.html", "notes/index.html", "resume/index.html", "contact/index.html"]
@@ -39,6 +40,8 @@ for p in pages:
         if mk in low:
             problems.append(f"{rel}: mentions private material ('{mk}')")
     for href in re.findall(r'(?:href|src)="(/[^"#?]*)', h):
+        if href in NEXT_ROUTES:  # pages served by the Alton Capital (Next.js) app, not by site/
+            continue
         target = os.path.join(SITE, href.lstrip("/"))
         if href.endswith("/"):
             target = os.path.join(target, "index.html")

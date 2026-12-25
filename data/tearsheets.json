@@ -1,0 +1,18 @@
+{
+ "NVDA": {
+  "file": "NVDA.pdf",
+  "model_sha256": "8bc4e3b5df91f7cdafbafb27ac5db91f248dab9f7f382f46fa28043484e7cb50"
+ },
+ "UBER": {
+  "file": "UBER.pdf",
+  "model_sha256": "e5552a2869de33e5dc2ae20c8937faf67a1ac66aaaafcd214fd225c333c5fef3"
+ },
+ "SPCX": {
+  "file": "SPCX.pdf",
+  "model_sha256": "dc8e084e1b04dffac0d42d6017b170040cab1b53850782559c822dca8ad20dde"
+ },
+ "UCY": {
+  "file": "UCY.pdf",
+  "model_sha256": "f8f1690ca358c17bf41a14c8dadfe9785e92b763065adef5a23cc55ea2562416"
+ }
+}

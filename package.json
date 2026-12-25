@@ -4,7 +4,7 @@
   "description": "Alton Capital: Research (public company analysis) and Terminal (personal dashboard).",
   "scripts": {
     "dev": "next dev",
-    "build": "npm run check-models && next build",
+    "build": "npm run check-models && node scripts/prepare_public.mjs && next build",
     "start": "next start",
     "export-models": "tsx scripts/export_models.ts",
     "check-models": "tsx scripts/export_models.ts --check",
@@ -12,7 +12,9 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "legacy:build": "python3 scripts/build_site.py && python3 scripts/site_check.py",
-    "legacy:verify": "python3 scripts/verify.py"
+    "legacy:verify": "python3 scripts/verify.py",
+    "predev": "node scripts/prepare_public.mjs",
+    "tearsheets": "node scripts/tearsheets.cjs"
   },
   "devDependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.3.0",

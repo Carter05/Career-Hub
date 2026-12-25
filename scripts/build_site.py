@@ -60,7 +60,8 @@ def year_label(y, t):
 
 
 # ---------------------------------------------------------------- layout
-NAV = [("Credit Memos", "/memos/"), ("Models", "/models/"), ("Projects", "/projects/"), ("Market Notes", "/notes/"),
+# Alton Capital: these legacy pages are served inside the Next.js site, so the menu matches the new one.
+NAV = [("Research", "/"), ("Credit", "/credit/"), ("Market Notes", "/notes/"),
        ("Experience", "/experience/"), ("About", "/about/"), ("Resume", "/resume/"), ("Contact", "/contact/")]
 
 

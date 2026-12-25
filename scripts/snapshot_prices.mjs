@@ -8,8 +8,8 @@ const tickers = JSON.parse(readFileSync("data/coverage.json", "utf8")).companies
   .filter((c) => c.kind === "public" && c.status !== "idea").map((c) => c.ticker);
 mkdirSync("data/prices", { recursive: true });
 
-const res = await fetch(`${site}/api/prices?tickers=${tickers.join(",")}&days=400`);
-if (!res.ok) { console.error(`✗ ${site}/api/prices: HTTP ${res.status}`); process.exit(1); }
+const res = await fetch(`${site}/api/prices/?tickers=${tickers.join(",")}&days=400`);
+if (!res.ok) { console.error(`✗ ${site}/api/prices/: HTTP ${res.status}`); process.exit(1); }
 const { series } = await res.json();
 let saved = 0;
 for (const s of series) {

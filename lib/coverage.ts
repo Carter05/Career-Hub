@@ -5,7 +5,7 @@ import type { Model } from "./extract";
 
 export const ROOT = process.cwd(); // npm scripts, tests, Next.js and Vercel all run from the repo root
 export type Status = "idea" | "researching" | "modelled" | "published";
-export type CoverageEntry = { ticker: string; name: string; kind: "public" | "private"; status: Status; file: string; drive_id?: string; themes?: string[]; credit_memo?: string };
+export type CoverageEntry = { ticker: string; name: string; kind: "public" | "private"; status: Status; file: string; drive_id?: string; themes?: string[]; credit_memo?: string; deck?: string; tagline?: string };
 
 /** Hand-written parts of a company page. Numbers never go here: they come from the model (see CLAUDE.md). */
 export type Narrative = {
@@ -36,3 +36,11 @@ export function loadCompany(ticker: string): CompanyFile | null {
   return existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : null;
 }
 export const saveCompany = (c: CompanyFile) => writeFileSync(companyPath(c.ticker), JSON.stringify(c, null, 1) + "\n");
+
+/** Path of the company's tear-sheet PDF if one exists for exactly this model version (else null: use the print page). */
+export function tearsheetPdf(c: CompanyFile): string | null {
+  const p = join(ROOT, "data/tearsheets.json");
+  if (!existsSync(p)) return null;
+  const m = (JSON.parse(readFileSync(p, "utf8")) as Record<string, { file: string; model_sha256: string }>)[c.ticker];
+  return m && m.model_sha256 === c.model_sha256 && existsSync(join(ROOT, "models/research/tearsheets", m.file)) ? `/downloads/tearsheets/${m.file}` : null;
+}

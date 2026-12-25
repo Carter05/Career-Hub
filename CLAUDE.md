@@ -80,3 +80,5 @@ Companion private repo: `career-tools`.
   Open: LinkedIn URL still empty in src/config.json; resume experience has no start date (owner to supply).
 - [x] Alton Capital Phase 1 (branch `alton-capital`, 2026-12-25): data foundation. `npm run export-models`, `npm run check-models`
   (runs in `npm run build`), `npm run add-company`, `npm test` (22 pass). Details and next steps: PROGRESS.md.
+- [x] Alton Capital Phase 2 (branch `alton-capital`): Research site. `npm run dev` / `npm run build` (check-models → prepare_public → next build);
+  `npm run tearsheets -- <url>` after any model change. 32 tests pass. Details: PROGRESS.md.

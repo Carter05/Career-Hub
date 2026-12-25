@@ -48,6 +48,21 @@ const pairs = (s: Sheet, start: number) => {
   for (let r = start; r <= s.maxRow; r++) { const l = str(s.at("B", r)); if (!l) break; out.push({ label: l, unit: str(s.at("C", r)), value: s.at("D", r) }); }
   return out;
 };
+/** First row whose column C says "Unit" (the period header of Forecast-style sheets). */
+const unitHeader = (s: Sheet) => { for (let r = 1; r <= s.maxRow; r++) if (str(s.at("C", r)) === "Unit") return r; throw new Error(`${s.name}: no Unit header`); };
+/** Forecast = the selected case, then one block per scenario headed "Bear case · <definition>" etc. */
+function splitCases(caseShown: string, rows: Row[]) {
+  const cases: Record<string, { definition: string; rows: Row[] }> = {};
+  const selected: Row[] = [];
+  let cur: Row[] = selected;
+  for (const r of rows) {
+    const m = r.section && /^(Bear|Base|Bull) case · (.*)$/.exec(r.label);
+    if (m) { cases[m[1]] = { definition: m[2], rows: [] }; cur = cases[m[1]].rows; continue; }
+    cur.push(r);
+  }
+  const periods = Object.keys(rows.find((r) => !r.section && r.label === "Total revenue") ?? {}).filter((k) => k !== "label" && k !== "Unit");
+  return { case_shown: caseShown, periods, selected, cases };
+}
 const kv = (s: Sheet, label: string, col = "C", labelCol = "B") => s.at(col, s.findRow(label, labelCol));
 
 /** Five headline tiles (row of titles, values, notes) used on Cover and Summary of both layouts. */
@@ -76,7 +91,7 @@ function sensitivities(s: Sheet) {
   return grids;
 }
 
-function inputs(s: Sheet) {
+function inputs(s: Sheet): Row[] {
   return table(s, s.findRow("Input"), { untilEnd: true })
     .filter((r) => r.Type === "Fact" || r.Type === "Est.")
     .map((r) => ({ ...r, ...(r.Source != null ? { Source: Number(r.Source) || r.Source } : {}) }));
@@ -129,10 +144,12 @@ export function extractPublic(wb: Workbook) {
     takeaways: [1, 2, 3].map((n) => str(kv(I, `Takeaway ${n}`, "E"))).filter(Boolean),
     summary: { tiles: tiles(S, "Value today (base DCF)"), key_figures: table(S, S.findRow("Key figures"), { lastCol: "J" }),
       valuation: table(S, S.findRow("Valuation"), { lastCol: "F" }), master_check: kv(S, "Master check", "E") === true },
+    historicals: table(wb.sheet("Historicals"), wb.sheet("Historicals").findRow("Line item"), { untilEnd: true, lastCol: "P" }),
+    forecast: splitCases(str(wb.sheet("Forecast").get("E3")), table(wb.sheet("Forecast"), unitHeader(wb.sheet("Forecast")), { untilEnd: true })),
     wacc: table(wb.sheet("WACC"), wb.sheet("WACC").findRow("Component")),
     dcf: {
       case_shown: str(kv(D, "Case shown", "D")),
-      stub: table(D, findStarts(D, "Stub period")),
+      stub: pairs(D, findStarts(D, "Stub period") + 1),
       flows: table(D, flowsHeader),
       terms: pairs(D, flowsEnd + 1),
       bridge: table(D, D.findRow("Equity bridge"), { lastCol: "E" }),
@@ -153,7 +170,7 @@ export function extractPublic(wb: Workbook) {
       volatility: kv(P, "Annualised volatility", "D"),
       path: table(P, P.findRow("Scenario"), { lastCol: "H" }),
       output: table(P, P.findRow("Horizon / method"), { lastCol: "I" }),
-      chart: table(P, P.findRow("Date"), { lastCol: "H" }).map((r) => ({ ...r, label: excelDate(Number(r.label)) ?? r.label })),
+      chart: table(P, P.findRow("Date"), { lastCol: "H" }).map((r): Row => ({ ...r, label: excelDate(Number(r.label)) ?? r.label })),
     },
     stock: {
       stats: Object.fromEntries(["Current price", "52-week high (close)", "52-week low (close)", "Position in 52-week range", "Volatility (annualised, 12M)",
