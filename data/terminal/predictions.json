@@ -1,0 +1,38 @@
+{
+ "_about": "Append-only log written by `npm run log-predictions`. Never edit past entries.",
+ "predictions": [
+  {
+   "id": "NVDA-2026-12-10",
+   "ticker": "NVDA",
+   "made_on": "2026-12-10",
+   "price": 125.57,
+   "fair_value": 187.504603563484,
+   "target_12m": 199.480595514363,
+   "p_above_fv_12m": 0.22199999999999998,
+   "matures_on": "2027-12-10",
+   "model_sha256": "8bc4e3b5df91f7cdafbafb27ac5db91f248dab9f7f382f46fa28043484e7cb50"
+  },
+  {
+   "id": "UBER-2026-12-10",
+   "ticker": "UBER",
+   "made_on": "2026-12-10",
+   "price": 60.55,
+   "fair_value": 113.405323155241,
+   "target_12m": 96.9118426637095,
+   "p_above_fv_12m": 0.043200000000000016,
+   "matures_on": "2027-12-10",
+   "model_sha256": "e5552a2869de33e5dc2ae20c8937faf67a1ac66aaaafcd214fd225c333c5fef3"
+  },
+  {
+   "id": "SPCX-2026-12-10",
+   "ticker": "SPCX",
+   "made_on": "2026-12-10",
+   "price": 139.22,
+   "fair_value": 245.733570681109,
+   "target_12m": 260.812141139504,
+   "p_above_fv_12m": 0.1642,
+   "matures_on": "2027-12-10",
+   "model_sha256": "dc8e084e1b04dffac0d42d6017b170040cab1b53850782559c822dca8ad20dde"
+  }
+ ]
+}

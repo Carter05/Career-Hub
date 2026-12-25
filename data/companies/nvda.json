@@ -5,7 +5,7 @@
  "as_of": "2026-12-10",
  "model_file": "models/research/NVIDIA_Valuation.xlsx",
  "model_sha256": "8bc4e3b5df91f7cdafbafb27ac5db91f248dab9f7f382f46fa28043484e7cb50",
- "exported_at": "2026-12-25T03:18:07.591Z",
+ "exported_at": "2026-12-25T06:54:26.317Z",
  "narrative": {
   "overview": [],
   "thesis": [],
@@ -3521,6 +3521,18 @@
     }
    ],
    "volatility": 0.51832702375245,
+   "cost_of_equity": 0.116939651638047,
+   "dividend_per_share": 0.04,
+   "scenario_weights": {
+    "Bear": 0.25,
+    "Base": 0.5,
+    "Bull": 0.25
+   },
+   "method_weights": {
+    "multiple": 0.4,
+    "dcf_roll": 0.4,
+    "statistical": 0.2
+   },
    "path": [
     {
      "label": "Today",

@@ -1,0 +1,46 @@
+{
+  "_about": "Facts for the Terminal globe. Every item names its filing. Coordinates are the city's approximate centre (for drawing only). Edit by hand; keep a source on every entry.",
+  "as_of": "2026-12-25",
+  "sources": {
+    "nvda10k": { "title": "NVIDIA Corp. Form 10-K, fiscal year ended 25 Jan 2026", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm", "filed": "2026-02-25" },
+    "uber10k": { "title": "Uber Technologies, Inc. Form 10-K, year ended 31 Dec 2025", "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm", "filed": "2026-02-13" },
+    "spcx424": { "title": "Space Exploration Technologies Corp. prospectus (424B4)", "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm", "filed": "2026-06-12" }
+  },
+  "hq": [
+    { "ticker": "NVDA", "label": "NVIDIA · Santa Clara, CA", "lat": 37.354, "lng": -121.955, "source": "nvda10k" },
+    { "ticker": "UBER", "label": "Uber · San Francisco, CA", "lat": 37.768, "lng": -122.389, "source": "uber10k" },
+    { "ticker": "SPCX", "label": "SpaceX · Starbase, TX", "lat": 25.997, "lng": -97.157, "source": "spcx424" }
+  ],
+  "not_plotted": [
+    { "ticker": "UCY", "reason": "Private company; location not taken from a filing, so it is not plotted." }
+  ],
+  "revenue_by_region": [
+    { "ticker": "NVDA", "period": "FY2026 (to 25 Jan 2026)", "unit": "US$ millions", "basis": "Customer headquarters location (the end customer may be elsewhere)", "source": "nvda10k",
+      "regions": [
+        { "name": "United States", "value": 149617, "lat": 39.8, "lng": -98.6 },
+        { "name": "Taiwan", "value": 42345, "lat": 23.7, "lng": 121.0 },
+        { "name": "China (incl. Hong Kong)", "value": 19677, "lat": 35.0, "lng": 104.0 },
+        { "name": "Other", "value": 4299, "lat": null, "lng": null }
+      ], "total": 215938 },
+    { "ticker": "UBER", "period": "FY2025", "unit": "US$ millions", "basis": "Where the trip or shipment was completed or meal delivered", "source": "uber10k",
+      "regions": [
+        { "name": "US & Canada", "value": 26469, "lat": 42.0, "lng": -95.0 },
+        { "name": "Latin America", "value": 3327, "lat": -12.0, "lng": -60.0 },
+        { "name": "Europe, Middle East & Africa", "value": 16364, "lat": 48.0, "lng": 10.0 },
+        { "name": "Asia Pacific", "value": 5857, "lat": -25.0, "lng": 134.0 }
+      ], "total": 52017 },
+    { "ticker": "SPCX", "status": "Not verified", "note": "Regional revenue split not yet taken from the prospectus." }
+  ],
+  "supply_chain": [
+    { "from": "NVDA", "to": "TSMC", "role": "Foundry (wafers)", "lat": 24.80, "lng": 120.97, "place": "Hsinchu, Taiwan", "source": "nvda10k" },
+    { "from": "NVDA", "to": "Samsung", "role": "Foundry and memory", "lat": 37.26, "lng": 127.03, "place": "Suwon, South Korea", "source": "nvda10k" },
+    { "from": "NVDA", "to": "SK Hynix", "role": "Memory", "lat": 37.27, "lng": 127.44, "place": "Icheon, South Korea", "source": "nvda10k" },
+    { "from": "NVDA", "to": "Micron", "role": "Memory", "lat": 43.62, "lng": -116.20, "place": "Boise, ID", "source": "nvda10k" },
+    { "from": "NVDA", "to": "Hon Hai (Foxconn)", "role": "Assembly and test", "lat": 25.01, "lng": 121.47, "place": "New Taipei, Taiwan", "source": "nvda10k" },
+    { "from": "NVDA", "to": "Wistron", "role": "Assembly and test", "lat": 25.03, "lng": 121.56, "place": "Taipei, Taiwan", "source": "nvda10k" },
+    { "from": "NVDA", "to": "Fabrinet", "role": "Assembly and test", "lat": 14.02, "lng": 100.53, "place": "Pathum Thani, Thailand", "source": "nvda10k" }
+  ],
+  "quote": {
+    "nvda10k": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers. We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung. ... contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet"
+  }
+}

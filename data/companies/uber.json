@@ -5,7 +5,7 @@
  "as_of": "2026-12-10",
  "model_file": "models/research/Uber_Valuation.xlsx",
  "model_sha256": "e5552a2869de33e5dc2ae20c8937faf67a1ac66aaaafcd214fd225c333c5fef3",
- "exported_at": "2026-12-25T03:18:07.854Z",
+ "exported_at": "2026-12-25T06:54:26.502Z",
  "narrative": {
   "overview": [],
   "thesis": [],
@@ -4121,6 +4121,18 @@
     }
    ],
    "volatility": 0.343125261245129,
+   "cost_of_equity": 0.1070772,
+   "dividend_per_share": 0,
+   "scenario_weights": {
+    "Bear": 0.25,
+    "Base": 0.5,
+    "Bull": 0.25
+   },
+   "method_weights": {
+    "multiple": 0.4,
+    "dcf_roll": 0.4,
+    "statistical": 0.2
+   },
    "path": [
     {
      "label": "Today",

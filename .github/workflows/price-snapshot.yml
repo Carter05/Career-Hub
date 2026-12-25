@@ -1,6 +1,6 @@
 # Nightly price snapshot: a fallback in case the live price provider is down or over its free limit.
 # It calls this site's own /api/prices route, so no API key is needed here (the key lives only in Vercel).
-name: Price snapshot
+name: Price and macro snapshot
 on:
   schedule:
     - cron: "40 23 * * 1-5"   # 23:40 UTC on weekdays = after the US close
@@ -17,9 +17,11 @@ jobs:
           node-version: 22
       - name: Save closes from the live site
         run: node scripts/snapshot_prices.mjs "${{ vars.SITE_URL || 'https://carter-alton-portfolio.vercel.app' }}"
+      - name: Save the macro strip (Bank of Canada, FRED, Stooq; no keys)
+        run: node scripts/snapshot_macro.mjs
       - name: Commit if changed
         run: |
           git config user.name "price-snapshot[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prices
+          git add data/prices data/terminal/macro.json
           git diff --cached --quiet || (git commit -m "Nightly price snapshot $(date -u +%F)" && git push)

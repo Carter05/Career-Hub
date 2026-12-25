@@ -168,6 +168,10 @@ export function extractPublic(wb: Workbook) {
     price_projection: {
       horizons: table(P, priceHeader, { firstCol: "C", lastCol: "H" }),
       volatility: kv(P, "Annualised volatility", "D"),
+      cost_of_equity: kv(P, "Cost of equity", "D"),
+      dividend_per_share: kv(P, "Dividend per share", "D"),
+      scenario_weights: { Bear: kv(I, "Scenario weight: bear", "E"), Base: kv(I, "Scenario weight: base", "E"), Bull: kv(I, "Scenario weight: bull", "E") },
+      method_weights: { multiple: kv(I, "Method weight: multiple", "E"), dcf_roll: kv(I, "Method weight: DCF roll", "E"), statistical: kv(I, "Method weight: statistical", "E") },
       path: table(P, P.findRow("Scenario"), { lastCol: "H" }),
       output: table(P, P.findRow("Horizon / method"), { lastCol: "I" }),
       chart: table(P, P.findRow("Date"), { lastCol: "H" }).map((r): Row => ({ ...r, label: excelDate(Number(r.label)) ?? r.label })),
