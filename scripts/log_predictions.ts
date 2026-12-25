@@ -19,11 +19,12 @@ for (const e of loadCoverage().companies) {
   if (!c || !isPublic(c)) continue;
   if (log.predictions.some((p) => p.ticker === c.ticker && p.model_sha256 === c.model_sha256)) continue;
   const t = buildPublic(c, e);
-  const id = `${c.ticker}-${c.as_of}`;
+  const asOf = c.as_of ?? "";
+  const id = `${c.ticker}-${asOf}`;
   if (log.predictions.some((p) => p.id === id)) { console.log(`- ${id}: already logged for this date (model changed same day); skipped`); continue; }
-  log.predictions.push({ id, ticker: c.ticker, made_on: c.as_of, price: t.price, fair_value: t.fair.base, target_12m: t.target,
-    p_above_fv_12m: t.mc.pAboveFairValue12m, matures_on: maturity(c.as_of), model_sha256: c.model_sha256 });
-  console.log(`✓ ${id}: price ${t.price}, target ${t.target.toFixed(2)}, matures ${maturity(c.as_of)}`);
+  log.predictions.push({ id, ticker: c.ticker, made_on: asOf, price: t.price, fair_value: t.fair.base, target_12m: t.target,
+    p_above_fv_12m: t.mc.pAboveFairValue12m, matures_on: maturity(asOf), model_sha256: c.model_sha256 ?? "" });
+  console.log(`✓ ${id}: price ${t.price}, target ${t.target.toFixed(2)}, matures ${maturity(asOf)}`);
   added++;
 }
 writeFileSync(file, JSON.stringify(log, null, 1) + "\n");

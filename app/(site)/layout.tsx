@@ -9,6 +9,7 @@ const NAV = [
   { href: "/resume/", label: "Resume" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },
+  { href: "/terminal/", label: "Terminal" },
 ];
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {

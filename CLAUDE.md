@@ -34,8 +34,8 @@ Companion private repo: `career-tools`.
   Words go in the JSON `narrative` section. Computed extras (e.g. reverse DCF) are labelled "computed, not in the model".
 
 ## Layout
-- Alton Capital (branch `alton-capital`, Next.js): `app/` pages + `app/api/prices`; `lib/` (xlsx reader, extractor, coverage, prices, brand);
-  `data/coverage.json` + `data/companies/*.json`; `models/research/` (valuation workbooks + templates); `tests/` (vitest); PROGRESS.md.
+- Alton Capital (branch `alton-capital`, Next.js): `app/(site)/` Research pages, `app/terminal/` Terminal, `app/api/prices`; `lib/` (xlsx reader, extractor, coverage, prices, brand);
+  `data/coverage.json` + `data/companies/*.json` + `data/terminal/` (geo, macro, predictions); `models/research/` (valuation workbooks + templates); `tests/` (vitest); PROGRESS.md.
 - Old static site (still what main serves): `npm run legacy:build`.
 - `data/` raw figures per company (JSON) with a source URL on every figure.
 - `scripts/` Python that fetches filings, recalculates every ratio, and builds the HTML.
@@ -82,3 +82,5 @@ Companion private repo: `career-tools`.
   (runs in `npm run build`), `npm run add-company`, `npm test` (22 pass). Details and next steps: PROGRESS.md.
 - [x] Alton Capital Phase 2 (branch `alton-capital`): Research site. `npm run dev` / `npm run build` (check-models → prepare_public → next build);
   `npm run tearsheets -- <url>` after any model change. 32 tests pass. Details: PROGRESS.md.
+- [x] Alton Capital Phase 3 (branch `alton-capital`): Terminal at /terminal/ (noindex). After `npm run export-models`, also run
+  `npm run log-predictions` (and `npm run tearsheets -- <url>`). 42 tests pass. Details: PROGRESS.md.

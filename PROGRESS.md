@@ -38,7 +38,28 @@ Excel model (`models/research/*.xlsx`, copied from Drive folder "Valuation Workb
 - [ ] OWNER (optional): write `narrative` (overview, 3-bullet thesis, change_my_mind) in data/companies/<ticker>.json; until then the page uses the
       model's own takeaways and bull/bear thesis. No numbers in narrative.
 
-## Phase 3: Terminal / Phase 4: polish: see the original brief in CLAUDE.md "Alton Capital rules".
+## Phase 3: Terminal (DONE, 2026-12-25) at /terminal/ (public, noindex; robots.txt disallows it)
+- [x] Dark shell (app/terminal/layout.tsx), Ctrl/Cmd+K command palette, shortcuts (1–8 tabs, j/k + Enter in watchlist, g r, ?, /, Esc), live Toronto clock
+- [x] Overview: ticker tape, watchlist (sparklines, 1D/1M/YTD, fair-value gauge, upside; refreshes from /api/prices/ when Tiingo is live),
+      fair-value heatmap, next events with countdowns, weekly market summary (approved notes only), model status
+- [x] Company view /terminal/<t>/: lightweight-charts main chart with switchable overlays (DCF bear/base/bull, analyst band, 52-week range,
+      Monte Carlo cone 5/25/50/75/95 over 1–24 months), forecast panel labelled "model output" (each row tagged model or computed), MC table, catalysts.
+      UCY (private): equity value only, no chart.
+- [x] Monte Carlo: lib/montecarlo.ts, 10,000 antithetic paths, seed = hash(ticker|model date), drift = cost of equity − dividend yield,
+      vol = model 12M vol (same as workbook method 3). Tests: reproducible, ordered, matches closed form.
+- [x] Prediction log + scorecard: `npm run log-predictions` after each export (append-only data/terminal/predictions.json); hit rate, average error,
+      calibration. Test fails if a current model has no logged call. First calls mature 2027-12-10.
+- [x] Globe (globe.gl): HQs, revenue by region (NVDA, UBER 10-Ks), NVIDIA supply-chain arcs (10-K names TSMC, Samsung, SK Hynix, Micron, Hon Hai,
+      Wistron, Fabrinet). Data + links: data/terminal/geo.json. SPCX regional split: Not verified (not plotted). UCY: not plotted.
+- [x] Constellation (3d-force-graph): companies ↔ themes (coverage.json) ↔ suppliers; click opens the company.
+- [x] Calendar (earnings countdowns from model catalysts), Pipeline board (coverage.json status), Positions (localStorage only; export/import file),
+      Options tab "coming soon" with lib/options.ts hook.
+- [x] Macro strip: scripts/snapshot_macro.mjs (Bank of Canada Valet: CAD/USD, Canada 10y, BoC rate; FRED: S&P 500, US 10y; Stooq: TSX), run by
+      the weekday GitHub Action. FRED/Stooq not reachable from the build container, so they show "n/a" until the Action's first run.
+- [x] Exporter now also exports price_projection.cost_of_equity, dividend_per_share, scenario_weights, method_weights.
+- Next: Phase 4 (mobile polish, Lighthouse ≥ 90 on Research, tests, click-through, README guide).
+
+## Phase 4: polish: see the brief in CLAUDE.md "Alton Capital rules".
 
 ## Open questions for the owner
 - Cover of NVIDIA model says "Author holds NVIDIA shares". This is a disclosure line, not a position size; kept as written. Remove it from the workbook if you'd rather not publish it.

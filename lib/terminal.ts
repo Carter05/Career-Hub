@@ -35,6 +35,7 @@ function changeOver(bars: Bar[], days: number) {
 }
 
 export function buildPublic(c: PublicCompany, cov: CoverageEntry): TerminalCompany {
+  const asOf = c.as_of ?? "";
   const m = c.model, h = headline(c), pp = m.price_projection as typeof m.price_projection & {
     cost_of_equity: number; dividend_per_share: number; scenario_weights: { Bear: number; Base: number; Bull: number } };
   const bars = barsOf(c);
@@ -44,7 +45,7 @@ export function buildPublic(c: PublicCompany, cov: CoverageEntry): TerminalCompa
   const w = pp.scenario_weights;
   const mc = simulate({
     price: h.price, drift: pp.cost_of_equity, dividendYield: (pp.dividend_per_share ?? 0) / h.price, vol: pp.volatility as number,
-    fairValue: h.base, seed: seedFrom(`${c.ticker}|${c.as_of}`),
+    fairValue: h.base, seed: seedFrom(`${c.ticker}|${asOf}`),
   });
   const out = m.price_projection.output as { label: string; section?: boolean; [k: string]: unknown }[];
   const firstHorizon = out.findIndex((r) => r.section);
@@ -61,7 +62,7 @@ export function buildPublic(c: PublicCompany, cov: CoverageEntry): TerminalCompa
     { label: `Peer multiple × EPS (${horizonLabel})`, value: (outRow("Earnings × multiple")?.["Prob-weighted"] as number) ?? null, kind: "model", note: "Price_Projection, method 1, probability-weighted", unit: "money" },
     { label: `DCF roll-forward (${horizonLabel})`, value: (outRow("DCF roll-forward")?.["Prob-weighted"] as number) ?? null, kind: "model", note: "Price_Projection, method 2", unit: "money" },
     { label: "1-year target", value: h.target, kind: "model", note: h.targetNote, unit: "money" },
-    { label: "Growth priced in (reverse DCF)", value: rev.impliedGrowth, kind: "computed", note: rev.impliedGrowth == null ? "Starting cash flow is negative; see Research page" : `Constant cash-flow growth that justifies today's price (model base: ${(rev.modelGrowth * 100).toFixed(1)}%)`, unit: "pct" },
+    { label: "Growth priced in (reverse DCF)", value: rev.impliedGrowth, kind: "computed", note: rev.impliedGrowth == null ? "Starting cash flow is negative; see Research page" : `Constant cash-flow growth that justifies today's price (model base: ${rev.modelGrowth == null ? "n/a" : (rev.modelGrowth * 100).toFixed(1) + "%"})`, unit: "pct" },
     { label: "Monte Carlo median, 12 months", value: mc.pct[50][11], kind: "computed", note: "10,000 paths, model volatility and cost of equity", unit: "money" },
     { label: "P(above base fair value in 12m)", value: mc.pAboveFairValue12m, kind: "computed", note: "Share of simulated paths above the base DCF value at month 12", unit: "pct" },
     { label: "Street target: low", value: t.low, kind: "model", note: "Stock_Analysis (analyst targets)", unit: "money" },
@@ -70,12 +71,12 @@ export function buildPublic(c: PublicCompany, cov: CoverageEntry): TerminalCompa
   ];
   const catalysts = ((m.stock.catalysts ?? []) as { event: string; date: string }[]).filter((x) => x.date)
     .map((x) => ({ ticker: c.ticker, event: x.event, date: x.date, earnings: /results|earnings/i.test(x.event) }));
-  const yearStart = `${c.as_of.slice(0, 4)}-01-01`;
+  const yearStart = `${asOf.slice(0, 4)}-01-01`;
   const firstOfYear = bars.find((b) => b.date >= yearStart);
   return {
     ticker: c.ticker, name: c.name, kind: "public", status: cov.status, themes: cov.themes ?? [],
-    exchange: String(m.profile.exchange ?? ""), currency: String(m.profile.currency ?? "US$"), asOf: c.as_of,
-    price: h.price, priceDate: h.priceDate, bars,
+    exchange: String(m.profile.exchange ?? ""), currency: String(m.profile.currency ?? "US$"), asOf,
+    price: h.price, priceDate: h.priceDate ?? asOf, bars,
     change1d: bars.length > 1 ? pctChange(bars.at(-2)!.close, bars.at(-1)!.close) : null,
     change1m: changeOver(bars, 30), changeYtd: pctChange(firstOfYear?.close, bars.at(-1)?.close),
     fair: { bear: h.bear, base: h.base, bull: h.bull, low: h.rangeLow, high: h.rangeHigh },
@@ -95,7 +96,7 @@ export function terminalData() {
     if (isPublic(c)) publics.push(buildPublic(c, e));
     else if (isPrivate(c)) {
       const m = c.model, eq = row(m.valuation, "Concluded equity value");
-      privates.push({ ticker: e.ticker, name: e.name, kind: "private", status: e.status, themes: e.themes ?? [], asOf: c.as_of,
+      privates.push({ ticker: e.ticker, name: e.name, kind: "private", status: e.status, themes: e.themes ?? [], asOf: c.as_of ?? "",
         currency: String(m.profile.currency), units: String(m.profile.units),
         equity: { low: eq.Low as number, mid: eq.Mid as number, high: eq.High as number } });
     }
